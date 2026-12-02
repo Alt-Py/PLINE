@@ -1,0 +1,1304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Pline</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Cpath d='M22 50V14h12a11 11 0 0 1 0 22h-6' fill='none' stroke='%23f5f5f7' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Noto+Sans+JP:wght@400;600&display=swap">
+<style>
+/* Apple-style full-bleed tiles in one dark palette: true-black and near-black bands alternate,
+   cards sit one step lighter, a single blue carries every action. */
+:root {
+  color-scheme: dark;
+  --bg: #000000;
+  --band: #0e0e0f;          /* alternate tile */
+  --band-2: #161617;        /* third tile tone */
+  --card: #1c1c1e;
+  --card-2: #232325;
+  --ink: #f5f5f7;
+  --body: #c7c7cc;          /* summaries: softer than headlines for long reads */
+  --muted: #8e8e93;
+  --hairline: #2c2c2e;
+  --accent: #2997ff;
+  --accent-focus: #4aa8ff;
+  --like: #2997ff;
+  --less: #ff9f0a;
+  --chip: rgba(255, 255, 255, 0.10);
+  --frost: rgba(16, 16, 18, 0.78);
+  --img-bg: #2a2a2c;
+  --font-display: "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, "Inter", "Hiragino Sans", "Noto Sans JP", sans-serif;
+  --font-text: "SF Pro Text", system-ui, -apple-system, BlinkMacSystemFont, "Inter", "Hiragino Sans", "Noto Sans JP", sans-serif;
+  --font-jp: "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--bg); }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: var(--font-text); font-size: 17px; line-height: 1.47; letter-spacing: -0.374px;
+  -webkit-font-smoothing: antialiased; padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+a { color: var(--accent); text-decoration: none; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--accent-focus); outline-offset: 2px; border-radius: 8px; }
+img { max-width: 100%; display: block; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+.gnav { background: var(--bg); padding-top: env(safe-area-inset-top, 0px); border-bottom: 1px solid var(--hairline); }
+.gnav .wrap { height: 44px; display: flex; align-items: center; gap: 24px; }
+.brand { font-family: var(--font-display); font-weight: 600; font-size: 17px; letter-spacing: -0.2px; color: var(--ink); }
+.gnav nav { display: flex; gap: 20px; overflow-x: auto; scrollbar-width: none; margin-left: auto; }
+.gnav nav::-webkit-scrollbar { display: none; }
+.gnav nav a { color: var(--ink); opacity: .75; font-size: 12px; letter-spacing: -0.12px; white-space: nowrap; }
+.gnav nav a:hover { opacity: 1; }
+
+.subnav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--frost); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid var(--hairline); }
+.subnav .wrap { min-height: 52px; display: flex; align-items: center; gap: 12px; padding-block: 8px; }
+.subnav h2 { margin: 0; font-family: var(--font-display); font-size: 21px; font-weight: 600; letter-spacing: 0.231px; line-height: 1.19; white-space: nowrap; }
+.days { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; flex: 1; min-width: 0; }
+.days::-webkit-scrollbar { display: none; }
+.pill { font: inherit; font-size: 14px; letter-spacing: -0.224px; line-height: 1; border: 0; border-radius: 9999px; padding: 10px 14px; cursor: pointer; background: var(--chip); color: var(--ink); white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; transition: transform .12s ease; }
+.pill:active { transform: scale(0.95); }
+.pill[aria-current="page"], .pill[aria-pressed="true"], .pill.primary { background: var(--accent); color: #fff; }
+.pill .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--less); }
+.pill .dot[hidden] { display: none; }
+
+.hero { background: var(--bg); text-align: center; }
+.hero .wrap { padding-block: 64px 48px; display: grid; gap: 12px; justify-items: center; }
+.eyebrow { font-size: 14px; letter-spacing: -0.224px; color: var(--muted); font-weight: 600; }
+.hero h1 { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 56px; line-height: 1.07; letter-spacing: -0.28px; text-wrap: balance; }
+.hero .lead { margin: 0; font-size: 21px; line-height: 1.38; color: var(--body); max-width: 42ch; text-wrap: balance; }
+.stats { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 12px; }
+.stat { display: inline-flex; align-items: baseline; gap: 6px; background: var(--card); border-radius: 9999px; padding: 8px 16px; font-size: 14px; color: var(--body); font-variant-numeric: tabular-nums; }
+.stat b { font-weight: 600; color: var(--ink); }
+
+.tile { --t-bg: var(--bg); --c-bg: var(--card); background: var(--t-bg); scroll-margin-top: 60px; }
+.tile.parchment { --t-bg: var(--band); --c-bg: var(--card); }
+.tile.dark { --t-bg: var(--band-2); --c-bg: var(--card-2); }
+.tile > .wrap { padding-block: 72px; display: grid; gap: 32px; }
+.tile-head { display: grid; gap: 6px; text-align: center; justify-items: center; }
+.tile-head h2 { margin: 0; font-family: var(--font-display); font-size: 40px; line-height: 1.1; font-weight: 600; text-wrap: balance; }
+.tile-head .jp { font-family: var(--font-jp); font-size: 14px; color: var(--muted); letter-spacing: 0.2em; }
+.tile-head p { margin: 0; font-size: 21px; line-height: 1.38; color: var(--body); }
+.tile-head .count { font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 20px; }
+.card { background: var(--c-bg); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; transition: opacity .2s ease; }
+.card .media { display: block; position: relative; aspect-ratio: 16 / 10; background: var(--img-bg); overflow: hidden; }
+.card .media img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+.card .media:hover img { transform: scale(1.03); }
+.card .media .play { position: absolute; left: 14px; bottom: 14px; width: 44px; height: 44px; border-radius: 50%; background: rgba(0,0,0,.6); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); display: grid; place-items: center; }
+.body { padding: 20px 24px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; min-width: 0; }
+.card.lead { grid-column: 1 / -1; }
+.card.lead .body { padding: 28px 32px 24px; justify-content: center; }
+.card.lead h3 { font-family: var(--font-display); font-size: 28px; line-height: 1.14; letter-spacing: -0.2px; }
+.card.lead .sum { font-size: 17px; line-height: 1.47; max-width: 62ch; }
+@media (min-width: 834px) {
+  .card.lead.has-img { flex-direction: row; }
+  .card.lead.has-img .media { flex: 0 0 56%; aspect-ratio: auto; min-height: 340px; }
+}
+.tile.stationery .card .media { aspect-ratio: 4 / 3; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: 12px; letter-spacing: -0.12px; color: var(--muted); }
+.meta .src { font-weight: 600; color: var(--ink); }
+.badge { background: var(--accent); color: #fff; border-radius: 9999px; padding: 3px 8px; font-weight: 600; font-size: 11px; letter-spacing: 0; }
+.kind { border: 1px solid var(--hairline); color: var(--body); border-radius: 9999px; padding: 2px 8px; font-size: 11px; letter-spacing: 0; }
+.card h3 { margin: 0; font-size: 17px; line-height: 1.29; font-weight: 600; letter-spacing: -0.374px; text-wrap: pretty; }
+.card h3 a { color: var(--ink); }
+.card h3 a:hover { color: var(--accent); }
+.jp-title { font-family: var(--font-jp); font-size: 13px; color: var(--muted); letter-spacing: 0; line-height: 1.5; }
+.sum { margin: 0; font-size: 15px; line-height: 1.5; letter-spacing: -0.24px; color: var(--body); overflow-wrap: anywhere; }
+.foot { margin-top: auto; padding-top: 6px; display: flex; align-items: center; gap: 12px; }
+.links { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 14px; letter-spacing: -0.224px; flex: 1; min-width: 0; }
+.links .also { color: var(--muted); }
+.votes { display: flex; gap: 6px; flex: none; }
+.vote { width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--chip); color: var(--body); display: grid; place-items: center; cursor: pointer; transition: transform .12s ease, background .15s ease, color .15s ease; }
+.vote:active { transform: scale(0.92); }
+.vote svg { width: 18px; height: 18px; }
+.vote.up[aria-pressed="true"] { background: var(--like); color: #fff; }
+.vote.down[aria-pressed="true"] { background: var(--less); color: #000; }
+.card.read { opacity: .5; }
+.card.read:hover, .card.read:focus-within { opacity: .9; }
+.hide-read .card.read { display: none; }
+[hidden] { display: none !important; }
+.more-row { display: flex; justify-content: center; }
+.pill.more { padding: 12px 22px; min-height: 44px; font-size: 15px; }
+.card.extra.revealed { animation: rise .35s ease both; }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.allread { display: none; text-align: center; color: var(--muted); font-size: 14px; margin: 0; }
+.hide-read .grid.all-read + .allread { display: block; }
+
+.pager { background: var(--bg); }
+.pager .wrap { padding-block: 32px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.empty { background: var(--bg); text-align: center; }
+.empty .wrap { padding-block: 80px; display: grid; gap: 10px; justify-items: center; }
+.empty h2 { margin: 0; font-family: var(--font-display); font-size: 34px; font-weight: 600; }
+.empty p { margin: 0; color: var(--body); max-width: 46ch; }
+footer { background: var(--bg); color: var(--muted); font-size: 12px; letter-spacing: -0.12px; }
+footer .wrap { padding-block: 32px 56px; display: grid; gap: 8px; border-top: 1px solid var(--hairline); }
+footer p { margin: 0; line-height: 1.6; max-width: 90ch; }
+footer a { color: var(--muted); text-decoration: underline; }
+
+/* Likes panel */
+dialog { border: 0; padding: 0; border-radius: 18px; background: var(--card); color: var(--ink); width: min(520px, calc(100vw - 32px)); max-height: calc(100dvh - 48px); overflow: auto; }
+dialog::backdrop { background: rgba(0, 0, 0, 0.6); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.sheet { padding: 28px; display: grid; gap: 14px; }
+.sheet h2 { margin: 0; font-family: var(--font-display); font-size: 24px; font-weight: 600; }
+.sheet p, .sheet li { margin: 0; font-size: 15px; line-height: 1.5; color: var(--body); }
+.sheet ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.sheet b { color: var(--ink); font-weight: 600; }
+.sheet .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.sheet input { flex: 1; min-width: 0; font: inherit; font-size: 15px; color: var(--ink); background: var(--bg); border: 1px solid var(--hairline); border-radius: 9999px; padding: 10px 16px; min-height: 44px; }
+.status { font-size: 14px; color: var(--muted); min-height: 1.4em; }
+.status.ok { color: #30d158; }
+.status.err { color: #ff6961; }
+
+@media (max-width: 734px) {
+  .hero h1 { font-size: 34px; }
+  .hero .lead, .tile-head p { font-size: 17px; }
+  .tile-head h2 { font-size: 28px; }
+  .tile > .wrap { padding-block: 48px; gap: 24px; }
+  .hero .wrap { padding-block: 40px 32px; }
+  .card.lead .body { padding: 20px 24px 20px; }
+  .card.lead h3 { font-size: 21px; }
+  .subnav h2 { display: none; }
+  .likes-label { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* Save + Saved page */
+.vote.save[aria-pressed="true"] { background: var(--ink); color: #000; }
+.vote.save[aria-pressed="true"] .ic-off, .vote.save[aria-pressed="false"] .ic-on { display: none; }
+.pill .num { font-variant-numeric: tabular-nums; color: var(--muted); }
+.pill[aria-current="page"] .num { color: #fff; }
+.filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.filters .pill[aria-pressed="true"] { background: var(--ink); color: #000; }
+.saved-at { color: var(--muted); }
+.card.unsaved { opacity: .45; }
+.empty-saved { text-align: center; color: var(--body); display: grid; gap: 8px; justify-items: center; padding-block: 24px 8px; }
+.empty-saved svg { width: 28px; height: 28px; color: var(--muted); }
+</style>
+</head>
+<body data-repo="Alt-Py/PLINE" data-issue="1" data-page="edition">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 10v11H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h3Zm0 0 4-7a2.5 2.5 0 0 1 2.5 2.5V9h5.2a2 2 0 0 1 2 2.3l-1.2 8A2 2 0 0 1 17.5 21H7"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M17 14V3h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-3Zm0 0-4 7a2.5 2.5 0 0 1-2.5-2.5V15H5.3a2 2 0 0 1-2-2.3l1.2-8A2 2 0 0 1 6.5 3H17"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="#fff" d="M8 5.5v13a1 1 0 0 0 1.5.9l10.4-6.5a1 1 0 0 0 0-1.8L9.5 4.6A1 1 0 0 0 8 5.5Z"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2-6.5 4.2v-16a1 1 0 0 1 1-1Z"/></symbol>
+  <symbol id="i-saved" viewBox="0 0 24 24"><path fill="currentColor" d="M6.5 3h11A1.5 1.5 0 0 1 19 4.5V21l-7-4.5L5 21V4.5A1.5 1.5 0 0 1 6.5 3Z"/></symbol>
+</svg>
+
+<header class="gnav">
+  <div class="wrap">
+    <a class="brand" href="./">Pline</a>
+    <nav aria-label="Topics">
+<a href="#vfx">VFX industry</a><a href="#pipeline">Houdini · USD</a><a href="#obsidian">Obsidian</a><a href="#stationery">Japanese stationery</a>    </nav>
+  </div>
+</header>
+
+<div class="subnav">
+  <div class="wrap">
+    <h2>Today</h2>
+    <nav class="days" aria-label="Editions">
+      <a class="pill" href="./" aria-current="page">Today</a>
+      <a class="pill" href="2026-12-01.html">Tue 1</a>
+      <a class="pill" href="2026-11-30.html">Mon 30</a>
+      <a class="pill" href="2026-11-29.html">Sun 29</a>
+      <a class="pill" href="2026-11-28.html">Sat 28</a>
+      <a class="pill" href="2026-11-27.html">Fri 27</a>
+      <a class="pill" href="2026-11-26.html">Thu 26</a>
+    </nav>
+    <a class="pill" href="saved.html" id="savedLink" aria-label="Saved stories"><svg width="16" height="16" aria-hidden="true"><use href="#i-saved"/></svg><span class="likes-label">Saved</span><span class="num" id="savedCount"></span></a>
+    <button class="pill" id="likesBtn" type="button" aria-haspopup="dialog" aria-label="Likes and sync"><svg width="16" height="16" aria-hidden="true"><use href="#i-up"/></svg><span class="likes-label">Likes</span><span class="dot" id="pendingDot" hidden></span></button>
+<button class="pill" id="hideRead" type="button" aria-pressed="false">Hide read</button>  </div>
+</div>
+
+<main>
+  <section class="hero"><div class="wrap">
+    <div class="eyebrow">Good morning, Thomas</div>
+    <h1>Thursday 3 December</h1>
+<p class="lead">49 stories from 23 sources.</p>    <div class="stats">
+      <a class="stat" href="#vfx"><b>8</b>VFX industry</a>
+      <a class="stat" href="#pipeline"><b>8</b>Houdini, RenderMan &amp; USD</a>
+      <a class="stat" href="#obsidian"><b>8</b>Obsidian</a>
+      <a class="stat" href="#stationery"><b>8</b>Japanese stationery</a>
+    </div>
+  </div></section>
+
+  <section class="tile light vfx" id="vfx"><div class="wrap">
+    <div class="tile-head">
+      <h2>VFX industry</h2>
+      <p>Studios, shows and the business.</p>
+      <div class="count">8 stories · 8 more in reserve</div>
+    </div>
+    <div class="grid">
+      <article class="card lead has-img" data-id="fe625c7f1e2d" data-topic="vfx" data-source="befores &amp; afters" data-title="How they made the DeLorean land with no cuts">
+        <a class="media" href="https://beforesandafters.com/2026/12/02/how-they-made-the-delorean-land-with-no-cuts/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/3f00f583191ed6b2.webp" alt="" loading="eager" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">befores &amp; afters</span><span>Yesterday</span>
+<span class="badge">New</span>          </div>
+          <h3><a href="https://beforesandafters.com/2026/12/02/how-they-made-the-delorean-land-with-no-cuts/" target="_blank" rel="noopener">How they made the DeLorean land with no cuts</a></h3>
+<p class="sum">How ILM made this classic invisible effect. The post How they made the DeLorean land with no cuts appeared first on befores &amp; afters .</p>          <div class="foot">
+            <div class="links">
+              <a href="https://beforesandafters.com/2026/12/02/how-they-made-the-delorean-land-with-no-cuts/" target="_blank" rel="noopener">Read on befores &amp; afters ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="ad70b1482c20" data-topic="vfx" data-source="befores &amp; afters" data-title="Amazing VFX/SFX reel posted by Boots Riley for ‘I Love Boosters’">
+        <a class="media" href="https://beforesandafters.com/2026/12/02/amazing-vfx-sfx-reel-posted-by-boots-riley-for-i-love-boosters/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/77e8e6eba9cb4812.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">befores &amp; afters</span><span>Yesterday</span>
+<span class="badge">New</span>          </div>
+          <h3><a href="https://beforesandafters.com/2026/12/02/amazing-vfx-sfx-reel-posted-by-boots-riley-for-i-love-boosters/" target="_blank" rel="noopener">Amazing VFX/SFX reel posted by Boots Riley for ‘I Love Boosters’</a></h3>
+<p class="sum">Check it out on the director&#39;s Instagram. The post Amazing VFX/SFX reel posted by Boots Riley for ‘I Love Boosters’ appeared first on befores &amp; afters .</p>          <div class="foot">
+            <div class="links">
+              <a href="https://beforesandafters.com/2026/12/02/amazing-vfx-sfx-reel-posted-by-boots-riley-for-i-love-boosters/" target="_blank" rel="noopener">Read on befores &amp; afters ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="73bc20a6b248" data-topic="vfx" data-source="befores &amp; afters" data-title="‘Wildwood’: adventures in VFX">
+        <a class="media" href="https://beforesandafters.com/2026/12/01/wildwood-adventures-in-vfx/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/0327903b222ce398.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">befores &amp; afters</span><span>2 days ago</span>
+          </div>
+          <h3><a href="https://beforesandafters.com/2026/12/01/wildwood-adventures-in-vfx/" target="_blank" rel="noopener">‘Wildwood’: adventures in VFX</a></h3>
+<p class="sum">A deep dive into Wētā FX’s visual effects contributions to the film. The post ‘Wildwood’: adventures in VFX appeared first on befores &amp; afters .</p>          <div class="foot">
+            <div class="links">
+              <a href="https://beforesandafters.com/2026/12/01/wildwood-adventures-in-vfx/" target="_blank" rel="noopener">Read on befores &amp; afters ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="f58d81f44157" data-topic="vfx" data-source="Cartoon Brew" data-title="‘South Park’ Returns To HBO Max With All 29 Seasons And The Specials That Sparked A $200 Million Lawsuit">
+        <a class="media" href="https://www.cartoonbrew.com/streaming/south-park-hbo-max-paramount-plus-269926.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/b4b5a1de9a55a060.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">Cartoon Brew</span><span>Yesterday</span>
+<span class="badge">New</span>          </div>
+          <h3><a href="https://www.cartoonbrew.com/streaming/south-park-hbo-max-paramount-plus-269926.html" target="_blank" rel="noopener">‘South Park’ Returns To HBO Max With All 29 Seasons And The Specials That Sparked A $200 Million Lawsuit</a></h3>
+<p class="sum">This year’s Emmy winner for Outstanding Animated Program now streams on both services in the U.S. after Paramount acquired Warner Bros. Discovery.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.cartoonbrew.com/streaming/south-park-hbo-max-paramount-plus-269926.html" target="_blank" rel="noopener">Read on Cartoon Brew ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="7800935586fa" data-topic="vfx" data-source="CG Channel" data-title="Watch WeFX’s spectacular VFX breakdown for Reacher Season 4">
+        <div class="body">
+          <div class="meta">
+            <span class="src">CG Channel</span><span>Yesterday</span>
+<span class="badge">New</span>          </div>
+          <h3><a href="https://www.cgchannel.com/2026/12/watch-wefxs-spectacular-vfx-breakdown-for-reacher-season-4/" target="_blank" rel="noopener">Watch WeFX’s spectacular VFX breakdown for Reacher Season 4</a></h3>
+<p class="sum">Digi-doubles, digital water, and death-defying stunts: see how WeFX created 250 VFX shots for the hit Amazon Prime crime drama.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.cgchannel.com/2026/12/watch-wefxs-spectacular-vfx-breakdown-for-reacher-season-4/" target="_blank" rel="noopener">Read on CG Channel ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="b0dd670ae4a8" data-topic="vfx" data-source="Cartoon Brew" data-title="New York Film Critics Circle, Which Correctly Predicted The Last Three Oscar Winners, Names ‘Coyote vs. Acme’ Best Animated Film Of 2026">
+        <a class="media" href="https://www.cartoonbrew.com/feature-film/new-york-film-critics-circle-coyote-vs-acme-269914.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/0e1e24d1e09be2ab.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">Cartoon Brew</span><span>2 days ago</span>
+          </div>
+          <h3><a href="https://www.cartoonbrew.com/feature-film/new-york-film-critics-circle-coyote-vs-acme-269914.html" target="_blank" rel="noopener">New York Film Critics Circle, Which Correctly Predicted The Last Three Oscar Winners, Names ‘Coyote vs. Acme’ Best Animated Film Of 2026</a></h3>
+<p class="sum">Shelved by Warner Bros. in 2023, the Looney Tunes courtroom comedy gets an Oscar boost from a critics group whose last three picks won the award.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.cartoonbrew.com/feature-film/new-york-film-critics-circle-coyote-vs-acme-269914.html" target="_blank" rel="noopener">Read on Cartoon Brew ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="bb3f201f6e66" data-topic="vfx" data-source="Cartoon Brew" data-title="‘Ray Gunn’ Q&amp;A Clements’ Disney Memoirs; A ‘Hexed’ Debut">
+        <a class="media" href="https://www.cartoonbrew.com/newsletter/ray-gunn-q-clements-disney-memoirs-a-hexed-debut-269908.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/f16a88b559f8cd05.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">Cartoon Brew</span><span>2 days ago</span>
+          </div>
+          <h3><a href="https://www.cartoonbrew.com/newsletter/ray-gunn-q-clements-disney-memoirs-a-hexed-debut-269908.html" target="_blank" rel="noopener">‘Ray Gunn’ Q&amp;A Clements’ Disney Memoirs; A ‘Hexed’ Debut</a></h3>
+<p class="sum">We’re kicking off December with an exclusive video conversation with Brad Bird and the Ray Gunn team about bringing a 1930s retro-futurist vision of the future to life. We also … Continued</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.cartoonbrew.com/newsletter/ray-gunn-q-clements-disney-memoirs-a-hexed-debut-269908.html" target="_blank" rel="noopener">Read on Cartoon Brew ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="93fab25200b4" data-topic="vfx" data-source="CG Channel" data-title="Watch PFX’s VFX breakdown for Drive: The Pretenders">
+        <div class="body">
+          <div class="meta">
+            <span class="src">CG Channel</span><span>2 days ago</span>
+          </div>
+          <h3><a href="https://www.cgchannel.com/2026/12/watch-pfxs-vfx-breakdown-for-drive-the-pretenders/" target="_blank" rel="noopener">Watch PFX’s VFX breakdown for Drive: The Pretenders</a></h3>
+<p class="sum">See how the studio created the cheering CG crowds for the racing sequences from the hit Amazon Prime Original motorsport drama.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.cgchannel.com/2026/12/watch-pfxs-vfx-breakdown-for-drive-the-pretenders/" target="_blank" rel="noopener">Read on CG Channel ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img extra" hidden data-id="e15aac75d015" data-topic="vfx" data-source="befores &amp; afters" data-title="VFX Notes: behind the CG dinosaurs in ‘Jurassic World Rebirth’">
+        <a class="media" href="https://beforesandafters.com/2026/12/01/vfx-notes-behind-the-cg-dinosaurs-in-jurassic-world-rebirth/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/545511c5d62e6b39.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">befores &amp; afters</span><span>2 days ago</span>
+          </div>
+          <h3><a href="https://beforesandafters.com/2026/12/01/vfx-notes-behind-the-cg-dinosaurs-in-jurassic-world-rebirth/" target="_blank" rel="noopener">VFX Notes: behind the CG dinosaurs in ‘Jurassic World Rebirth’</a></h3>
+<p class="sum">Hugo and Ian break down river rafting with a T-rex, Gaussian splats, water sims and other classic CG dinosaur encounters. The post VFX Notes: behind the CG dinosaurs in ‘Jurassic World Rebirth’ appeared first on befores &amp; afters .</p>          <div class="foot">
+            <div class="links">
+              <a href="https://beforesandafters.com/2026/12/01/vfx-notes-behind-the-cg-dinosaurs-in-jurassic-world-rebirth/" target="_blank" rel="noopener">Read on befores &amp; afters ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img extra" hidden data-id="7ac1a5f580ef" data-topic="vfx" data-source="Cartoon Brew" data-title="2027 Oscars Short Film Contenders: ‘Windy Day’ Directors Martin Chailloux, Ai Kim Crespin, Elise Golfouse, Chloé Lab, Hugo Taillez, And Camille Truding">
+        <a class="media" href="https://www.cartoonbrew.com/awards/windy-day-directors-oscar-shorts-interview-269898.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/52dafe93684cab4a.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">Cartoon Brew</span><span>2 days ago</span>
+          </div>
+          <h3><a href="https://www.cartoonbrew.com/awards/windy-day-directors-oscar-shorts-interview-269898.html" target="_blank" rel="noopener">2027 Oscars Short Film Contenders: ‘Windy Day’ Directors Martin Chailloux, Ai Kim Crespin, Elise Golfouse, Chloé Lab, Hugo Taillez, And Camille Truding</a></h3>
+<p class="sum">Inspired by Avignon’s Mistral winds and graphic novels, six student filmmakers used CG animation to send a park’s visitors soaring into unexpected encounters.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.cartoonbrew.com/awards/windy-day-directors-oscar-shorts-interview-269898.html" target="_blank" rel="noopener">Read on Cartoon Brew ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img extra" hidden data-id="ebcda7635211" data-topic="vfx" data-source="Cartoon Brew" data-title="Brad Bird And The ‘Ray Gunn’ Team On Bringing A 1939 Vision Of The Future To Life (EXCLUSIVE VIDEO)">
+        <a class="media" href="https://www.cartoonbrew.com/interviews/ray-gunn-brad-bird-tony-fucile-michal-makarewicz-doug-frankel-269895.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/63eed24a7dceebb0.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">Cartoon Brew</span><span>2 days ago</span>
+          </div>
+          <h3><a href="https://www.cartoonbrew.com/interviews/ray-gunn-brad-bird-tony-fucile-michal-makarewicz-doug-frankel-269895.html" target="_blank" rel="noopener">Brad Bird And The ‘Ray Gunn’ Team On Bringing A 1939 Vision Of The Future To Life (EXCLUSIVE VIDEO)</a></h3>
+<p class="sum">Bird, Tony Fucile, Michal Makarewicz, and Doug Frankel joined us to discuss how classic Hollywood shaped the look of Netflix’s animated sci-fi noir.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.cartoonbrew.com/interviews/ray-gunn-brad-bird-tony-fucile-michal-makarewicz-doug-frankel-269895.html" target="_blank" rel="noopener">Read on Cartoon Brew ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img extra" hidden data-id="32ba23f5e6d1" data-topic="vfx" data-source="Digital Domain" data-title="Creating a Photoreal Fairytale | Behind Disclosure Day | Digital Domain">
+        <a class="media" href="https://www.youtube.com/watch?v=ZgQfA-HqFn4" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/3d755a7ba127d8d4.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">Digital Domain</span><span>Yesterday</span>
+<span class="kind">Video</span><span class="badge">New</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=ZgQfA-HqFn4" target="_blank" rel="noopener">Creating a Photoreal Fairytale | Behind Disclosure Day | Digital Domain</a></h3>
+<p class="sum">Watch full VFX Breakdown: https://youtu.be/NnvEbvZsDdU #DisclosureDay #VFXBreakdown #VFX.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=ZgQfA-HqFn4" target="_blank" rel="noopener">Watch on Digital Domain ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img extra" hidden data-id="1173594a715e" data-topic="vfx" data-source="No The Robot" data-title="How Wildwood Broke the Rules of Stop-Motion Animation">
+        <a class="media" href="https://www.youtube.com/watch?v=Q_295trzdcU" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/3d87a17636313b91.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">No The Robot</span><span>2 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=Q_295trzdcU" target="_blank" rel="noopener">How Wildwood Broke the Rules of Stop-Motion Animation</a></h3>
+<p class="sum">(17,023 views)</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=Q_295trzdcU" target="_blank" rel="noopener">Watch on No The Robot ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img extra" hidden data-id="60826bef8fdd" data-topic="vfx" data-source="Samanta Films" data-title="I Made a Dinosaur Movie at Home With 0 Budget - No AI, Full VFX Breakdown">
+        <a class="media" href="https://www.youtube.com/watch?v=24ZLvgM8I50" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/03a825b0d1654cdf.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">Samanta Films</span><span>2 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=24ZLvgM8I50" target="_blank" rel="noopener">I Made a Dinosaur Movie at Home With 0 Budget - No AI, Full VFX Breakdown</a></h3>
+<p class="sum">(32 views)</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=24ZLvgM8I50" target="_blank" rel="noopener">Watch on Samanta Films ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img extra" hidden data-id="52575f88b6d7" data-topic="vfx" data-source="r/vfx" data-title="FX artist here: I spent the last weeks making my open-source ComfyUI paint tool more usable on real plates (16 GB GPU, EXR in and out, layers and a matte for comp)">
+        <a class="media" href="https://www.reddit.com/r/vfx/comments/1y98d9f/fx_artist_here_i_spent_the_last_weeks_making_my/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/5916a53ec0f24554.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/vfx</span><span>3 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/vfx/comments/1y98d9f/fx_artist_here_i_spent_the_last_weeks_making_my/" target="_blank" rel="noopener">FX artist here: I spent the last weeks making my open-source ComfyUI paint tool more usable on real plates (16 GB GPU, EXR in and out, layers and a matte for comp)</a></h3>
+<p class="sum">Hi lovely VFX people, Three weeks ago I shared Paint a plate here: you paint on the first frame of a plate, and LTX 2.5 carries the edit through the shot. After winning in 2 categories including &#34;open weights only&#34; at the latest ComfyUI contest, I tried to…</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/vfx/comments/1y98d9f/fx_artist_here_i_spent_the_last_weeks_making_my/" target="_blank" rel="noopener">Read on r/vfx ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img extra" hidden data-id="aa5be5948e1f" data-topic="vfx" data-source="RED SIREN" data-title="New Siren Head VFX - Was it worth it?">
+        <a class="media" href="https://www.youtube.com/watch?v=yjbcX65Nn7w" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/b98850c3f20b40d3.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">RED SIREN</span><span>6 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=yjbcX65Nn7w" target="_blank" rel="noopener">New Siren Head VFX - Was it worth it?</a></h3>
+<p class="sum">(13,830 views)</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=yjbcX65Nn7w" target="_blank" rel="noopener">Watch on RED SIREN ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="more-row"><button class="pill more" type="button" aria-expanded="false">Show 8 more stories</button></div>
+    <p class="allread">You're all caught up here.</p>
+  </div></section>
+  <section class="tile dark pipeline" id="pipeline"><div class="wrap">
+    <div class="tile-head">
+      <h2>Houdini, RenderMan &amp; USD</h2>
+      <p>The tools in the pipeline.</p>
+      <div class="count">8 stories</div>
+    </div>
+    <div class="grid">
+      <article class="card lead" data-id="056bd91e0b2c" data-topic="pipeline" data-source="CG Channel" data-title="Check out neat new Blender multiphysics add-on Flo-Dynamics">
+        <div class="body">
+          <div class="meta">
+            <span class="src">CG Channel</span><span>2 days ago</span>
+          </div>
+          <h3><a href="https://www.cgchannel.com/2026/12/check-out-neat-new-blender-multiphysics-add-on-flo-dynamics/" target="_blank" rel="noopener">Check out neat new Blender multiphysics add-on Flo-Dynamics</a></h3>
+<p class="sum">Promising, production-proven tool simulates interactions between fire, water, sand, cloth and rigid bodies for serious VFX work.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.cgchannel.com/2026/12/check-out-neat-new-blender-multiphysics-add-on-flo-dynamics/" target="_blank" rel="noopener">Read on CG Channel ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="cff6ad285664" data-topic="pipeline" data-source="Konstantin Magnus" data-title="Smooth Relative Neighbourhood Graphs with VEX – Houdini Tutorial">
+        <a class="media" href="https://www.youtube.com/watch?v=VkGERhjcUIE" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/8c0d1e60151b710a.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">Konstantin Magnus</span><span>2 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=VkGERhjcUIE" target="_blank" rel="noopener">Smooth Relative Neighbourhood Graphs with VEX – Houdini Tutorial</a></h3>
+<p class="sum">(1,276 views)</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=VkGERhjcUIE" target="_blank" rel="noopener">Watch on Konstantin Magnus ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="fe4e249f186b" data-topic="pipeline" data-source="cgside" data-title="Processing Assets In Houdini - Free Lesson">
+        <a class="media" href="https://www.youtube.com/watch?v=ChBdEWMVErg" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/5e139b047a508312.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">cgside</span><span>Yesterday</span>
+<span class="kind">Video</span><span class="badge">New</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=ChBdEWMVErg" target="_blank" rel="noopener">Processing Assets In Houdini - Free Lesson</a></h3>
+<p class="sum">(1,270 views)</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=ChBdEWMVErg" target="_blank" rel="noopener">Watch on cgside ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="3b19d7100301" data-topic="pipeline" data-source="SALT SHACK - EDUCATION" data-title="How Harry Houdini challenged fortune tellers 🔮">
+        <a class="media" href="https://www.youtube.com/watch?v=5mGNpe_-G40" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/4e5e3f07672c0c2d.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">SALT SHACK - EDUCATION</span><span>Yesterday</span>
+<span class="kind">Video</span><span class="badge">New</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=5mGNpe_-G40" target="_blank" rel="noopener">How Harry Houdini challenged fortune tellers 🔮</a></h3>
+<p class="sum">(363 views)</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=5mGNpe_-G40" target="_blank" rel="noopener">Watch on SALT SHACK - EDUCATION ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="b2a3b507773d" data-topic="pipeline" data-source="Yuliya Grishina" data-title="My RBD and Flip simulations in Houdini: Eyes in the substance (Creating shots for video)">
+        <a class="media" href="https://www.youtube.com/watch?v=NKXbmJSILJI" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/5cd022f78241a7e7.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">Yuliya Grishina</span><span>Yesterday</span>
+<span class="kind">Video</span><span class="badge">New</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=NKXbmJSILJI" target="_blank" rel="noopener">My RBD and Flip simulations in Houdini: Eyes in the substance (Creating shots for video)</a></h3>
+<p class="sum">(8 views)</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=NKXbmJSILJI" target="_blank" rel="noopener">Watch on Yuliya Grishina ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="bfbe9f0982d2" data-topic="pipeline" data-source="r/Houdini" data-title="Candle wax dripping">
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/Houdini</span><span>3 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/Houdini/comments/1y9f4mc/candle_wax_dripping/" target="_blank" rel="noopener">Candle wax dripping</a></h3>
+<p class="sum">Hey everyone! I&#39;m fairly new to Houdini simulations, and I&#39;m currently trying to achieve a wax dripping effect for a static render. I&#39;ve been experimenting with a FLIP solver, mainly playing around with the viscosity attribute, but I&#39;m wondering if there&#39;s a…</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/Houdini/comments/1y9f4mc/candle_wax_dripping/" target="_blank" rel="noopener">Read on r/Houdini ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="0001d45bab58" data-topic="pipeline" data-source="r/Houdini" data-title="Breakdown">
+        <a class="media" href="https://www.reddit.com/r/Houdini/comments/1y8pj8g/breakdown/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/7c91495e82e09dc0.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/Houdini</span><span>4 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/Houdini/comments/1y8pj8g/breakdown/" target="_blank" rel="noopener">Breakdown</a></h3>
+<p class="sum">I made quick breakdown house breakdown sim i made 186 upvotes, 9 comments on r/Houdini.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/Houdini/comments/1y8pj8g/breakdown/" target="_blank" rel="noopener">Read on r/Houdini ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="83e21a2565b3" data-topic="pipeline" data-source="iverson haze" data-title="slow dance in the dark -JOJI: SOLARIS Kaohsiung 20261127 ">
+        <a class="media" href="https://www.youtube.com/watch?v=RQnr6KcAKMc" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/177072ce2140f40e.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">iverson haze</span><span>5 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=RQnr6KcAKMc" target="_blank" rel="noopener">slow dance in the dark -JOJI: SOLARIS Kaohsiung 20261127 </a></h3>
+<p class="sum">(467 views)</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=RQnr6KcAKMc" target="_blank" rel="noopener">Watch on iverson haze ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="allread">You're all caught up here.</p>
+  </div></section>
+  <section class="tile parchment obsidian" id="obsidian"><div class="wrap">
+    <div class="tile-head">
+      <h2>Obsidian</h2>
+      <p>Releases, plugins and the community.</p>
+      <div class="count">8 stories · 1 more in reserve</div>
+    </div>
+    <div class="grid">
+      <article class="card lead" data-id="368ead42fcfd" data-topic="obsidian" data-source="r/ObsidianMD" data-title="Made Obsidian mobile feel more like a native note app — Mobile Home">
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/ObsidianMD</span><span>3 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/ObsidianMD/comments/1y92olx/made_obsidian_mobile_feel_more_like_a_native_note/" target="_blank" rel="noopener">Made Obsidian mobile feel more like a native note app — Mobile Home</a></h3>
+<p class="sum">Hi everyone! I love using Obsidian on desktop, but browsing and navigating my vault on my phone always felt a bit clunky compared to native mobile note apps. So I built **Mobile Home** — a redesigned, mobile-first home screen and file browser for Obsidian (it…</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/ObsidianMD/comments/1y92olx/made_obsidian_mobile_feel_more_like_a_native_note/" target="_blank" rel="noopener">Read on r/ObsidianMD ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="445bf4ce485f" data-topic="obsidian" data-source="r/ObsidianMD" data-title="My son is learning German words, so I made him a flashcard plugin for Obsidian">
+        <a class="media" href="https://www.reddit.com/r/ObsidianMD/comments/1y990w1/my_son_is_learning_german_words_so_i_made_him_a/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/e87e127bcca496b1.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/ObsidianMD</span><span>3 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/ObsidianMD/comments/1y990w1/my_son_is_learning_german_words_so_i_made_him_a/" target="_blank" rel="noopener">My son is learning German words, so I made him a flashcard plugin for Obsidian</a></h3>
+<p class="sum">My son started German this year. Every week he gets a new list of words and types them into Obsidian as a small table, German on the left and English on the right. Before a test he would ask me to quiz him, or open an app where he had to type the same words…</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/ObsidianMD/comments/1y990w1/my_son_is_learning_german_words_so_i_made_him_a/" target="_blank" rel="noopener">Read on r/ObsidianMD ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="342257366253" data-topic="obsidian" data-source="r/ObsidianMD" data-title="[Vault Orrery] My Obsidian vault became a universe!">
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/ObsidianMD</span><span>3 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/ObsidianMD/comments/1y96gcl/vault_orrery_my_obsidian_vault_became_a_universe/" target="_blank" rel="noopener">[Vault Orrery] My Obsidian vault became a universe!</a></h3>
+<p class="sum">Hi! I&#39;m Elliott. This time I made a whole galaxy. The default graph view always looked like a ball of dots to me. So I made &#39;vault orrery&#39;, a 3D graph view where your vault becomes a star system. **What it does** **1.** **Folders are stars, notes are…</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/ObsidianMD/comments/1y96gcl/vault_orrery_my_obsidian_vault_became_a_universe/" target="_blank" rel="noopener">Read on r/ObsidianMD ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="84ad4f8c6575" data-topic="obsidian" data-source="Ask Randy" data-title="How to Create Task Notes in Obsidian (Full Guide)">
+        <a class="media" href="https://www.youtube.com/watch?v=NsvQOkjAows" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/4a56f39406f99001.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">Ask Randy</span><span>Yesterday</span>
+<span class="kind">Video</span><span class="badge">New</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=NsvQOkjAows" target="_blank" rel="noopener">How to Create Task Notes in Obsidian (Full Guide)</a></h3>
+<p class="sum">(2 views)</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=NsvQOkjAows" target="_blank" rel="noopener">Watch on Ask Randy ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="377dd73fba4f" data-topic="obsidian" data-source="FineNotes" data-title="Free Note Taking App for iPad: FineNotes 3.0 in Obsidian (Handwriting, PDFs, Beautify)">
+        <a class="media" href="https://www.youtube.com/watch?v=JBYcVtHTthA" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/1a4ae2c3e06fdd21.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">FineNotes</span><span>Yesterday</span>
+<span class="kind">Video</span><span class="badge">New</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=JBYcVtHTthA" target="_blank" rel="noopener">Free Note Taking App for iPad: FineNotes 3.0 in Obsidian (Handwriting, PDFs, Beautify)</a></h3>
+<p class="sum">(7 views)</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=JBYcVtHTthA" target="_blank" rel="noopener">Watch on FineNotes ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="1973e2150858" data-topic="obsidian" data-source="I Tech AI" data-title="Free Claude Code: Connect Your Obsidian Vault (Official Skills Plugin)">
+        <a class="media" href="https://www.youtube.com/watch?v=J1MKsB_KZUY" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/3e7c1a172b1ec2a4.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">I Tech AI</span><span>2 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=J1MKsB_KZUY" target="_blank" rel="noopener">Free Claude Code: Connect Your Obsidian Vault (Official Skills Plugin)</a></h3>
+<p class="sum">(15 views)</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=J1MKsB_KZUY" target="_blank" rel="noopener">Watch on I Tech AI ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="9a42f94dc578" data-topic="obsidian" data-source="r/ObsidianMD" data-title="(A stupid plugin) I turned boring checklists into ADHD slotmachine/Baltaro/pokemoncards. And i think it&#39;s a bit too adictive..">
+        <a class="media" href="https://www.reddit.com/r/ObsidianMD/comments/1y9bd6r/a_stupid_plugin_i_turned_boring_checklists_into/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/f25ca1f6f358d5b3.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/ObsidianMD</span><span>3 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/ObsidianMD/comments/1y9bd6r/a_stupid_plugin_i_turned_boring_checklists_into/" target="_blank" rel="noopener">(A stupid plugin) I turned boring checklists into ADHD slotmachine/Baltaro/pokemoncards. And i think it&#39;s a bit too adictive..</a></h3>
+<p class="sum">(video has audio) I&#39;m transitioning to obsidian as my personal workspace and in preparation for actual transfer of old tasks and projects and knowledge base from another app i&#39;ve came upon this video and that article . I think the video pretty much explains…</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/ObsidianMD/comments/1y9bd6r/a_stupid_plugin_i_turned_boring_checklists_into/" target="_blank" rel="noopener">Read on r/ObsidianMD ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="130f3387e29c" data-topic="obsidian" data-source="r/ObsidianMD" data-title="Building a dedicated Family Tree &amp; History plugin for Obsidian. Would you use this?">
+        <a class="media" href="https://www.reddit.com/r/ObsidianMD/comments/1y9alld/building_a_dedicated_family_tree_history_plugin/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/c404cc7d79a43b01.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/ObsidianMD</span><span>3 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/ObsidianMD/comments/1y9alld/building_a_dedicated_family_tree_history_plugin/" target="_blank" rel="noopener">Building a dedicated Family Tree &amp; History plugin for Obsidian. Would you use this?</a></h3>
+<p class="sum">Hey everyone! I&#39;m very into historical research and kept hitting a wall when trying to create timelines and family trees. Mermaid charts get messy, and creating separate files for every person in the tree clutters my vault instantly. So, I started building a…</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/ObsidianMD/comments/1y9alld/building_a_dedicated_family_tree_history_plugin/" target="_blank" rel="noopener">Read on r/ObsidianMD ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card extra" hidden data-id="f547ef9f9a6c" data-topic="obsidian" data-source="r/ObsidianMD" data-title="Just the casual growth of my overarching narrative 😅">
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/ObsidianMD</span><span>3 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/ObsidianMD/comments/1y8yabt/just_the_casual_growth_of_my_overarching_narrative/" target="_blank" rel="noopener">Just the casual growth of my overarching narrative 😅</a></h3>
+<p class="sum">At first is was just, take all the names from my iNotes app, and transfer it to a single note, cool? Great. Then I added my JJBA inspired part, which not only separates Espers (My version of stands) from their Users, but I also added one notes story, and the…</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/ObsidianMD/comments/1y8yabt/just_the_casual_growth_of_my_overarching_narrative/" target="_blank" rel="noopener">Read on r/ObsidianMD ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="more-row"><button class="pill more" type="button" aria-expanded="false">Show 1 more story</button></div>
+    <p class="allread">You're all caught up here.</p>
+  </div></section>
+  <section class="tile dark stationery" id="stationery"><div class="wrap">
+    <div class="tile-head">
+<div class="jp" lang="ja">文房具</div>      <h2>Japanese stationery</h2>
+      <p>Pens, inks, paper and journaling.</p>
+      <div class="count">8 stories · 8 more in reserve</div>
+    </div>
+    <div class="grid">
+      <article class="card lead has-img" data-id="63bcb2eb634d" data-topic="stationery" data-source="JetPens blog" data-title="The Best Multi-Surface Pens">
+        <a class="media" href="https://www.jetpens.com/blog/The-Best-Multi-Surface-Pens/pt/743" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/e79aed67ec5a5df8.webp" alt="" loading="eager" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">JetPens blog</span><span>2 days ago</span>
+          </div>
+          <h3><a href="https://www.jetpens.com/blog/The-Best-Multi-Surface-Pens/pt/743" target="_blank" rel="noopener">The Best Multi-Surface Pens</a></h3>
+<p class="sum">A good multi-surface pen is a necessity for writing on all kinds of non-paper media, like glass, metal, and plastic. Read on to see our multi-surface pen recommendations. For this guide, we prioritized pens that wrote easily and smoothly on different…</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.jetpens.com/blog/The-Best-Multi-Surface-Pens/pt/743" target="_blank" rel="noopener">Read on JetPens blog ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="7ec5e26491e5" data-topic="stationery" data-source="JetPens blog" data-title="JetPens Gives Program">
+        <div class="body">
+          <div class="meta">
+            <span class="src">JetPens blog</span><span>2 days ago</span>
+          </div>
+          <h3><a href="https://www.jetpens.com/blog/JetPens-Gives-Program/pt/970" target="_blank" rel="noopener">JetPens Gives Program</a></h3>
+<p class="sum">JetPens cares deeply about our community. Whether it’s giving to our neighbors or students in low-income schools worldwide, we created the JetPens Gives Program to send monetary or product donations to organizations that make a significant impact on the…</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.jetpens.com/blog/JetPens-Gives-Program/pt/970" target="_blank" rel="noopener">Read on JetPens blog ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="e5b1fc6fdd00" data-topic="stationery" data-source="The Pen Addict" data-title="Benu Pixie Magenta Madness Fountain Pen Giveaway">
+        <a class="media" href="https://www.penaddict.com/blog/2026/12/1/benu-pixie-magenta-madness-fountain-pen-giveaway" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/fc2a90dad532a29d.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">The Pen Addict</span><span>2 days ago</span>
+          </div>
+          <h3><a href="https://www.penaddict.com/blog/2026/12/1/benu-pixie-magenta-madness-fountain-pen-giveaway" target="_blank" rel="noopener">Benu Pixie Magenta Madness Fountain Pen Giveaway</a></h3>
+<p class="sum">The Benu Pixie is one of the more fun pocket pen releases in recent memory, and I have the final pen from a three-part set to give away this week. This Hot Pink pen features a translucent sparkly cap which transitions into a vibrant Pink barrel, and is fitted…</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.penaddict.com/blog/2026/12/1/benu-pixie-magenta-madness-fountain-pen-giveaway" target="_blank" rel="noopener">Read on The Pen Addict ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="444d3991343c" data-topic="stationery" data-source="The Well-Appointed Desk" data-title="Giveaway Winner: Ohuhu Alcohol Markers">
+        <a class="media" href="https://www.wellappointeddesk.com/2026/12/giveaway-winner-ohuhu-alcohol-markers/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/55fbb87277d8c46b.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">The Well-Appointed Desk</span><span>2 days ago</span>
+          </div>
+          <h3><a href="https://www.wellappointeddesk.com/2026/12/giveaway-winner-ohuhu-alcohol-markers/" target="_blank" rel="noopener">Giveaway Winner: Ohuhu Alcohol Markers</a></h3>
+<p class="sum">Thanks to everyone who entered last week’s giveaway for the Ohuhu set of 100 Alcohol Markers. I wish I had a set to share with everyone who wanted them, but I am gratified to make one 9-year old very happy! The winner has already been contact, but stay tuned…</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.wellappointeddesk.com/2026/12/giveaway-winner-ohuhu-alcohol-markers/" target="_blank" rel="noopener">Read on The Well-Appointed Desk ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="d185f1fcc4e7" data-topic="stationery" data-source="r/hobonichi" data-title="Testing out Hobonichi for the first time">
+        <a class="media" href="https://www.reddit.com/r/hobonichi/comments/1y9ocws/testing_out_hobonichi_for_the_first_time/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/87de2bc6371e2767.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/hobonichi</span><span>2 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/hobonichi/comments/1y9ocws/testing_out_hobonichi_for_the_first_time/" target="_blank" rel="noopener">Testing out Hobonichi for the first time</a></h3>
+<p class="sum">Hello! I’m coming fresh off using the giant size Happy Planner for the last three years, and decided to try and downsize for my own sanity (I wanted something I could tote to and from work easily). Several of the people I work with love their Weeks, and I was…</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/hobonichi/comments/1y9ocws/testing_out_hobonichi_for_the_first_time/" target="_blank" rel="noopener">Read on r/hobonichi ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="8c8be1d2eaf2" data-topic="stationery" data-source="r/hobonichi" data-title="2027 Set Up">
+        <a class="media" href="https://www.reddit.com/r/hobonichi/comments/1y9pbq9/2027_set_up/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/e4cbf9c3eaf4d8c0.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/hobonichi</span><span>2 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/hobonichi/comments/1y9pbq9/2027_set_up/" target="_blank" rel="noopener">2027 Set Up</a></h3>
+<p class="sum">My 2027 petit bloom weeks. 97 upvotes, 5 comments on r/hobonichi.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/hobonichi/comments/1y9pbq9/2027_set_up/" target="_blank" rel="noopener">Read on r/hobonichi ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="476580121713" data-topic="stationery" data-source="集まれ文具ラバーズ【文具店勤務13年目】" data-title="[New Colors for Juice Pens] 6 Crystal Colors Arrive! December Stationery New Releases | FriXion S...">
+        <a class="media" href="https://www.youtube.com/watch?v=q1GYDMvCTgc" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/77978f5fc2f9f055.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">集まれ文具ラバーズ【文具店勤務13年目】</span><span>2 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=q1GYDMvCTgc" target="_blank" rel="noopener">[New Colors for Juice Pens] 6 Crystal Colors Arrive! December Stationery New Releases | FriXion S...</a></h3>
+<p class="sum">(8,028 views)</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=q1GYDMvCTgc" target="_blank" rel="noopener">Watch on 集まれ文具ラバーズ【文具店勤務13年目】 ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="5a64a17263df" data-topic="stationery" data-source="r/hobonichi" data-title="It’s Time!!!">
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/hobonichi</span><span>3 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/hobonichi/comments/1y97m8y/its_time/" target="_blank" rel="noopener">It’s Time!!!</a></h3>
+<p class="sum">So excited to start my first Hobonichi! I’ve struggled keeping up with traditional planners historically, but I did bullet journal semi-consistently back in college. I think this will be the best of both worlds- structured enough that I don’t need to put in a…</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/hobonichi/comments/1y97m8y/its_time/" target="_blank" rel="noopener">Read on r/hobonichi ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card extra" hidden data-id="0080a21fd21a" data-topic="stationery" data-source="r/hobonichi" data-title="Happy “2027 Weeks Start Day” Eve to all who celebrate!">
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/hobonichi</span><span>3 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/hobonichi/comments/1y8toze/happy_2027_weeks_start_day_eve_to_all_who/" target="_blank" rel="noopener">Happy “2027 Weeks Start Day” Eve to all who celebrate!</a></h3>
+<p class="sum">Team Poppy Red here! Who’s with me and which Weeks is yours? 412 upvotes, 135 comments on r/hobonichi.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/hobonichi/comments/1y8toze/happy_2027_weeks_start_day_eve_to_all_who/" target="_blank" rel="noopener">Read on r/hobonichi ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card extra" hidden data-id="ca912a10fc2e" data-topic="stationery" data-source="r/hobonichi" data-title="Decorated and ready for 2027!">
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/hobonichi</span><span>3 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/hobonichi/comments/1y9em6f/decorated_and_ready_for_2027/" target="_blank" rel="noopener">Decorated and ready for 2027!</a></h3>
+<p class="sum">I finalized the back cover first and didn’t initially think all the stickers would end up cat themed. Still happy with where I’ve ended up. 🐱 Cheers and happy planning/journaling! 298 upvotes, 21 comments on r/hobonichi.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/hobonichi/comments/1y9em6f/decorated_and_ready_for_2027/" target="_blank" rel="noopener">Read on r/hobonichi ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card extra" hidden data-id="ac35957e5b65" data-topic="stationery" data-source="r/hobonichi" data-title="Excited for a New Planner Year!">
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/hobonichi</span><span>3 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/hobonichi/comments/1y9dnpz/excited_for_a_new_planner_year/" target="_blank" rel="noopener">Excited for a New Planner Year!</a></h3>
+<p class="sum">This is my first time using the Hobonichi Weeks and I’m so excited! I love that so many other people are excited too! ✨May all our plans come true!✨ 296 upvotes, 14 comments on r/hobonichi.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/hobonichi/comments/1y9dnpz/excited_for_a_new_planner_year/" target="_blank" rel="noopener">Read on r/hobonichi ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card extra" hidden data-id="a2d27484c92a" data-topic="stationery" data-source="r/hobonichi" data-title="My Hobonichi’s for next year 💚">
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/hobonichi</span><span>3 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/hobonichi/comments/1y8vazj/my_hobonichis_for_next_year/" target="_blank" rel="noopener">My Hobonichi’s for next year 💚</a></h3>
+<p class="sum">My a6 is last year—but it’s in Japanese and I only use the daily pages, so it doesn’t make any difference to me. I just cover the year on the front. It was like $10 on Amazon before the 2027 drop. Unintentional, but heavy on cat stickers apparently. 233…</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/hobonichi/comments/1y8vazj/my_hobonichis_for_next_year/" target="_blank" rel="noopener">Read on r/hobonichi ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img extra" hidden data-id="eafd00fc3539" data-topic="stationery" data-source="r/hobonichi" data-title="Today marks the end of my 2026 Hobonichi Weeks">
+        <a class="media" href="https://www.reddit.com/r/hobonichi/comments/1y8xptf/today_marks_the_end_of_my_2026_hobonichi_weeks/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/6fbb07b478a6e522.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/hobonichi</span><span>3 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/hobonichi/comments/1y8xptf/today_marks_the_end_of_my_2026_hobonichi_weeks/" target="_blank" rel="noopener">Today marks the end of my 2026 Hobonichi Weeks</a></h3>
+<p class="sum">If I write in it today, the 2027 Hobonichi Weeks will start tomorrow. I’ve already made a few mistakes, but I want to enjoy using my planner. 190 upvotes, 7 comments on r/hobonichi.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/hobonichi/comments/1y8xptf/today_marks_the_end_of_my_2026_hobonichi_weeks/" target="_blank" rel="noopener">Read on r/hobonichi ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img extra" hidden data-id="4c7bd6fac42f" data-topic="stationery" data-source="r/hobonichi" data-title="IT’S TIIIIIIIIIIME!!!!">
+        <a class="media" href="https://www.reddit.com/r/hobonichi/comments/1y9i6gm/its_tiiiiiiiiiime/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/43f456d642e0b772.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/hobonichi</span><span>3 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/hobonichi/comments/1y9i6gm/its_tiiiiiiiiiime/" target="_blank" rel="noopener">IT’S TIIIIIIIIIIME!!!!</a></h3>
+<p class="sum">My first time using the Weeks &amp; actually Hobonichi as a whole. I’m **loving** it. 🥰 148 upvotes, 11 comments on r/hobonichi.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/hobonichi/comments/1y9i6gm/its_tiiiiiiiiiime/" target="_blank" rel="noopener">Read on r/hobonichi ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img extra" hidden data-id="614ff9986339" data-topic="stationery" data-source="r/hobonichi" data-title="Show me your habit/chore trackers!">
+        <a class="media" href="https://www.reddit.com/r/hobonichi/comments/1y9kzae/show_me_your_habitchore_trackers/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/f7cfa88ad74cbb7e.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/hobonichi</span><span>3 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/hobonichi/comments/1y9kzae/show_me_your_habitchore_trackers/" target="_blank" rel="noopener">Show me your habit/chore trackers!</a></h3>
+<p class="sum">First weeks (and planner) and a little intimidated with how to set it up. Figure I’d use December as my “figure it the hell out” month. Also while everyone’s here, can anyone suggest a band to keep it shut and a pen holder? 119 upvotes, 50 comments on…</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/hobonichi/comments/1y9kzae/show_me_your_habitchore_trackers/" target="_blank" rel="noopener">Read on r/hobonichi ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img extra" hidden data-id="700ffba6f6eb" data-topic="stationery" data-source="r/hobonichi" data-title="Second year with Hobonichi Weeks.">
+        <a class="media" href="https://www.reddit.com/r/hobonichi/comments/1y9nwlm/second_year_with_hobonichi_weeks/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/69308b559562ca2d.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">r/hobonichi</span><span>3 days ago</span>
+<span class="kind">Discussion</span>          </div>
+          <h3><a href="https://www.reddit.com/r/hobonichi/comments/1y9nwlm/second_year_with_hobonichi_weeks/" target="_blank" rel="noopener">Second year with Hobonichi Weeks.</a></h3>
+<p class="sum">Some weeks in 2026 are empty; I hope that doesn&#39;t happen this year. I also love going overboard with stickers. 105 upvotes, 3 comments on r/hobonichi.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.reddit.com/r/hobonichi/comments/1y9nwlm/second_year_with_hobonichi_weeks/" target="_blank" rel="noopener">Read on r/hobonichi ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="more-row"><button class="pill more" type="button" aria-expanded="false">Show 8 more stories</button></div>
+    <p class="allread">You're all caught up here.</p>
+  </div></section>
+
+  <nav class="pager" aria-label="Other editions"><div class="wrap">
+<a class="pill" href="2026-12-01.html">‹ Tuesday 1 December</a>  </div></nav>
+<script type="application/json" id="pline-stories">[{"date": "2026-12-02", "id": "fe625c7f1e2d", "image": "thumbs/3f00f583191ed6b2.webp", "source": "befores \u0026 afters", "summary": "How ILM made this classic invisible effect. The post How they made the DeLorean land with no cuts appeared first on befores \u0026 afters .", "title": "How they made the DeLorean land with no cuts", "topic": "vfx", "url": "https://beforesandafters.com/2026/12/02/how-they-made-the-delorean-land-with-no-cuts/"}, {"date": "2026-12-02", "id": "ad70b1482c20", "image": "thumbs/77e8e6eba9cb4812.webp", "source": "befores \u0026 afters", "summary": "Check it out on the director\u0027s Instagram. The post Amazing VFX/SFX reel posted by Boots Riley for \u2018I Love Boosters\u2019 appeared first on befores \u0026 afters .", "title": "Amazing VFX/SFX reel posted by Boots Riley for \u2018I Love Boosters\u2019", "topic": "vfx", "url": "https://beforesandafters.com/2026/12/02/amazing-vfx-sfx-reel-posted-by-boots-riley-for-i-love-boosters/"}, {"date": "2026-12-01", "id": "73bc20a6b248", "image": "thumbs/0327903b222ce398.webp", "source": "befores \u0026 afters", "summary": "A deep dive into W\u0113t\u0101 FX\u2019s visual effects contributions to the film. The post \u2018Wildwood\u2019: adventures in VFX appeared first on befores \u0026 afters .", "title": "\u2018Wildwood\u2019: adventures in VFX", "topic": "vfx", "url": "https://beforesandafters.com/2026/12/01/wildwood-adventures-in-vfx/"}, {"date": "2026-12-02", "id": "f58d81f44157", "image": "thumbs/b4b5a1de9a55a060.webp", "source": "Cartoon Brew", "summary": "This year\u2019s Emmy winner for Outstanding Animated Program now streams on both services in the U.S. after Paramount acquired Warner Bros. Discovery.", "title": "\u2018South Park\u2019 Returns To HBO Max With All 29 Seasons And The Specials That Sparked A $200 Million Lawsuit", "topic": "vfx", "url": "https://www.cartoonbrew.com/streaming/south-park-hbo-max-paramount-plus-269926.html"}, {"date": "2026-12-02", "id": "7800935586fa", "source": "CG Channel", "summary": "Digi-doubles, digital water, and death-defying stunts: see how WeFX created 250 VFX shots for the hit Amazon Prime crime drama.", "title": "Watch WeFX\u2019s spectacular VFX breakdown for Reacher Season 4", "topic": "vfx", "url": "https://www.cgchannel.com/2026/12/watch-wefxs-spectacular-vfx-breakdown-for-reacher-season-4/"}, {"date": "2026-12-01", "id": "b0dd670ae4a8", "image": "thumbs/0e1e24d1e09be2ab.webp", "source": "Cartoon Brew", "summary": "Shelved by Warner Bros. in 2023, the Looney Tunes courtroom comedy gets an Oscar boost from a critics group whose last three picks won the award.", "title": "New York Film Critics Circle, Which Correctly Predicted The Last Three Oscar Winners, Names \u2018Coyote vs. Acme\u2019 Best Animated Film Of 2026", "topic": "vfx", "url": "https://www.cartoonbrew.com/feature-film/new-york-film-critics-circle-coyote-vs-acme-269914.html"}, {"date": "2026-12-01", "id": "bb3f201f6e66", "image": "thumbs/f16a88b559f8cd05.webp", "source": "Cartoon Brew", "summary": "We\u2019re kicking off December with an exclusive video conversation with Brad Bird and the Ray Gunn team about bringing a 1930s retro-futurist vision of the future to life. We also \u2026 Continued", "title": "\u2018Ray Gunn\u2019 Q\u0026A Clements\u2019 Disney Memoirs; A \u2018Hexed\u2019 Debut", "topic": "vfx", "url": "https://www.cartoonbrew.com/newsletter/ray-gunn-q-clements-disney-memoirs-a-hexed-debut-269908.html"}, {"date": "2026-12-01", "id": "93fab25200b4", "source": "CG Channel", "summary": "See how the studio created the cheering CG crowds for the racing sequences from the hit Amazon Prime Original motorsport drama.", "title": "Watch PFX\u2019s VFX breakdown for Drive: The Pretenders", "topic": "vfx", "url": "https://www.cgchannel.com/2026/12/watch-pfxs-vfx-breakdown-for-drive-the-pretenders/"}, {"date": "2026-12-01", "id": "e15aac75d015", "image": "thumbs/545511c5d62e6b39.webp", "source": "befores \u0026 afters", "summary": "Hugo and Ian break down river rafting with a T-rex, Gaussian splats, water sims and other classic CG dinosaur encounters. The post VFX Notes: behind the CG dinosaurs in \u2018Jurassic World Rebirth\u2019 appeared first on befores \u0026 afters .", "title": "VFX Notes: behind the CG dinosaurs in \u2018Jurassic World Rebirth\u2019", "topic": "vfx", "url": "https://beforesandafters.com/2026/12/01/vfx-notes-behind-the-cg-dinosaurs-in-jurassic-world-rebirth/"}, {"date": "2026-12-01", "id": "7ac1a5f580ef", "image": "thumbs/52dafe93684cab4a.webp", "source": "Cartoon Brew", "summary": "Inspired by Avignon\u2019s Mistral winds and graphic novels, six student filmmakers used CG animation to send a park\u2019s visitors soaring into unexpected encounters.", "title": "2027 Oscars Short Film Contenders: \u2018Windy Day\u2019 Directors Martin Chailloux, Ai Kim Crespin, Elise Golfouse, Chlo\u00e9 Lab, Hugo Taillez, And Camille Truding", "topic": "vfx", "url": "https://www.cartoonbrew.com/awards/windy-day-directors-oscar-shorts-interview-269898.html"}, {"date": "2026-12-01", "id": "ebcda7635211", "image": "thumbs/63eed24a7dceebb0.webp", "source": "Cartoon Brew", "summary": "Bird, Tony Fucile, Michal Makarewicz, and Doug Frankel joined us to discuss how classic Hollywood shaped the look of Netflix\u2019s animated sci-fi noir.", "title": "Brad Bird And The \u2018Ray Gunn\u2019 Team On Bringing A 1939 Vision Of The Future To Life (EXCLUSIVE VIDEO)", "topic": "vfx", "url": "https://www.cartoonbrew.com/interviews/ray-gunn-brad-bird-tony-fucile-michal-makarewicz-doug-frankel-269895.html"}, {"date": "2026-12-02", "id": "32ba23f5e6d1", "image": "thumbs/3d755a7ba127d8d4.webp", "kind": "video", "source": "Digital Domain", "summary": "Watch full VFX Breakdown: https://youtu.be/NnvEbvZsDdU #DisclosureDay #VFXBreakdown #VFX.", "title": "Creating a Photoreal Fairytale | Behind Disclosure Day | Digital Domain", "topic": "vfx", "url": "https://www.youtube.com/watch?v=ZgQfA-HqFn4"}, {"date": "2026-12-01", "id": "1173594a715e", "image": "thumbs/3d87a17636313b91.webp", "kind": "video", "source": "No The Robot", "summary": "(17,023 views)", "title": "How Wildwood Broke the Rules of Stop-Motion Animation", "topic": "vfx", "url": "https://www.youtube.com/watch?v=Q_295trzdcU"}, {"date": "2026-12-01", "id": "60826bef8fdd", "image": "thumbs/03a825b0d1654cdf.webp", "kind": "video", "source": "Samanta Films", "summary": "(32 views)", "title": "I Made a Dinosaur Movie at Home With 0 Budget - No AI, Full VFX Breakdown", "topic": "vfx", "url": "https://www.youtube.com/watch?v=24ZLvgM8I50"}, {"date": "2026-11-30", "id": "52575f88b6d7", "image": "thumbs/5916a53ec0f24554.webp", "kind": "reddit", "source": "r/vfx", "summary": "Hi lovely VFX people, Three weeks ago I shared Paint a plate here: you paint on the first frame of a plate, and LTX 2.5 carries the edit through the shot. After winning in 2 categories including \"open weights only\" at the latest ComfyUI contest, I tried to\u2026", "title": "FX artist here: I spent the last weeks making my open-source ComfyUI paint tool more usable on real plates (16 GB GPU, EXR in and out, layers and a matte for comp)", "topic": "vfx", "url": "https://www.reddit.com/r/vfx/comments/1y98d9f/fx_artist_here_i_spent_the_last_weeks_making_my/"}, {"date": "2026-11-27", "id": "aa5be5948e1f", "image": "thumbs/b98850c3f20b40d3.webp", "kind": "video", "source": "RED SIREN", "summary": "(13,830 views)", "title": "New Siren Head VFX - Was it worth it?", "topic": "vfx", "url": "https://www.youtube.com/watch?v=yjbcX65Nn7w"}, {"date": "2026-12-01", "id": "63bcb2eb634d", "image": "thumbs/e79aed67ec5a5df8.webp", "source": "JetPens blog", "summary": "A good multi-surface pen is a necessity for writing on all kinds of non-paper media, like glass, metal, and plastic. Read on to see our multi-surface pen recommendations. For this guide, we prioritized pens that wrote easily and smoothly on different\u2026", "title": "The Best Multi-Surface Pens", "topic": "stationery", "url": "https://www.jetpens.com/blog/The-Best-Multi-Surface-Pens/pt/743"}, {"date": "2026-12-01", "id": "7ec5e26491e5", "source": "JetPens blog", "summary": "JetPens cares deeply about our community. Whether it\u2019s giving to our neighbors or students in low-income schools worldwide, we created the JetPens Gives Program to send monetary or product donations to organizations that make a significant impact on the\u2026", "title": "JetPens Gives Program", "topic": "stationery", "url": "https://www.jetpens.com/blog/JetPens-Gives-Program/pt/970"}, {"date": "2026-12-01", "id": "e5b1fc6fdd00", "image": "thumbs/fc2a90dad532a29d.webp", "source": "The Pen Addict", "summary": "The Benu Pixie is one of the more fun pocket pen releases in recent memory, and I have the final pen from a three-part set to give away this week. This Hot Pink pen features a translucent sparkly cap which transitions into a vibrant Pink barrel, and is fitted\u2026", "title": "Benu Pixie Magenta Madness Fountain Pen Giveaway", "topic": "stationery", "url": "https://www.penaddict.com/blog/2026/12/1/benu-pixie-magenta-madness-fountain-pen-giveaway"}, {"date": "2026-12-01", "id": "444d3991343c", "image": "thumbs/55fbb87277d8c46b.webp", "source": "The Well-Appointed Desk", "summary": "Thanks to everyone who entered last week\u2019s giveaway for the Ohuhu set of 100 Alcohol Markers. I wish I had a set to share with everyone who wanted them, but I am gratified to make one 9-year old very happy! The winner has already been contact, but stay tuned\u2026", "title": "Giveaway Winner: Ohuhu Alcohol Markers", "topic": "stationery", "url": "https://www.wellappointeddesk.com/2026/12/giveaway-winner-ohuhu-alcohol-markers/"}, {"date": "2026-12-01", "id": "d185f1fcc4e7", "image": "thumbs/87de2bc6371e2767.webp", "kind": "reddit", "source": "r/hobonichi", "summary": "Hello! I\u2019m coming fresh off using the giant size Happy Planner for the last three years, and decided to try and downsize for my own sanity (I wanted something I could tote to and from work easily). Several of the people I work with love their Weeks, and I was\u2026", "title": "Testing out Hobonichi for the first time", "topic": "stationery", "url": "https://www.reddit.com/r/hobonichi/comments/1y9ocws/testing_out_hobonichi_for_the_first_time/"}, {"date": "2026-12-01", "id": "8c8be1d2eaf2", "image": "thumbs/e4cbf9c3eaf4d8c0.webp", "kind": "reddit", "source": "r/hobonichi", "summary": "My 2027 petit bloom weeks. 97 upvotes, 5 comments on r/hobonichi.", "title": "2027 Set Up", "topic": "stationery", "url": "https://www.reddit.com/r/hobonichi/comments/1y9pbq9/2027_set_up/"}, {"date": "2026-12-01", "id": "476580121713", "image": "thumbs/77978f5fc2f9f055.webp", "kind": "video", "source": "\u96c6\u307e\u308c\u6587\u5177\u30e9\u30d0\u30fc\u30ba\u3010\u6587\u5177\u5e97\u52e4\u52d913\u5e74\u76ee\u3011", "summary": "(8,028 views)", "title": "[New Colors for Juice Pens] 6 Crystal Colors Arrive! December Stationery New Releases | FriXion S...", "topic": "stationery", "url": "https://www.youtube.com/watch?v=q1GYDMvCTgc"}, {"date": "2026-11-30", "id": "5a64a17263df", "kind": "reddit", "source": "r/hobonichi", "summary": "So excited to start my first Hobonichi! I\u2019ve struggled keeping up with traditional planners historically, but I did bullet journal semi-consistently back in college. I think this will be the best of both worlds- structured enough that I don\u2019t need to put in a\u2026", "title": "It\u2019s Time!!!", "topic": "stationery", "url": "https://www.reddit.com/r/hobonichi/comments/1y97m8y/its_time/"}, {"date": "2026-11-30", "id": "0080a21fd21a", "kind": "reddit", "source": "r/hobonichi", "summary": "Team Poppy Red here! Who\u2019s with me and which Weeks is yours? 412 upvotes, 135 comments on r/hobonichi.", "title": "Happy \u201c2027 Weeks Start Day\u201d Eve to all who celebrate!", "topic": "stationery", "url": "https://www.reddit.com/r/hobonichi/comments/1y8toze/happy_2027_weeks_start_day_eve_to_all_who/"}, {"date": "2026-11-30", "id": "ca912a10fc2e", "kind": "reddit", "source": "r/hobonichi", "summary": "I finalized the back cover first and didn\u2019t initially think all the stickers would end up cat themed. Still happy with where I\u2019ve ended up. \ud83d\udc31 Cheers and happy planning/journaling! 298 upvotes, 21 comments on r/hobonichi.", "title": "Decorated and ready for 2027!", "topic": "stationery", "url": "https://www.reddit.com/r/hobonichi/comments/1y9em6f/decorated_and_ready_for_2027/"}, {"date": "2026-11-30", "id": "ac35957e5b65", "kind": "reddit", "source": "r/hobonichi", "summary": "This is my first time using the Hobonichi Weeks and I\u2019m so excited! I love that so many other people are excited too! \u2728May all our plans come true!\u2728 296 upvotes, 14 comments on r/hobonichi.", "title": "Excited for a New Planner Year!", "topic": "stationery", "url": "https://www.reddit.com/r/hobonichi/comments/1y9dnpz/excited_for_a_new_planner_year/"}, {"date": "2026-11-30", "id": "a2d27484c92a", "kind": "reddit", "source": "r/hobonichi", "summary": "My a6 is last year\u2014but it\u2019s in Japanese and I only use the daily pages, so it doesn\u2019t make any difference to me. I just cover the year on the front. It was like $10 on Amazon before the 2027 drop. Unintentional, but heavy on cat stickers apparently. 233\u2026", "title": "My Hobonichi\u2019s for next year \ud83d\udc9a", "topic": "stationery", "url": "https://www.reddit.com/r/hobonichi/comments/1y8vazj/my_hobonichis_for_next_year/"}, {"date": "2026-11-30", "id": "eafd00fc3539", "image": "thumbs/6fbb07b478a6e522.webp", "kind": "reddit", "source": "r/hobonichi", "summary": "If I write in it today, the 2027 Hobonichi Weeks will start tomorrow. I\u2019ve already made a few mistakes, but I want to enjoy using my planner. 190 upvotes, 7 comments on r/hobonichi.", "title": "Today marks the end of my 2026 Hobonichi Weeks", "topic": "stationery", "url": "https://www.reddit.com/r/hobonichi/comments/1y8xptf/today_marks_the_end_of_my_2026_hobonichi_weeks/"}, {"date": "2026-11-30", "id": "4c7bd6fac42f", "image": "thumbs/43f456d642e0b772.webp", "kind": "reddit", "source": "r/hobonichi", "summary": "My first time using the Weeks \u0026 actually Hobonichi as a whole. I\u2019m **loving** it. \ud83e\udd70 148 upvotes, 11 comments on r/hobonichi.", "title": "IT\u2019S TIIIIIIIIIIME!!!!", "topic": "stationery", "url": "https://www.reddit.com/r/hobonichi/comments/1y9i6gm/its_tiiiiiiiiiime/"}, {"date": "2026-11-30", "id": "614ff9986339", "image": "thumbs/f7cfa88ad74cbb7e.webp", "kind": "reddit", "source": "r/hobonichi", "summary": "First weeks (and planner) and a little intimidated with how to set it up. Figure I\u2019d use December as my \u201cfigure it the hell out\u201d month. Also while everyone\u2019s here, can anyone suggest a band to keep it shut and a pen holder? 119 upvotes, 50 comments on\u2026", "title": "Show me your habit/chore trackers!", "topic": "stationery", "url": "https://www.reddit.com/r/hobonichi/comments/1y9kzae/show_me_your_habitchore_trackers/"}, {"date": "2026-11-30", "id": "700ffba6f6eb", "image": "thumbs/69308b559562ca2d.webp", "kind": "reddit", "source": "r/hobonichi", "summary": "Some weeks in 2026 are empty; I hope that doesn\u0027t happen this year. I also love going overboard with stickers. 105 upvotes, 3 comments on r/hobonichi.", "title": "Second year with Hobonichi Weeks.", "topic": "stationery", "url": "https://www.reddit.com/r/hobonichi/comments/1y9nwlm/second_year_with_hobonichi_weeks/"}, {"date": "2026-12-01", "id": "056bd91e0b2c", "source": "CG Channel", "summary": "Promising, production-proven tool simulates interactions between fire, water, sand, cloth and rigid bodies for serious VFX work.", "title": "Check out neat new Blender multiphysics add-on Flo-Dynamics", "topic": "pipeline", "url": "https://www.cgchannel.com/2026/12/check-out-neat-new-blender-multiphysics-add-on-flo-dynamics/"}, {"date": "2026-12-01", "id": "cff6ad285664", "image": "thumbs/8c0d1e60151b710a.webp", "kind": "video", "source": "Konstantin Magnus", "summary": "(1,276 views)", "title": "Smooth Relative Neighbourhood Graphs with VEX \u2013 Houdini Tutorial", "topic": "pipeline", "url": "https://www.youtube.com/watch?v=VkGERhjcUIE"}, {"date": "2026-12-02", "id": "fe4e249f186b", "image": "thumbs/5e139b047a508312.webp", "kind": "video", "source": "cgside", "summary": "(1,270 views)", "title": "Processing Assets In Houdini - Free Lesson", "topic": "pipeline", "url": "https://www.youtube.com/watch?v=ChBdEWMVErg"}, {"date": "2026-12-02", "id": "3b19d7100301", "image": "thumbs/4e5e3f07672c0c2d.webp", "kind": "video", "source": "SALT SHACK - EDUCATION", "summary": "(363 views)", "title": "How Harry Houdini challenged fortune tellers \ud83d\udd2e", "topic": "pipeline", "url": "https://www.youtube.com/watch?v=5mGNpe_-G40"}, {"date": "2026-12-02", "id": "b2a3b507773d", "image": "thumbs/5cd022f78241a7e7.webp", "kind": "video", "source": "Yuliya Grishina", "summary": "(8 views)", "title": "My RBD and Flip simulations in Houdini: Eyes in the substance (Creating shots for video)", "topic": "pipeline", "url": "https://www.youtube.com/watch?v=NKXbmJSILJI"}, {"date": "2026-11-30", "id": "bfbe9f0982d2", "kind": "reddit", "source": "r/Houdini", "summary": "Hey everyone! I\u0027m fairly new to Houdini simulations, and I\u0027m currently trying to achieve a wax dripping effect for a static render. I\u0027ve been experimenting with a FLIP solver, mainly playing around with the viscosity attribute, but I\u0027m wondering if there\u0027s a\u2026", "title": "Candle wax dripping", "topic": "pipeline", "url": "https://www.reddit.com/r/Houdini/comments/1y9f4mc/candle_wax_dripping/"}, {"date": "2026-11-29", "id": "0001d45bab58", "image": "thumbs/7c91495e82e09dc0.webp", "kind": "reddit", "source": "r/Houdini", "summary": "I made quick breakdown house breakdown sim i made 186 upvotes, 9 comments on r/Houdini.", "title": "Breakdown", "topic": "pipeline", "url": "https://www.reddit.com/r/Houdini/comments/1y8pj8g/breakdown/"}, {"date": "2026-11-28", "id": "83e21a2565b3", "image": "thumbs/177072ce2140f40e.webp", "kind": "video", "source": "iverson haze", "summary": "(467 views)", "title": "slow dance in the dark -JOJI: SOLARIS Kaohsiung 20261127 ", "topic": "pipeline", "url": "https://www.youtube.com/watch?v=RQnr6KcAKMc"}, {"date": "2026-11-30", "id": "368ead42fcfd", "kind": "reddit", "source": "r/ObsidianMD", "summary": "Hi everyone! I love using Obsidian on desktop, but browsing and navigating my vault on my phone always felt a bit clunky compared to native mobile note apps. So I built **Mobile Home** \u2014 a redesigned, mobile-first home screen and file browser for Obsidian (it\u2026", "title": "Made Obsidian mobile feel more like a native note app \u2014 Mobile Home", "topic": "obsidian", "url": "https://www.reddit.com/r/ObsidianMD/comments/1y92olx/made_obsidian_mobile_feel_more_like_a_native_note/"}, {"date": "2026-11-30", "id": "445bf4ce485f", "image": "thumbs/e87e127bcca496b1.webp", "kind": "reddit", "source": "r/ObsidianMD", "summary": "My son started German this year. Every week he gets a new list of words and types them into Obsidian as a small table, German on the left and English on the right. Before a test he would ask me to quiz him, or open an app where he had to type the same words\u2026", "title": "My son is learning German words, so I made him a flashcard plugin for Obsidian", "topic": "obsidian", "url": "https://www.reddit.com/r/ObsidianMD/comments/1y990w1/my_son_is_learning_german_words_so_i_made_him_a/"}, {"date": "2026-11-30", "id": "342257366253", "kind": "reddit", "source": "r/ObsidianMD", "summary": "Hi! I\u0027m Elliott. This time I made a whole galaxy. The default graph view always looked like a ball of dots to me. So I made \u0027vault orrery\u0027, a 3D graph view where your vault becomes a star system. **What it does** **1.** **Folders are stars, notes are\u2026", "title": "[Vault Orrery] My Obsidian vault became a universe!", "topic": "obsidian", "url": "https://www.reddit.com/r/ObsidianMD/comments/1y96gcl/vault_orrery_my_obsidian_vault_became_a_universe/"}, {"date": "2026-12-02", "id": "84ad4f8c6575", "image": "thumbs/4a56f39406f99001.webp", "kind": "video", "source": "Ask Randy", "summary": "(2 views)", "title": "How to Create Task Notes in Obsidian (Full Guide)", "topic": "obsidian", "url": "https://www.youtube.com/watch?v=NsvQOkjAows"}, {"date": "2026-12-02", "id": "377dd73fba4f", "image": "thumbs/1a4ae2c3e06fdd21.webp", "kind": "video", "source": "FineNotes", "summary": "(7 views)", "title": "Free Note Taking App for iPad: FineNotes 3.0 in Obsidian (Handwriting, PDFs, Beautify)", "topic": "obsidian", "url": "https://www.youtube.com/watch?v=JBYcVtHTthA"}, {"date": "2026-12-01", "id": "1973e2150858", "image": "thumbs/3e7c1a172b1ec2a4.webp", "kind": "video", "source": "I Tech AI", "summary": "(15 views)", "title": "Free Claude Code: Connect Your Obsidian Vault (Official Skills Plugin)", "topic": "obsidian", "url": "https://www.youtube.com/watch?v=J1MKsB_KZUY"}, {"date": "2026-11-30", "id": "9a42f94dc578", "image": "thumbs/f25ca1f6f358d5b3.webp", "kind": "reddit", "source": "r/ObsidianMD", "summary": "(video has audio) I\u0027m transitioning to obsidian as my personal workspace and in preparation for actual transfer of old tasks and projects and knowledge base from another app i\u0027ve came upon this video and that article . I think the video pretty much explains\u2026", "title": "(A stupid plugin) I turned boring checklists into ADHD slotmachine/Baltaro/pokemoncards. And i think it\u0027s a bit too adictive..", "topic": "obsidian", "url": "https://www.reddit.com/r/ObsidianMD/comments/1y9bd6r/a_stupid_plugin_i_turned_boring_checklists_into/"}, {"date": "2026-11-30", "id": "130f3387e29c", "image": "thumbs/c404cc7d79a43b01.webp", "kind": "reddit", "source": "r/ObsidianMD", "summary": "Hey everyone! I\u0027m very into historical research and kept hitting a wall when trying to create timelines and family trees. Mermaid charts get messy, and creating separate files for every person in the tree clutters my vault instantly. So, I started building a\u2026", "title": "Building a dedicated Family Tree \u0026 History plugin for Obsidian. Would you use this?", "topic": "obsidian", "url": "https://www.reddit.com/r/ObsidianMD/comments/1y9alld/building_a_dedicated_family_tree_history_plugin/"}, {"date": "2026-11-30", "id": "f547ef9f9a6c", "kind": "reddit", "source": "r/ObsidianMD", "summary": "At first is was just, take all the names from my iNotes app, and transfer it to a single note, cool? Great. Then I added my JJBA inspired part, which not only separates Espers (My version of stands) from their Users, but I also added one notes story, and the\u2026", "title": "Just the casual growth of my overarching narrative \ud83d\ude05", "topic": "obsidian", "url": "https://www.reddit.com/r/ObsidianMD/comments/1y8yabt/just_the_casual_growth_of_my_overarching_narrative/"}]</script>
+</main>
+
+<footer><div class="wrap">
+<p>Edition compiled 2026-12-03 at 02:50 (Pacific/Auckland) from 40 of 40 sources, tuned by 11 likes and 0 “less like this”. Summaries are paraphrased; tap a headline for the original. Pictures are thumbnails of each article's own preview image.</p>  <p>Read stories, votes and saves are remembered on this device, and synced through GitHub once a device is connected under Likes. <a href="https://github.com/Alt-Py/PLINE">How Pline works</a></p>
+</div></footer>
+
+<dialog id="likesDialog" aria-labelledby="likesTitle">
+  <form method="dialog" class="sheet" id="likesForm">
+    <h2 id="likesTitle">Likes, saves and sync</h2>
+    <p>Tap <b>More like this</b> or <b>Less like this</b> on any story and Pline learns your taste, by source and by subject. Tap the <b>bookmark</b> to keep a story on your <a href="saved.html">Saved</a> page.</p>
+    <p id="likesCount">No votes or saves yet.</p>
+    <p>Everything is kept on this device. To share it with your other devices and with tomorrow's edition, connect a GitHub token once on each device:</p>
+    <ol>
+      <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub › Fine-grained tokens › Generate new token</a>.</li>
+      <li>Repository access: <b>Only select repositories › PLINE</b>.</li>
+      <li>Permissions: <b>Issues › Read and write</b>. Nothing else.</li>
+      <li>Paste the token below. It stays in this browser only.</li>
+    </ol>
+    <div class="row">
+      <input id="tokenInput" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" aria-label="GitHub token">
+      <button class="pill primary" id="saveToken" type="button">Connect</button>
+    </div>
+    <div class="status" id="likesStatus" role="status"></div>
+    <div class="row">
+      <button class="pill" id="sendNow" type="button">Send now</button>
+      <button class="pill" id="forgetToken" type="button">Disconnect this device</button>
+      <button class="pill" value="close" style="margin-left:auto">Done</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>
