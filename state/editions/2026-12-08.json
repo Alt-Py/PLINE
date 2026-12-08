@@ -1,0 +1,541 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T17:58:51+13:00",
+ "headline": "47 stories from 20 sources.",
+ "writer": null,
+ "sources_ok": 39,
+ "sources_total": 40,
+ "source_errors": {
+  "r/GraphicsProgramming": "no stories found"
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "c0b7727adf62",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "New featurette on the VFX of ‘The Odyssey’",
+   "url": "https://beforesandafters.com/2026/12/08/new-featurette-on-the-vfx-of-the-odyssey/",
+   "summary": "This official featurette concentrates on the Cyclops, and other visual effects. The post New featurette on the VFX of ‘The Odyssey’ appeared first on befores & afters .",
+   "date": "2026-12-08",
+   "image": "thumbs/44e1a6caab90ed2c.webp"
+  },
+  {
+   "id": "671efd3c9ba8",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "Reallusion Launches Voice Performer: Evolving Audio2Face into Expressive Facial Performance",
+   "url": "https://beforesandafters.com/2026/12/08/reallusion-launches-voice-performer-evolving-audio2face-into-expressive-facial-performance/",
+   "summary": "Reallusion has announced the launch of Voice Performer, a director-level audio-to-animation engine built into iClone. The post Reallusion Launches Voice Performer: Evolving Audio2Face into Expressive Facial Performance appeared first on befores & afters .",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "36c3ea933d9d",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Our Annual Look At The Year’s Oscar-Qualified Animated Shorts: 43 Profiles (And Counting)",
+   "url": "https://www.cartoonbrew.com/awards/animated-shorts-oscars-interviews-270223.html",
+   "summary": "As Academy shortlist voting opens, catch up on our filmmaker interviews and go behind the scenes with this year’s animated short contenders.",
+   "date": "2026-12-07",
+   "image": "thumbs/8d3dee45c420288a.webp"
+  },
+  {
+   "id": "408b71135590",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Netflix Unveils Rich Moore’s ‘Eddie and the Beanstalk,’ Dates ‘Motel Transylvania,’ and Sets New ‘Sing’ and ‘Steps’ Shorts",
+   "url": "https://www.cartoonbrew.com/streaming/netflix-eddie-and-the-beanstalk-kids-and-family-slate-270184.html",
+   "summary": "Netflix’s latest kids and family slate update includes early looks at upcoming features and series, returning preschool favorites, and more games for 2027.",
+   "date": "2026-12-07",
+   "image": "thumbs/f7b5c45a0c5851a1.webp"
+  },
+  {
+   "id": "e3057d2639d7",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Disney’s ‘Hexed’ Drops 64% In Its Second Weekend, Falls Behind ‘Wish’",
+   "url": "https://www.cartoonbrew.com/box-office-report/hexed-box-office-second-weekend-drop-270210.html",
+   "summary": "Disney’s latest animated original has grossed $85.1 million worldwide against a reported $200 million budget as the post-Thanksgiving box office slows.",
+   "date": "2026-12-07",
+   "image": "thumbs/c569ce7ff8d6d3d3.webp"
+  },
+  {
+   "id": "bd57923bc7c6",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "Vought Rising",
+   "url": "https://www.artofvfx.com/vought-rising/",
+   "summary": "Get ready to travel back to the 1950s and discover the dark origins of the infamous superhero corporation with the first trailer for Vought Rising, the new series set in the bloody and twisted universe of The Boys! Vought Rising explores the dark origins of…",
+   "date": "2026-12-07",
+   "image": "thumbs/cc764ea0f385f6f1.webp"
+  },
+  {
+   "id": "39d749c853fd",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "Panic Carefully",
+   "url": "https://www.artofvfx.com/panic-carefully/",
+   "summary": "Julia Roberts and director Sam Esmail are back together after their collaboration on Leave the World Behind! Get your first glimpse of Panic Carefully, an upcoming thriller centered on the hunt for a cyberterrorist. Following their collaboration on Leave the…",
+   "date": "2026-12-07",
+   "image": "thumbs/871ae9b8b3376ccf.webp"
+  },
+  {
+   "id": "06444fde7018",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "Spider-Man: Beyond the Spider-Verse",
+   "url": "https://www.artofvfx.com/spider-man-beyond-the-spider-verse/",
+   "summary": "The journey through the multiverse is far from over! With his father’s life at stake, our young superhero must fight to change his destiny. Discover the new trailer for Spider-Man: Beyond the Spider-Verse, the highly anticipated third installment in the…",
+   "date": "2026-12-07",
+   "image": "thumbs/11ac135047f0ed86.webp"
+  },
+  {
+   "id": "f64b6009248a",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "‘Iron Boy’ Wins L.A. Film Critics’ Animation Award In A Wide Open Awards Season",
+   "url": "https://www.cartoonbrew.com/awards/iron-boy-la-film-critics-animation-award-270206.html",
+   "summary": "The Annecy standout is the third film in less than a week to win a major U.S. animation award, with a record 38 features eligible for the Oscar.",
+   "date": "2026-12-07",
+   "image": "thumbs/a1365f027c20044e.webp",
+   "extra": true
+  },
+  {
+   "id": "62cb7bebc688",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "The New York Times Acquires Letterboxd For $330 Million",
+   "url": "https://www.cartoonbrew.com/reviews-2/new-york-times-buys-letterboxd-270202.html",
+   "summary": "The film diary’s founders will continue to run the platform from New Zealand, and its 35 million users will still be able to use it for free.",
+   "date": "2026-12-07",
+   "image": "thumbs/1cc71194db725883.webp",
+   "extra": true
+  },
+  {
+   "id": "43c38c86228e",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "‘Toy Story 5’ Leads Animated Films With Three Golden Globe Nominations, ‘Wildwood’ Gets Two",
+   "url": "https://www.cartoonbrew.com/awards/golden-globe-animation-nominations-2026-270197.html",
+   "summary": "‘Iron Boy’ joins the animated feature lineup after its L.A. critics win, while songs from ‘Wildwood’ and ‘Toy Story 5’ are up for Best Original Song.",
+   "date": "2026-12-07",
+   "image": "thumbs/b3530e3bad7c831f.webp",
+   "extra": true
+  },
+  {
+   "id": "244fe2635a9a",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "2027 Oscars Short Film Contenders: ‘Gauze’ Directors Noran Fikri Alezabi, Nicholas Arujah, Xinyue Ma, Yulin Yue, And Xiaonan Zhou",
+   "url": "https://www.cartoonbrew.com/awards/gauze-gobelins-student-directors-270185.html",
+   "summary": "Watercolor textures frame a Palestinian swimmer’s struggle for survival in a student film shaped by real events, family testimony, and recordings from Gaza.",
+   "date": "2026-12-07",
+   "image": "thumbs/69502dc6ae7eca0d.webp",
+   "extra": true
+  },
+  {
+   "id": "cfec79fc3f4b",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Phil Lord And Chris Miller On The Challenges Of Animating ‘Spider-Man: Beyond The Spider-Verse’ For IMAX As First Teaser Debuts Online",
+   "url": "https://www.cartoonbrew.com/feature-film/beyond-the-spider-verse-trailer-phil-lord-chris-miller-270179.html",
+   "summary": "A 40-foot face calls for more detail and just as much subtlety; the producers explain how they brought intimate performances to the giant screen.",
+   "date": "2026-12-07",
+   "image": "thumbs/ac1734dd18efd88a.webp",
+   "extra": true
+  },
+  {
+   "id": "c4adfb23c294",
+   "topic": "vfx",
+   "source": "Samanta Films",
+   "title": "Before and After: Dinosaurs in My Short Film | VFX Behind The Scenes",
+   "url": "https://www.youtube.com/watch?v=iAaDLyVJK1E",
+   "summary": "(62 views)",
+   "date": "2026-12-07",
+   "image": "thumbs/c23b127c777c09d7.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "0bd9d8ef7365",
+   "topic": "vfx",
+   "source": "Fame Focus",
+   "title": "Deadpool And Wolverine Before And After VFX",
+   "url": "https://www.youtube.com/watch?v=0u_cN13M97U",
+   "summary": "(5,715 views)",
+   "date": "2026-12-07",
+   "image": "thumbs/144904d0becd0d68.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "af6020f60a4c",
+   "topic": "vfx",
+   "source": "JonVfx&Chill",
+   "title": "Why This Dystopian Teaser Feels Like a NETFLIX Series (VFX Breakdown)",
+   "url": "https://www.youtube.com/watch?v=m5HCwF7TD8w",
+   "summary": "(278 views)",
+   "date": "2026-12-07",
+   "image": "thumbs/cc79ced6844901da.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "9e337e1ecfae",
+   "topic": "stationery",
+   "source": "The Pen Addict",
+   "title": "uniball ZENTO Flow 3 Color Multi Pen Review",
+   "url": "https://www.penaddict.com/blog/2026/12/7/uniball-zento-flow-3-color-multi-pen-review",
+   "summary": "It’s the Zento’s world , and I’m buckled up for the ride! The Zento is uniball’s most marketable pen product since … I guess the One? The One is only a year or two older than the Zento, and had plenty of its own marketing push - and cool pen barrels - but the…",
+   "date": "2026-12-07",
+   "image": "thumbs/b7bc38fa6e8d2768.webp"
+  },
+  {
+   "id": "3922b6393ab3",
+   "topic": "stationery",
+   "source": "The Well-Appointed Desk",
+   "title": "Giveaway: Aura Estelle B6 Magnet Daily Planner",
+   "url": "https://www.wellappointeddesk.com/2026/12/giveaway-aura-estelle-b6-magnet-daily-planner/",
+   "summary": "I have waxed poetic about my love for the Aura Estelle B6 Magnet Planner ($59.95) all year. It combines all the features people love about Hobonichi Techo and Weeks planners into one book and removes all the quotes that take up space then adds in a 2-page…",
+   "date": "2026-12-07",
+   "image": "thumbs/c3adae01fb4d5519.webp"
+  },
+  {
+   "id": "2b5847212f15",
+   "topic": "stationery",
+   "source": "The Well-Appointed Desk",
+   "title": "The 12 Days of Inkmas!",
+   "url": "https://www.wellappointeddesk.com/2026/12/the-12-days-of-inkmas/",
+   "summary": "Tomorrow is the kick-off to our annual Inkmas — our chance to review all those inks we’ve ben hoarding all year. We will feature a variety of new-to-us inks, old favorites and even a few round-ups of our favorites from the past year. We hope you’ll enjoy our…",
+   "date": "2026-12-07",
+   "image": "thumbs/c5d2596730791b07.webp"
+  },
+  {
+   "id": "7d0bd70b802e",
+   "topic": "stationery",
+   "source": "職場の悲しみ",
+   "title": "俺が元伝説のエンジニアだと知らない部下30人「無能な部長の下では働けません」俺「わかった」→翌日、全員の退職届を受理した結果…",
+   "url": "https://www.youtube.com/watch?v=imsCMdNDyNA",
+   "summary": "(3 views)",
+   "date": "2026-12-07",
+   "image": "thumbs/d42bacffa15dd586.webp",
+   "kind": "video"
+  },
+  {
+   "id": "825f2d4d6ef2",
+   "topic": "stationery",
+   "source": "대홍단감자",
+   "title": "#8. 完璧主義 | ロースクール生のノート強迫を治した文房具 · ヘッドホン · 携帯用書見台 · デスクセットアップ · 手動スタンディングデスク · 2027年手帳",
+   "url": "https://www.youtube.com/watch?v=wZGMnJyQxPs",
+   "summary": "(4,633 views)",
+   "date": "2026-12-07",
+   "image": "thumbs/414ba427a378f63b.webp",
+   "kind": "video"
+  },
+  {
+   "id": "f7a817523509",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Preparing our weeks with friends",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yebgqx/preparing_our_weeks_with_friends/",
+   "summary": "We are three people not four it’s just the two of us had this year’s notebooks as well. But it was super fun! Father your friends in a cafeteria and journal! 768 upvotes, 23 comments on r/hobonichi.",
+   "date": "2026-12-06",
+   "image": "thumbs/b515a8d1ce9bde78.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "fc153d741d01",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "decorated the inner flaps of my weeks recently",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yecrwo/decorated_the_inner_flaps_of_my_weeks_recently/",
+   "summary": "I prefer to put stickers on the inner side of the cover than the outside. Let me say though, learning to use my stickers instead of hoarding them for the perfect use has been so freeing! 249 upvotes, 9 comments on r/hobonichi.",
+   "date": "2026-12-06",
+   "kind": "reddit"
+  },
+  {
+   "id": "46c777714415",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "A couple of spreads",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yeeplz/a_couple_of_spreads/",
+   "summary": "207 upvotes, 12 comments on r/hobonichi.",
+   "date": "2026-12-06",
+   "kind": "reddit"
+  },
+  {
+   "id": "08d1d0220320",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "December, Week 01",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ye4rgp/december_week_01/",
+   "summary": "194 upvotes, 8 comments on r/hobonichi.",
+   "date": "2026-12-06",
+   "image": "thumbs/5744d50f07b03a98.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "ca20b4d03fe8",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Next weeks layout out in my weeks",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ydx0jz/next_weeks_layout_out_in_my_weeks/",
+   "summary": "123 upvotes, 8 comments on r/hobonichi.",
+   "date": "2026-12-06",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "d02dcff9058b",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "First ever finished spread in my hobonichi weeks!!",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yediqr/first_ever_finished_spread_in_my_hobonichi_weeks/",
+   "summary": "111 upvotes, 3 comments on r/hobonichi.",
+   "date": "2026-12-06",
+   "image": "thumbs/b2f3397579b32e03.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "603a8e107f33",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "First week in my first weeks :)",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ye8ayn/first_week_in_my_first_weeks/",
+   "summary": "I hope the title isn’t too confusing lol, I’ve been having a lot of fun using my very first Hobonichi weeks as a planner and for little notes of my life! Also I wanna do more writing in Japanese for practice 😭 It’s so portable I love it, I hope I can keep…",
+   "date": "2026-12-06",
+   "image": "thumbs/7d0e373b8e59aea7.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "2b4d83734900",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Decorated mine today!",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ydwzex/decorated_mine_today/",
+   "summary": "New to hobonichi so starting with just a regular weeks. I have yet to write anything on the inside but finally committed to stickering the cover! I’m so happy with how it turned out ✨🖤 80 upvotes, 4 comments on r/hobonichi.",
+   "date": "2026-12-06",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "e1a5d0977153",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "2nd year using a Hobonichi- I’m starting this (December) year with my favorite sticker collage to date on the inside of my 2027 weeks 💕",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ye5703/2nd_year_using_a_hobonichi_im_starting_this/",
+   "summary": "59 upvotes, 2 comments on r/hobonichi.",
+   "date": "2026-12-06",
+   "image": "thumbs/aec2ab6cbeb84fd5.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "4e106bfad83f",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "December Monthly Page",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ye17a2/december_monthly_page/",
+   "summary": "For some reason, I've always had a hard time keeping a monthly planner... When I focus too much on my weekly planner, I tend to neglect it. For now, I think I'll just keep doing what I've always done: stamp the dates, write down my plans, and stick on my…",
+   "date": "2026-12-06",
+   "image": "thumbs/fd72f8552ef6a5f1.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "94d6fe161979",
+   "topic": "stationery",
+   "source": "꼬아름 Kko a reum",
+   "title": "JOURNAL | 11月の手帳・記録振り返り 📓",
+   "url": "https://www.youtube.com/watch?v=KnIetXMZbBA",
+   "summary": "(4,835 views)",
+   "date": "2026-12-06",
+   "image": "thumbs/15752f5fa9d1fd51.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "62ec4443c437",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "What do people ACTUALLY write in these apps?",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1ydy73b/what_do_people_actually_write_in_these_apps/",
+   "summary": "Genuine question!! I have Obsidian and use it daily - however I wouldn't consider myself a devoted 'note taker' if that makes sense. I mostly use the daily entries in Obsidian so I can journal, and my current organisation is pretty ugly (it's just a note that…",
+   "date": "2026-12-06",
+   "kind": "reddit"
+  },
+  {
+   "id": "8f6f2968d87b",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Guys I think I really love Obsidian....",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1ye02dr/guys_i_think_i_really_love_obsidian/",
+   "summary": "Coming from OneNote for a very very long time, I never thought I'd be able to switch to anything else... but one Excalidraw later, and the discovery of CSS snippets and plugins, and community and philosophy of this application and community at large and ...…",
+   "date": "2026-12-06",
+   "kind": "reddit"
+  },
+  {
+   "id": "c132860d3750",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "There is something that keeps popping up in my mind...",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1ye9ae6/there_is_something_that_keeps_popping_up_in_my/",
+   "summary": "I have seen many posts about notion that complaints how it's being enshittified and that there are now limits on the free plan, price increases and focus on AI. This happened to Evernote too and I wonder if that would happen to Obsidian. I know obsidian devs…",
+   "date": "2026-12-06",
+   "kind": "reddit"
+  },
+  {
+   "id": "e8ab3f6b08ff",
+   "topic": "obsidian",
+   "source": "Mike Schmitz",
+   "title": "Why Premade Obsidian Vaults Break (& How I Fixed It)",
+   "url": "https://www.youtube.com/watch?v=x4frOVSS2Ss",
+   "summary": "(310 views)",
+   "date": "2026-12-07",
+   "image": "thumbs/ba8845914a3bc081.webp",
+   "kind": "video"
+  },
+  {
+   "id": "c04cea578245",
+   "topic": "obsidian",
+   "source": "Bypass SEO",
+   "title": "The Hermes + Obsidian Setup I Wish I Had on Day One",
+   "url": "https://www.youtube.com/watch?v=hin_b-D0O9I",
+   "summary": "(4 views)",
+   "date": "2026-12-07",
+   "image": "thumbs/7334aa5928fbb5f7.webp",
+   "kind": "video"
+  },
+  {
+   "id": "4616f7b84d13",
+   "topic": "obsidian",
+   "source": "Bypass SEO",
+   "title": "Obsidian + Claude is now OFFICIAL (here's what it can do)",
+   "url": "https://www.youtube.com/watch?v=0R5i4ASlhGc",
+   "summary": "(1 views)",
+   "date": "2026-12-07",
+   "image": "thumbs/11b48220aa1f82bd.webp",
+   "kind": "video"
+  },
+  {
+   "id": "1735f5acd86c",
+   "topic": "obsidian",
+   "source": "Bypass SEO",
+   "title": "Claude Code Now Lives INSIDE Obsidian",
+   "url": "https://www.youtube.com/watch?v=pHSFmba9o6I",
+   "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+   "date": "2026-12-07",
+   "image": "thumbs/b4aeb6b17e6eb625.webp",
+   "kind": "video"
+  },
+  {
+   "id": "af94e4f4a2ed",
+   "topic": "obsidian",
+   "source": "AI Signal Lab",
+   "title": "Use Claude Code and ChatGPT in Obsidian: Official Obsidian Skills | AI Daily",
+   "url": "https://www.youtube.com/watch?v=6JuSzLaGvOA",
+   "summary": "(53 views)",
+   "date": "2026-12-02",
+   "image": "thumbs/ffe8b6bb0bedf4a7.webp",
+   "kind": "video"
+  },
+  {
+   "id": "3da5ad6be846",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Google Drive Docs now supports MD natively",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1ye26qe/google_drive_docs_now_supports_md_natively/",
+   "summary": "I previsouly wanted to use a google drive as my vault store but discovered it didnt markup MD files and wasnt happy with plugins. So I just explored this again, and Drive now supports markdown natively!!! This is ideal for me, to be able to access AND edit…",
+   "date": "2026-12-06",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "174082b8f320",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "1 month of note-taking; 225 notes.",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1ydt7hn/1_month_of_notetaking_225_notes/",
+   "summary": "I've learned to treat my mono-vault effectively like a personal wiki. Every note is dumped in the same folder, with their relationships communicated entirely through links. I find them either through search or by simply navigating starting at the note I…",
+   "date": "2026-12-05",
+   "image": "thumbs/9aba85435f7e9250.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "65a93a462e9c",
+   "topic": "pipeline",
+   "source": "Lumetrans - Topic",
+   "title": "- YouTube",
+   "url": "https://www.youtube.com/watch?v=YpZwjY_BW80",
+   "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+   "date": "2026-12-08",
+   "image": "thumbs/e63fae33ab239982.webp",
+   "kind": "video"
+  },
+  {
+   "id": "ddbd47ff4ddb",
+   "topic": "pipeline",
+   "source": "r/Houdini",
+   "title": "I built a motion design tool for Houdini",
+   "url": "https://www.reddit.com/r/Houdini/comments/1ydqpfn/i_built_a_motion_design_tool_for_houdini/",
+   "summary": "Motion design in Houdini can be slow. I built KeyBox to make it faster and more enjoyable. \\- Apply easing from a library of bezier shapes \\- Set an ease range on your motion \\- Preview the curve, or work live \\- Keep moving and stack motion Demo:…",
+   "date": "2026-12-05",
+   "image": "thumbs/00685d4a8ed0b4a1.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "d6605f828d49",
+   "topic": "pipeline",
+   "source": "amor nueva",
+   "title": "Dua Lipa - Houdini (Lyrics)",
+   "url": "https://www.youtube.com/watch?v=BiuHWJB3SSc",
+   "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+   "date": "2026-12-04",
+   "image": "thumbs/302f785139091fe3.webp",
+   "also": [
+    {
+     "source": "Farhan",
+     "url": "https://www.youtube.com/watch?v=7AFIWvafNZY"
+    },
+    {
+     "source": "bachata amor vista",
+     "url": "https://www.youtube.com/watch?v=kb-Kw7qUeAo"
+    },
+    {
+     "source": "amor nueva",
+     "url": "https://www.youtube.com/watch?v=-0Fuol0SLXo"
+    }
+   ],
+   "kind": "video"
+  },
+  {
+   "id": "2bdee5444f21",
+   "topic": "pipeline",
+   "source": "r/Houdini",
+   "title": "White water simulation Render",
+   "url": "https://www.reddit.com/r/Houdini/comments/1ydgjci/white_water_simulation_render/",
+   "summary": "What are the things which i need to correct 66 upvotes, 6 comments on r/Houdini.",
+   "date": "2026-12-05",
+   "image": "thumbs/571bd78cf7c59441.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "11fc103b7ae7",
+   "topic": "pipeline",
+   "source": "CG Vortex",
+   "title": "New Houdini Tool That brings blender Cycles to Houdini Solaris",
+   "url": "https://www.youtube.com/watch?v=MvCp_cuACDM",
+   "summary": "(1,051 views)",
+   "date": "2026-12-02",
+   "image": "thumbs/77f2ea20d9182fdf.webp",
+   "kind": "video"
+  }
+ ]
+}
