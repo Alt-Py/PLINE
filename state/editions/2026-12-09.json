@@ -1,0 +1,404 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T14:49:53+13:00",
+ "headline": "RenderMan 28 expands XPU for production, Spielberg's Disclosure Day gets VFX coverage, and a new MarkdownPoint plugin brings presentations to Obsidian.",
+ "writer": "claude-sonnet-5-5",
+ "sources_ok": 38,
+ "sources_total": 40,
+ "source_errors": {
+  "r/midori": "no stories found",
+  "r/vfx": "no stories found"
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "242897bda0de",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Notebook Navigator author launches MarkdownPoint, a presentation plugin with companion app",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1yf34n9/new_plugin_from_the_author_of_notebook_navigator/",
+   "summary": "The creator of Notebook Navigator releases MarkdownPoint, an Obsidian plugin plus Mac/PC companion app. It borrows features from Keynote, Motion, Blender and Figma to build animated presentations from notes.",
+   "date": "2026-12-07",
+   "image": "thumbs/952cab2ed0efee3d.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "ff9fbe0080fa",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Chemistry PhD student shares a customised Obsidian dashboard",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1yejryj/my_dashboard_as_a_chemistry_phd_student/",
+   "summary": "A modified Dashboard-Komorebi layout combined with the AnuPpuccin theme and custom artwork. It is a useful reference for anyone building a visual home page for their vault.",
+   "date": "2026-12-06",
+   "image": "thumbs/591de55f59889c06.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "7a5031bc300b",
+   "topic": "obsidian",
+   "source": "NS Studio",
+   "title": "Video: building a private offline AI second brain in Obsidian",
+   "url": "https://www.youtube.com/watch?v=lgqUFc70RJ4",
+   "summary": "A walkthrough of running a local AI setup against your vault so notes never leave your machine. Relevant if you want AI search without cloud services.",
+   "date": "2026-12-04",
+   "image": "thumbs/d1ccfdf011a852a5.webp",
+   "kind": "video"
+  },
+  {
+   "id": "3dbf8a091368",
+   "topic": "obsidian",
+   "source": "Bypass SEO",
+   "title": "Video demo of Claude working with an Obsidian vault",
+   "url": "https://www.youtube.com/watch?v=Jml885BJxa0",
+   "summary": "Shows how Claude can be connected to Obsidian notes for AI-assisted workflows. Hype-heavy in tone, but gives a quick look at the integration.",
+   "date": "2026-12-03",
+   "image": "thumbs/e72f76e442f7fa6a.webp",
+   "kind": "video"
+  },
+  {
+   "id": "243bb0664222",
+   "topic": "obsidian",
+   "source": "Ask Randy",
+   "title": "Guide to browsing and installing community themes in Obsidian",
+   "url": "https://www.youtube.com/watch?v=7XvRDP8_bLM",
+   "summary": "A short how-to for finding and applying community themes. Basic, but handy as a refresher.",
+   "date": "2026-12-03",
+   "image": "thumbs/212b77c656e7511d.webp",
+   "kind": "video"
+  },
+  {
+   "id": "d3c0799a668f",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "A year of anxiety tracking in a Hobonichi using the Shenko method",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yevre5/behold_a_year_of_tracking_anxiety_using_the/",
+   "summary": "A first-time Hobonichi user shows complete monthly colour graphs of how they felt over the year. A clear, reusable example of turning the yearly page spread into data.",
+   "date": "2026-12-07",
+   "kind": "reddit"
+  },
+  {
+   "id": "c201e305f085",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "340 days of mood colours in a Hobonichi year page",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yevts7/340_days_of_tracking_vibes/",
+   "summary": "Colouring the 365-day page by mood helped one user spot streaks of low days and respond with small restorative activities. A simple technique that visibly pays off.",
+   "date": "2026-12-07",
+   "image": "thumbs/d6a499d7d5dd4410.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "5f3758b582a3",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "Painting with fountain pen ink on watercolour paper",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1yeqvg3/painting_with_ink/",
+   "summary": "A watercolourist paints with Dominant Industry ink and shows its multi-tone shading and blue shift on watercolour paper versus Midori paper. A nice ink-and-paper pairing study.",
+   "date": "2026-12-07",
+   "image": "thumbs/e4d494a86b1d9dea.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "ea442e4db487",
+   "topic": "stationery",
+   "source": "Pilot",
+   "title": "Pilot releases limited-colour S20 wooden-barrel mechanical pencil",
+   "url": "https://www.pilot.co.jp/press_release/2026/12/09/s20.html",
+   "summary": "Pilot issues a limited-quantity colour of the S20, whose barrel is resin-impregnated birch wood. It is known for its natural grain and comfortable grip.",
+   "date": "2026-12-09",
+   "title_ja": "シャープペンシル『S20(エストゥエンティ)』限定色発売",
+   "image": "thumbs/21ec62ea380a76bf.webp"
+  },
+  {
+   "id": "e82c3cea4180",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "Teal Pilot Custom 74 paired with Iroshizuku Sui-gyoku",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1yeszr3/pc_74_iro_suigyoku/",
+   "summary": "A Japanese pen and ink combo that matches well, with the owner reporting it looks great together. Good inspiration for colour pairing.",
+   "date": "2026-12-07",
+   "image": "thumbs/bd62352ffe18a6f2.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "2fd2e45b3fb0",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Ideas wanted for the side page in Hobonichi Weeks",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yegclz/ideas_for_the_side_page_on_weeks/",
+   "summary": "A third-year Weeks user who journals five lines a day asks how to use the blank side page after trying trackers and to-do lists. The comments are a source of layout ideas.",
+   "date": "2026-12-06",
+   "image": "thumbs/57cc29a43ae19b77.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "3a5320bf60e2",
+   "topic": "stationery",
+   "source": "Yoseka Stationery",
+   "title": "Hobonichi 2027 setups: Techo Kaigi and Weeks planning videos",
+   "url": "https://www.youtube.com/watch?v=yxz1ysjFcp0",
+   "summary": "Several creators walk through their 2027 Hobonichi and planner setups, including turning Weeks into a lasting journal. Useful for layout and workflow ideas as the new year begins.",
+   "date": "2026-12-08",
+   "image": "thumbs/8afcdd663b1988d0.webp",
+   "also": [
+    {
+     "source": "My Magical Planner",
+     "url": "https://www.youtube.com/watch?v=fdCkVCAdycg"
+    },
+    {
+     "source": "みーたん",
+     "url": "https://www.youtube.com/watch?v=79OfraZO5e0"
+    },
+    {
+     "source": "晴れ女日記",
+     "url": "https://www.youtube.com/watch?v=cSzw8vsPfKI"
+    },
+    {
+     "source": "うたたね。",
+     "url": "https://www.youtube.com/watch?v=1pXZKOOxsjw"
+    }
+   ],
+   "kind": "video"
+  },
+  {
+   "id": "5b2391a560bf",
+   "topic": "stationery",
+   "source": "Torey Ramos",
+   "title": "Journal flip-throughs: Hobonichi Cousin, Midori and pen-and-ink journals",
+   "url": "https://www.youtube.com/watch?v=RXDtmXb31zY",
+   "summary": "Two creators show their journal ecosystems, with real pages from Hobonichi, Midori and a 3-year diary. Handy for seeing how different notebooks divide up roles.",
+   "date": "2026-12-08",
+   "image": "thumbs/cb2b8ac8e48bb2a8.webp",
+   "also": [
+    {
+     "source": "ALMONDS EDIT",
+     "url": "https://www.youtube.com/watch?v=KYzZHBCZb0E"
+    }
+   ],
+   "kind": "video"
+  },
+  {
+   "id": "e5c4e1b868f8",
+   "topic": "stationery",
+   "source": "The Well-Appointed Desk",
+   "title": "Inkmas Day 1: Van Diemans Harvest Tide dual-tone ink",
+   "url": "https://www.wellappointeddesk.com/2026/12/inkmas-day-1-van-dieman-harvest-tide/",
+   "summary": "The Well-Appointed Desk opens its Inkmas series with a dual-tone ink sample. A seasonal ink review series worth following.",
+   "date": "2026-12-08",
+   "image": "thumbs/0553e330d7b87fd3.webp",
+   "extra": true
+  },
+  {
+   "id": "79bca2dbbb5c",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Custom Hobonichi lists and a personal website for journal scans",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ydpje9/presenting_hobonotchi_lists/",
+   "summary": "One user builds reusable list pages from unused week-to-view sheets in a Cousin; another codes a small site to archive daily art-page scans. Both are practical ideas for organising journals.",
+   "date": "2026-12-05",
+   "also": [
+    {
+     "source": "r/hobonichi",
+     "url": "https://www.reddit.com/r/hobonichi/comments/1ydsnnd/i_made_a_website_to_dump_my_journal_scans/"
+    }
+   ],
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "282bc974ad0f",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Hobonichi layout examples: rainbow highlighter weeks and a 2027 Techo Kaigi",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yehog0/current_layout/",
+   "summary": "A fitness and sleep tracking layout with rainbow highlighters, and a first-year A6 setup with a humidity-friendly matte cover. Small ideas for personalising pages.",
+   "date": "2026-12-07",
+   "also": [
+    {
+     "source": "r/hobonichi",
+     "url": "https://www.reddit.com/r/hobonichi/comments/1yepuk6/2027_techo_kaigi/"
+    }
+   ],
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "f828ac6dd613",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "Spielberg's Disclosure Day VFX covered in magazine issue and Digital Domain breakdown",
+   "url": "https://beforesandafters.com/2026/12/08/behind-the-vfx-of-spielbergs-latest-film/",
+   "summary": "befores & afters devotes issue #74 to the film's effects, and Digital Domain's breakdown video shows its alien work. A good chance to see how a Spielberg film was built.",
+   "date": "2026-12-08",
+   "image": "thumbs/44ef0e9deb3e0c78.webp",
+   "also": [
+    {
+     "source": "VFXwire",
+     "url": "https://www.youtube.com/watch?v=Bawr2sxrUrY"
+    }
+   ]
+  },
+  {
+   "id": "4e1f9652ec44",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "DNEG breaks down Mordor and lava sims for Rings of Power season 3",
+   "url": "https://www.artofvfx.com/the-lord-of-the-rings-the-rings-of-power-season-3-exploring-mordor-with-dneg/",
+   "summary": "The breakdown covers environments for Gundabad, Mordor and Barad-dûr, plus the forging of the One Ring and heavy lava simulations. Strong material on large-scale FX and environment work.",
+   "date": "2026-12-08",
+   "image": "thumbs/03d0bc22e033c1a1.webp",
+   "also": [
+    {
+     "source": "DNEG",
+     "url": "https://www.youtube.com/watch?v=vQa4F5sJn7M"
+    }
+   ]
+  },
+  {
+   "id": "539236ffcd33",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "Shirogumi shows how Godzilla Minus Zero's Ginza sequence was built",
+   "url": "https://www.artofvfx.com/godzilla-minus-zero-shirogumi-reveals-the-vfx-behind-the-ginza-sequence/",
+   "summary": "A practical rooftop set, miniatures and digital environments were blended to recreate the devastated district. A neat case of mixing physical and digital work.",
+   "date": "2026-12-08",
+   "image": "thumbs/65f7c4bf1289e9d4.webp"
+  },
+  {
+   "id": "be636fea9209",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "The Third Floor turned Optimus Prime: Awakening's 1986 art into CG",
+   "url": "https://www.cartoonbrew.com/awards/optimus-prime-awakening-director-josh-wassung-third-floor-270288.html",
+   "summary": "The Oscar-contender short translated linework and painted worlds from the 1986 film into CG over seven months, drawing on The Third Floor's previs roots.",
+   "date": "2026-12-08",
+   "image": "thumbs/b7d0943fcb02e6d9.webp"
+  },
+  {
+   "id": "cc0cd4e5a745",
+   "topic": "vfx",
+   "source": "Movie VFX",
+   "title": "Base FX breakdown for VisionQuest",
+   "url": "https://www.youtube.com/watch?v=xXzr7DaH-6M",
+   "summary": "A VFX breakdown video from Base FX showing work on the series.",
+   "date": "2026-12-08",
+   "image": "thumbs/e2934555d1e5d473.webp",
+   "kind": "video"
+  },
+  {
+   "id": "971790273d64",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "First teaser for Godzilla x Kong: Supernova",
+   "url": "https://www.artofvfx.com/godzilla-x-kong-supernova/",
+   "summary": "The teaser introduces crystalline meteors as the new threat to the Monsterverse, with Monarch trying to unite humanity.",
+   "date": "2026-12-08",
+   "image": "thumbs/7e1c7443e44ba28c.webp"
+  },
+  {
+   "id": "3fcee244ae3b",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Tales From Outer Suburbia and In Your Dreams lead Children's & Family Emmy animation nominations",
+   "url": "https://www.cartoonbrew.com/awards/2027-childrens-family-emmys-animation-nominees-270301.html",
+   "summary": "Cartoon Brew lists nominees across 22 categories, including preschool series, voice performance and interactive experiences.",
+   "date": "2026-12-08",
+   "image": "thumbs/b1ed3d8c6f3d81e0.webp"
+  },
+  {
+   "id": "f0aa512cd191",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "GKIDS acquires Madhouse sci-fi feature ghost – end of night",
+   "url": "https://www.cartoonbrew.com/distribution/gkids-acquires-ghost-end-of-night-270318.html",
+   "summary": "Shingo Natsume's debut feature, about a teen inventor building a virtual world for the memories of the dead, opens in Japan on February 11.",
+   "date": "2026-12-08",
+   "image": "thumbs/504591e09e8ee597.webp"
+  },
+  {
+   "id": "2ce981ecdd24",
+   "topic": "vfx",
+   "source": "JoBlo Behind-the-Scenes + Bloopers",
+   "title": "Heart of the Beast VFX breakdown",
+   "url": "https://www.youtube.com/watch?v=jl8sl8MD6A4",
+   "summary": "A 4K breakdown reel showing effects work from the 2026 film.",
+   "date": "2026-12-08",
+   "image": "thumbs/f6af976e7137c455.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "5d345fcce4af",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "In Waves director and author discuss turning a student surf project into a feature",
+   "url": "https://www.cartoonbrew.com/newsletter/in-waves-q-spider-verse-trailer-44-oscar-shorts-profiles-270311.html",
+   "summary": "Cartoon Brew's video Q&A traces how a student project on surf history became an animated Southern California love story.",
+   "date": "2026-12-08",
+   "image": "thumbs/c21adf2b74578090.webp",
+   "also": [
+    {
+     "source": "Cartoon Brew",
+     "url": "https://www.cartoonbrew.com/feature-film/in-waves-phuong-mai-nguyen-aj-dungo-qa-270310.html"
+    }
+   ],
+   "extra": true
+  },
+  {
+   "id": "b8106eb70539",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Grenadian artists build foundations for a local animation industry",
+   "url": "https://www.cartoonbrew.com/business/grenada-animation-industry-cultural-export-269003.html",
+   "summary": "Training, international partnerships and original IP are the pillars of a push to make animation a sustainable Grenadian export.",
+   "date": "2026-12-08",
+   "image": "thumbs/0e362e827ae3332f.webp",
+   "extra": true
+  },
+  {
+   "id": "15c4eeec50ca",
+   "topic": "pipeline",
+   "source": "RenderMan",
+   "title": "Pixar releases RenderMan 28 with expanded XPU capabilities",
+   "url": "https://renderman.pixar.com/news/pixar-animation-studios-releases-renderman-28",
+   "summary": "Version 28 extends XPU's feature coverage, which Pixar says has proven production deployment. Essential news for anyone watching GPU-capable production rendering.",
+   "image": "thumbs/177a7f5216b846e7.webp"
+  },
+  {
+   "id": "7aa9d44a7831",
+   "topic": "pipeline",
+   "source": "iteachfx",
+   "title": "Free Blender and Houdini fractal generator files from iteachfx",
+   "url": "https://www.youtube.com/watch?v=L1ErtVXbWi4",
+   "summary": "A video offering downloadable project files for a fractal generator in both Blender and Houdini. A hands-on resource if you like procedural experiments.",
+   "date": "2026-12-07",
+   "image": "thumbs/58a83a5c4e07457b.webp",
+   "kind": "video"
+  },
+  {
+   "id": "f44a0f7a8f60",
+   "topic": "pipeline",
+   "source": "r/GraphicsProgramming",
+   "title": "Bubble Portals demo shows procedural Gaussian splats and portals in Three.js",
+   "url": "https://www.reddit.com/r/GraphicsProgramming/comments/1yeq9w3/bubble_portals_procedural_splats_persplat_physics/",
+   "summary": "Gaussian Splat Lite 2.0's shader modifiers animate each splat's position, scale and colour per frame, enabling portals between 3DGS scenes on WebGPU and WebGL2.",
+   "date": "2026-12-07",
+   "image": "thumbs/81aa8077daf3bc4a.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "b816e01d846a",
+   "topic": "pipeline",
+   "source": "Mass Craft",
+   "title": "Houdini beginner tutorial on displays and renders",
+   "url": "https://www.youtube.com/watch?v=nW4xLge7PTE",
+   "summary": "The second part of a beginner series covering display flags and basic rendering in Houdini. Entry-level material.",
+   "date": "2026-12-04",
+   "image": "thumbs/54aed57903dfa735.webp",
+   "kind": "video"
+  }
+ ]
+}
