@@ -1,0 +1,433 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T19:14:45+13:00",
+ "headline": "Pixar ships RenderMan 28 with GPU denoising and Gaussian Splatting plus a free edition, Obsidian 1.16.1 reorganises menus, and DNEG details The Odyssey's VFX.",
+ "writer": "claude-sonnet-5-5",
+ "sources_ok": 34,
+ "sources_total": 40,
+ "source_errors": {
+  "r/fountainpens": "RuntimeError: Arctic Shift: HTTP 422: {\"data\":null,\"error\":\"Timeout. Maybe slow down a bit\"}",
+  "r/midori": "no stories found",
+  "YouTube · journaling": "no stories found",
+  "YouTube · 手帳": "no stories found",
+  "YouTube · Obsidian": "no stories found",
+  "YouTube · 万年筆": "no stories found"
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "025f0e2ca291",
+   "topic": "obsidian",
+   "source": "Obsidian changelog",
+   "title": "Obsidian Desktop 1.16.1 reworks menus and adds searchable file menus",
+   "url": "https://obsidian.md/changelog/2026-12-09-desktop-v1.16.1/",
+   "summary": "The update reorganises file and link menus, makes the Quick switcher's file menus searchable, and lets you toggle between find and replace inside a note. It also polishes the new native interface from the 1.16 line.",
+   "date": "2026-12-09",
+   "image": "thumbs/f9b48989cd33cf58.webp",
+   "also": [
+    {
+     "source": "Obsidian changelog",
+     "url": "https://obsidian.md/changelog/2026-12-09-mobile-v1.16.1/"
+    }
+   ]
+  },
+  {
+   "id": "862168e8d2bb",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Materia theme concept draws strong interest on r/ObsidianMD",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1yg1xf6/materia_theme_concept/",
+   "summary": "A designer shares a concept for a new Obsidian theme called Materia and asks for feedback. It drew 220 upvotes, a sign of appetite for fresh, polished looks beyond the usual themes.",
+   "date": "2026-12-08",
+   "image": "thumbs/f26f80938350bcbe.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "3a55fc233e10",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Mobile users brace for 1.16.0 changes to custom toolbars",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1yfqspy/i_hope_1160_doesnt_break_my_custom_mobile_toolbar/",
+   "summary": "A mainly-mobile user worries that the 1.16.0 update could break a hand-built mobile toolbar, while welcoming the coming improvements. The thread is a useful read on how much people customise the mobile interface.",
+   "date": "2026-12-08",
+   "image": "thumbs/2cdc661534383f9b.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "1036a4bcc2f5",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Hobonichi Weeks Mega as main journal: monthly, weekly and brain-dump pages",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yf9lv3/week_1_start_of_week_2_and_journaling_pages/",
+   "summary": "A journaler splits one Weeks Mega into monthly spreads for appointments, weekly pages for tasks and trackers, and note pages for free-form daily writing. It is a clear template for combining planner and journal in one book.",
+   "date": "2026-12-07",
+   "kind": "reddit"
+  },
+  {
+   "id": "50459115d7a9",
+   "topic": "stationery",
+   "source": "r/Journaling",
+   "title": "Six months of a Maruman Spiral Note work journal, compared with a new one",
+   "url": "https://www.reddit.com/r/Journaling/comments/1yg0xdj/6_months_of_use_vs_new/",
+   "summary": "A daily work journaler shows a Maruman Spiral Note Basic A5 after six months of use beside a fresh one. They praise the smooth paper and kraft cover, and the wear shows how the notebook holds up.",
+   "date": "2026-12-08",
+   "image": "thumbs/3521fe770586fd42.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "a9b3e590637b",
+   "topic": "stationery",
+   "source": "Pilot",
+   "title": "Pilot releases limited-edition COJI-COJI oil-based name markers",
+   "url": "https://www.pilot.co.jp/press_release/2026/12/10/_coji-coji.html",
+   "summary": "Pilot launches a limited run of its Onamae Jozu oil-based markers in a collaboration with the character Coji-Coji. The markers are made for labelling belongings, with the franchise artwork on the barrels.",
+   "date": "2026-12-10",
+   "title_ja": "油性マーカー『おなまえ上手 COJI-COJI』数量限定発売",
+   "image": "thumbs/21ec62ea380a76bf.webp"
+  },
+  {
+   "id": "e0794bfbc5b7",
+   "topic": "stationery",
+   "source": "r/stationery",
+   "title": "Stationery fans question AI-generated art on stickers, washi tape and at paper fairs",
+   "url": "https://www.reddit.com/r/stationery/comments/1yfj9jq/vendors_selling_ai_artwork_at_paper_world_expo/",
+   "summary": "Shoppers report AI-made artwork on sale at SoCal paper events and uncredited, suspiciously generic patterns on washi tape and sticker sets. The threads discuss how to spot it and why artist credit matters.",
+   "date": "2026-12-08",
+   "also": [
+    {
+     "source": "r/stationery",
+     "url": "https://www.reddit.com/r/stationery/comments/1yfoueb/noticing_more_aigenerated_patterns_on_washi_tape/"
+    }
+   ],
+   "kind": "reddit"
+  },
+  {
+   "id": "8d33a6914e94",
+   "topic": "stationery",
+   "source": "r/Journaling",
+   "title": "Fourteen years, six volumes: why one journaler sticks to composition notebooks",
+   "url": "https://www.reddit.com/r/Journaling/comments/1yetcql/volume_6_has_arrived/",
+   "summary": "Starting volume six, the writer explains that plain composition notebooks take the pressure off producing a perfect page. The imperfect, ordinary look keeps the habit going.",
+   "date": "2026-12-07",
+   "kind": "reddit"
+  },
+  {
+   "id": "7e68dd3f48ae",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Messy but functional weekly layouts in a Hobonichi, as a New Year reminder",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yfeu87/this_is_your_end_of_year_reminder_that_your/",
+   "summary": "Amid the rush of new planner layouts, one user shares weekly spreads built for function over looks. The post argues that an imperfect page still does its job.",
+   "date": "2026-12-07",
+   "image": "thumbs/75f8c958dde86b04.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "e453465805a6",
+   "topic": "stationery",
+   "source": "JetPens blog",
+   "title": "JetPens picks the best fineliners for writing and art",
+   "url": "https://www.jetpens.com/blog/The-Best-Fineliner-Pens/pt/423",
+   "summary": "A buying guide on choosing fineliners by tip and use, led by the Sakura Pigma Micron. It is handy for pairing a fine pen with planner or journal paper.",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "b686b00d08a4",
+   "topic": "stationery",
+   "source": "r/Journaling",
+   "title": "Journaling on both sides of the page to build a looking-back timeline",
+   "url": "https://www.reddit.com/r/Journaling/comments/1yg1qlr/does_anyone_else_use_both_pages/",
+   "summary": "A journaler fills a notebook front to back, then repeats on the reverse side to create a chronological trail. The tip is to write the dates, which the author wishes they had done more.",
+   "date": "2026-12-08",
+   "image": "thumbs/69f3b212dfb85acb.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "93f9f24f5831",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Hobonichi Weeks setup uses the Alastair method for a running project list",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yf7o1f/first_week_complete/",
+   "summary": "The user tracks events, work tasks and weekly spending on the left page and keeps a running project list on the right using the Alastair method. The low-effort layout makes it easy to maintain.",
+   "date": "2026-12-07",
+   "image": "thumbs/24d367f71fe4f4e7.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "6252c80f0818",
+   "topic": "stationery",
+   "source": "r/Journaling",
+   "title": "DIY stationery advent turns each item into a daily journal prompt",
+   "url": "https://www.reddit.com/r/Journaling/comments/1yfyj2o/diy_advent_25_days_of_prompts_day_8_happy_things/",
+   "summary": "Day 8 of a 25-day project uses vintage food stickers as the spark for a \"Happy Things\" entry. It is a playful way to keep the journaling habit going through December.",
+   "date": "2026-12-08",
+   "image": "thumbs/e69f91b2e1824de6.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "cc6722ca3147",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Wallpaper sample turned into custom inner pages for a Hobonichi Weeks",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yfhqqi/i_couldnt_resist/",
+   "summary": "A user swaps the inner pages of a V&A Weeks for a printed wallpaper sample, a cheap trick for giving a planner a personal look.",
+   "date": "2026-12-07",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "fe28441de48a",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Occasional planning in a Hobonichi Weeks works for ADHD, says one user",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yfk2ek/fellow_adhders_planners_work_each_time/",
+   "summary": "They plan for a month, drop it, then return when life gets chaotic, using the Weeks to feel centred again. Their latest page is a rental inspection checklist.",
+   "date": "2026-12-08",
+   "image": "thumbs/33349967a4f6e9e4.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "0a7227d46ea4",
+   "topic": "stationery",
+   "source": "r/stationery",
+   "title": "Tombow Mono Graph pencils now collected in all three lead sizes",
+   "url": "https://www.reddit.com/r/stationery/comments/1yevdy9/finally_tombow_mono_graph/",
+   "summary": "After a long search for a reasonably priced 0.7, one fan now has the full 0.3, 0.5 and 0.7 set of Tombow Mono Graph mechanical pencils and praises them.",
+   "date": "2026-12-07",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "aca714bdfeee",
+   "topic": "stationery",
+   "source": "r/stationery",
+   "title": "Year-end daily drivers: Pentel Orenz Nero and other Japanese picks",
+   "url": "https://www.reddit.com/r/stationery/comments/1yev308/daily_drivers_suggestions/",
+   "summary": "A legal-field note-taker lists their daily pens and pencils, praising the Orenz Nero's auto-retracting sleeve, and asks for suggestions before a family trip brings back Japanese stationery.",
+   "date": "2026-12-07",
+   "image": "thumbs/05ec3bc1ecd48e47.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "9ef25579d88b",
+   "topic": "pipeline",
+   "source": "CG Channel",
+   "title": "Pixar ships RenderMan 28 with GPU denoising and Gaussian Splatting, plus a free edition",
+   "url": "https://www.cgchannel.com/2026/12/pixar-releases-renderman-28/",
+   "summary": "The new release adds GPU denoising and Gaussian Splatting support. A free edition for personal use and tools development works with Blender, Houdini, Katana and Maya, which makes it easy to experiment with.",
+   "date": "2026-12-09",
+   "also": [
+    {
+     "source": "CG Channel",
+     "url": "https://www.cgchannel.com/2026/12/download-the-free-edition-of-renderman-28/"
+    }
+   ]
+  },
+  {
+   "id": "d3f1d2274834",
+   "topic": "pipeline",
+   "source": "r/Houdini",
+   "title": "One Solaris pattern deletes all unused materials for a lean USDZ",
+   "url": "https://www.reddit.com/r/Houdini/comments/1yfqcrc/one_line_in_solaris_that_deletes_every_unused/",
+   "summary": "A primitive-pattern expression subtracts the materials actually referenced by geometry from the full materials list. That keeps only the used ones when packaging a scene as a single procedural USDZ file.",
+   "date": "2026-12-08",
+   "image": "thumbs/974c4531a2a09ca8.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "b1eeff06aae2",
+   "topic": "pipeline",
+   "source": "fxguide (YouTube)",
+   "title": "Chaos's Chris Nichols on how production-ready Gaussian splats are",
+   "url": "https://www.youtube.com/watch?v=WjTeUQDNTuk",
+   "summary": "On the fxpodcast, Nichols discusses where splats work in virtual production and what they offer filmmakers, with practical lessons from his own development work at Chaos.",
+   "date": "2026-12-09",
+   "image": "thumbs/a4df3c5c12acd7b3.webp",
+   "kind": "video"
+  },
+  {
+   "id": "6d0c2703721b",
+   "topic": "pipeline",
+   "source": "CG Channel",
+   "title": "SynthEyes 2027 adds AI head tracking and Gaussian Splatting integration",
+   "url": "https://www.cgchannel.com/2026/12/boris-fx-releases-syntheyes-2027/",
+   "summary": "Boris FX's matchmoving tool gains AI head tracking, an MCP server and links to Gaussian Splatting tools, showing splats entering mainstream tracking workflows.",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "f61c88a92510",
+   "topic": "pipeline",
+   "source": "r/vfx",
+   "title": "New lens flare and lens FX plugin for Nuke and After Effects",
+   "url": "https://www.reddit.com/r/vfx/comments/1yf4fj5/i_made_a_lens_flare_and_lens_fx_plugin_for_nuke/",
+   "summary": "An independent developer shows a lens flare and lens effects plugin that runs in both Nuke and After Effects. The r/vfx thread has some discussion of how it works and how it is used.",
+   "date": "2026-12-07",
+   "image": "thumbs/7de5abcb2fdb6f32.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "eadaa8f6a5b6",
+   "topic": "pipeline",
+   "source": "CG Channel",
+   "title": "Free ML Motion Inbetweener generates animation between key poses in Maya and Blender",
+   "url": "https://www.cgchannel.com/2026/12/ml-motion-inbetweener-is-a-free-ai-inbetweener-for-maya-and-blender/",
+   "summary": "Built by Naughty Dog TD Mauro Lopez, the tool takes your key poses and fills in the motion between them. It is a free, lightweight example of ML-assisted animation in the DCCs.",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "0e2fc359b1d1",
+   "topic": "pipeline",
+   "source": "CG Channel",
+   "title": "iClone 8.77 adds AI facial animation and texture-fixing paint tools",
+   "url": "https://www.cgchannel.com/2026/12/reallusion-releases-iclone-8-77-with-voice-performer-facial-animation/",
+   "summary": "Reallusion's update introduces Voice Performer, an automatic facial animation system, plus a painting toolset for fixing texture artifacts.",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "971211e69ad7",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "DNEG and Universal show the practical and digital VFX behind Nolan's The Odyssey",
+   "url": "https://www.artofvfx.com/the-odyssey-a-look-at-the-visual-effects-by-dneg/",
+   "summary": "New featurettes combine behind-the-scenes footage with DNEG breakdowns, showing how practical and digital effects were blended in a film shot on IMAX.",
+   "date": "2026-12-09",
+   "image": "thumbs/db2120b725584aab.webp",
+   "also": [
+    {
+     "source": "Universal Pictures",
+     "url": "https://www.youtube.com/watch?v=VEU9d_mmZRw"
+    }
+   ]
+  },
+  {
+   "id": "1d51724ae7b0",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "Wētā Workshop 3D prints woven prosthetics directly for Wicker's Husband",
+   "url": "https://beforesandafters.com/2026/12/09/making-directly-3d-printed-prosthetics-make-up-effects-for-wicker/",
+   "summary": "A behind-the-scenes look at how Wētā Workshop printed the weave-like make-up prosthetics directly, instead of sculpting and moulding them, for the Wicker Husband character.",
+   "date": "2026-12-09",
+   "image": "thumbs/891cd561c3d4a5d5.webp"
+  },
+  {
+   "id": "1ac0bc555cc9",
+   "topic": "vfx",
+   "source": "CG Channel",
+   "title": "PFX breakdown for Crawlers shows thousands of CG spiders being built and simulated",
+   "url": "https://www.cgchannel.com/2026/12/arachnophobes-should-avoid-pfxs-brilliant-vfx-breakdown-for-crawlers/",
+   "summary": "The reel covers modelling, look dev, rigging and simulation of the creature swarm. It is well made but very unsettling for arachnophobes.",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "52ee0b82e8d3",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "Wylie Co. breakdown reveals the hidden VFX shots in Project Hail Mary",
+   "url": "https://beforesandafters.com/2026/12/10/heres-a-bunch-of-shots-in-project-hail-mary-you-might-not-have-realized-involved-digital-visual-effects-artistry/",
+   "summary": "The reel shows many shots in the film that look untouched but involved digital work, a good illustration of how much invisible effects work goes into a film.",
+   "date": "2026-12-09",
+   "image": "thumbs/df844b4f74523974.webp"
+  },
+  {
+   "id": "8c6538036652",
+   "topic": "vfx",
+   "source": "CG Channel",
+   "title": "Outpost VFX breaks down CG environments and crowds for The Uprising",
+   "url": "https://www.cgchannel.com/2026/12/watch-outpost-vfxs-impressive-vfx-breakdown-for-the-uprising/",
+   "summary": "The reel shows the large CG environments and crowds built for a drama about the 1381 Peasants' Revolt.",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "e0f8e21ef3c1",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "Wylie Co. built Resident Evil's winter landscapes through subtle invisible VFX",
+   "url": "https://www.artofvfx.com/resident-evil-crafting-the-winter-landscapes-with-wylie-co-vfx/",
+   "summary": "The studio added snow to vegetation, reshaped forest backgrounds and altered distant buildings and lights, turning the live-action footage into a convincing cold setting.",
+   "date": "2026-12-09",
+   "image": "thumbs/6921f667857fdcc5.webp"
+  },
+  {
+   "id": "08072b2542ba",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "Framestore VFX supervisor Robert Allman on working on Clayface",
+   "url": "https://www.artofvfx.com/clayface-robert-allman-vfx-supervisor-framestore/",
+   "summary": "Allman moves from the MCU's Fantastic Four: First Steps to the DCU's Clayface, and talks about how he got involved in the film and Framestore's work on it.",
+   "date": "2026-12-09",
+   "image": "thumbs/2393b34859ba7c3c.webp"
+  },
+  {
+   "id": "b6cc83069b17",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "98 animated shorts qualify for the 2027 Oscars, down from 113",
+   "url": "https://www.cartoonbrew.com/awards/98-oscar-qualified-animated-shorts-full-list-270350.html",
+   "summary": "Cartoon Brew has the full qualifier list and voter guidelines. The shortlist is announced on December 15.",
+   "date": "2026-12-09",
+   "image": "thumbs/c1210c67d1b9aaf6.webp"
+  },
+  {
+   "id": "b6b51c06c81a",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Aladdin, Finding Nemo and Jason and the Argonauts join the National Film Registry",
+   "url": "https://www.cartoonbrew.com/classic/aladdin-finding-nemo-argonauts-national-film-registry-270332.html",
+   "summary": "This year's additions span 40 years of effects history, from Harryhausen's stop-motion skeletons to Disney's early hand-drawn/CG blend and Pixar's underwater world.",
+   "date": "2026-12-09",
+   "image": "thumbs/2346dbc8c72ee729.webp",
+   "extra": true
+  },
+  {
+   "id": "9a45b1c33ac8",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Blue Eye Samurai creators explain Season 2's 1658 London design",
+   "url": "https://www.cartoonbrew.com/series/blue-eye-samurai-season-2-trailer-270338.html",
+   "summary": "With the trailer out, the creators discuss the weathered rooftops of 1658 London and how Mizu's changing wardrobe helps her blend in.",
+   "date": "2026-12-09",
+   "image": "thumbs/f7991504f94a0011.webp",
+   "extra": true
+  },
+  {
+   "id": "7775ed496fb2",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Illumination's original sci-fi rom-com Not Alone gets a full trailer",
+   "url": "https://www.cartoonbrew.com/feature-film/not-alone-trailer-illumination-universal-pictures-270378.html",
+   "summary": "A rocket engineer and an astrobotanist meet while three fugitive aliens try to hitch a ride on their plant-powered rocket. It opens April 16.",
+   "date": "2026-12-09",
+   "image": "thumbs/b4752553723a3be7.webp",
+   "extra": true
+  },
+  {
+   "id": "b960c6285c24",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Xu Zao's hand-drawn sci-fi Light Pillar gets a US trailer and release date",
+   "url": "https://www.cartoonbrew.com/feature-film/light-pillar-trailer-us-release-date-270387.html",
+   "summary": "The film mixes 2D animation for the real world with live-action footage for its virtual world. It opens in the US on January 8 after its Berlinale debut.",
+   "date": "2026-12-09",
+   "image": "thumbs/03ab9389d601bc9e.webp",
+   "extra": true
+  },
+  {
+   "id": "6062a5143e5e",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Stop-motion dark comedy Uka-uka is an Oscar short contender",
+   "url": "https://www.cartoonbrew.com/awards/uka-uka-director-henri-veermae-270356.html",
+   "summary": "Director Henri Veermäe discusses a film that turns a childhood memory into a stop-motion dark comedy about the gap between a boy's understanding of events and an adult's.",
+   "date": "2026-12-09",
+   "image": "thumbs/ff4c870f71fb54d3.webp",
+   "extra": true
+  }
+ ]
+}
