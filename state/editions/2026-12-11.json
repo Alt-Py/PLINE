@@ -1,0 +1,388 @@
+{
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T21:02:33+13:00",
+ "headline": "Redshift 2027.1 adds a Boolean Clipper, Obsidian 1.16.1 early access brings Android voice capture, and DNEG and RVX release Rings of Power and House of the Dragon breakdowns.",
+ "writer": "claude-sonnet-5-5",
+ "sources_ok": 39,
+ "sources_total": 40,
+ "source_errors": {
+  "r/GraphicsProgramming": "no stories found"
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "b97f604892b1",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Obsidian 1.16.1 early access adds Android voice capture and swipeable tabs",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1ygyfez/obsidian_1161_early_access_for_desktop_and_mobile/",
+   "summary": "The early-access build puts quick capture and voice notes behind the + button on Android. It also adds swipe-to-switch tabs and more control over the native toolbars. Mobile capture gets noticeably faster.",
+   "date": "2026-12-09",
+   "image": "thumbs/9f9c536c44439efe.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "4f90fea43432",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "A potter runs her garage studio, glazes and repeat forms from Obsidian",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1ygc24l/managing_my_pottery_studio_with_obsidian/",
+   "summary": "A showcase of Obsidian as a studio logbook, covering glaze recipes, application notes and remaking repeat forms. It's a refreshing non-developer workflow, and a good template for any structured, hands-on practice.",
+   "date": "2026-12-08",
+   "image": "thumbs/4a9bd5d522ac3108.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "1e6fca578028",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Discussion: which other apps work well on an Obsidian vault under 'file over app'?",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1ygfn48/file_over_app_yes_then_which_other_apps/",
+   "summary": "A user who edits the same vault in VS Code with Copilot asks what other tools people point at their Markdown files. The thread gathers practical ideas for keeping notes portable.",
+   "date": "2026-12-09",
+   "kind": "reddit"
+  },
+  {
+   "id": "7f0f7d3c34bf",
+   "topic": "obsidian",
+   "source": "ICOR with Tom | AI Productivity",
+   "title": "Video walks through running notes, tasks and AI from a single Obsidian folder",
+   "url": "https://www.youtube.com/watch?v=3vH1WeVAY0E",
+   "summary": "A creator shows Claude working against a plain-file vault in place of several separate apps. It's a useful look at the AI-on-your-vault pattern, though the pitch is fairly broad.",
+   "date": "2026-12-10",
+   "image": "thumbs/32173b834c4fcb21.webp",
+   "kind": "video"
+  },
+  {
+   "id": "e02ef3b83cf4",
+   "topic": "vfx",
+   "source": "CG Channel",
+   "title": "DNEG breaks down the lava sims and giant environments of Rings of Power S3",
+   "url": "https://www.cgchannel.com/2026/12/watch-dnegs-epic-vfx-breakdown-for-the-rings-of-power-s3/",
+   "summary": "DNEG's reel covers the huge CG environments and lava simulations for the new season. It's a good look at large-scale fluid FX and environment work on a long-form series.",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "1ddb7fcca08f",
+   "topic": "vfx",
+   "source": "CG Channel",
+   "title": "RVX shows its House of the Dragon S3 work, from environments to a CG horse",
+   "url": "https://www.cgchannel.com/2026/12/watch-rvxs-vfx-breakdown-for-season-3-of-house-of-the-dragon/",
+   "summary": "The Icelandic studio's breakdown spans digital environments, Aemond's facial scar and one unlucky CG horse. It shows how a mid-size house handles a wide range of creature and set-extension work.",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "013eb09d6251",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "Befores & afters previews its Moana issue: on-water shots, creatures and characters",
+   "url": "https://beforesandafters.com/2026/12/11/how-those-extensive-on-water-shots-on-moana-were-made-plus-key-creatures-and-characters/",
+   "summary": "A teaser for the magazine's Moana deep-dive promises how the extensive ocean shots were made, plus the key creatures and characters. Expect water-rendering and simulation insight in the full issue.",
+   "date": "2026-12-10",
+   "image": "thumbs/0d98b23d2250620a.webp"
+  },
+  {
+   "id": "0b8b1940c33c",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Sonic the Hedgehog 4 trailer sends Sonic and Shadow back in time",
+   "url": "https://www.cartoonbrew.com/feature-film/sonic-the-hedgehog-4-trailer-release-date-270391.html",
+   "summary": "Jeff Fowler returns to direct, with Marza Animation Planet and Blur Studio attached. It's an early look at another big hybrid live-action and CG franchise entry.",
+   "date": "2026-12-10",
+   "image": "thumbs/757b62375467967d.webp"
+  },
+  {
+   "id": "9f1f1b918ba2",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Dekanalog picks up 'Moonfish', the lone animated feature in Venice's 2026 selection",
+   "url": "https://www.cartoonbrew.com/distribution/moonfish-north-american-release-dekanalog-270444.html",
+   "summary": "Daniel Zvereff's sci-fi debut gets a North American theatrical release next summer, with a disc release to follow. It's a rare indie animation distribution win.",
+   "date": "2026-12-10",
+   "image": "thumbs/62b73f5ac01f78ac.webp"
+  },
+  {
+   "id": "951a8137aba2",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Oscar short contender 'Meteoric' satirises art and content-hungry audiences",
+   "url": "https://www.cartoonbrew.com/awards/meteoric-director-paul-o-muiris-270425.html",
+   "summary": "Director Paul Ó Muiris discusses his darkly comic short about a meteor that makes an artist an overnight sensation, part of Cartoon Brew's 2027 Oscar contender series.",
+   "date": "2026-12-10",
+   "image": "thumbs/5874fd29376f749e.webp"
+  },
+  {
+   "id": "60fc984873f4",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "First teaser for the cyberpunk series Neuromancer arrives",
+   "url": "https://www.artofvfx.com/neuromancer/",
+   "summary": "The teaser introduces hacker Case and an assassin on a dangerous heist in a digital-espionage world. It's a first look at the VFX-heavy adaptation.",
+   "date": "2026-12-10",
+   "image": "thumbs/e1b2d3e4f9b919b1.webp"
+  },
+  {
+   "id": "f0aba4c2bb4d",
+   "topic": "vfx",
+   "source": "JoBlo Behind-the-Scenes + Bloopers",
+   "title": "VFX breakdown video for The Uprising shows shots before and after",
+   "url": "https://www.youtube.com/watch?v=8BEnjGuXmrE",
+   "summary": "A 4K breakdown walks through the visual-effects work on the 2026 film.",
+   "date": "2026-12-10",
+   "image": "thumbs/4cf4a0e8fa6ccfc8.webp",
+   "kind": "video"
+  },
+  {
+   "id": "cb5904a6c0bb",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Animation First reveals its 10th-anniversary New York lineup",
+   "url": "https://www.cartoonbrew.com/festivals/animation-first-lineup-persepolis-lucy-lost-jim-queen-blaise-270392.html",
+   "summary": "The six-day festival opens with a 20th-anniversary Persepolis screening and shows 45 shorts across seven programs, including the U.S. debut of Lucy Lost.",
+   "date": "2026-12-10",
+   "image": "thumbs/b5a1bfb9bad2019a.webp",
+   "extra": true
+  },
+  {
+   "id": "09da1fdbaee1",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "The Apothecary Diaries feature gets a March 26 U.S. release and trailer",
+   "url": "https://www.cartoonbrew.com/feature-film/apothecary-diaries-trailer-release-date-270404.html",
+   "summary": "Crunchyroll and Sony Pictures will release Toho Animation's first feature for the franchise in subtitled and dubbed versions.",
+   "date": "2026-12-10",
+   "image": "thumbs/bb82882d0ee39852.webp",
+   "extra": true
+  },
+  {
+   "id": "df378c08c5bc",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Netflix's Dad's House, from Smiling Friends co-creator Michael Cusack, gets its first trailer",
+   "url": "https://www.cartoonbrew.com/series/michael-cusack-netflix-comedy-dads-house-trailer-270382.html",
+   "summary": "The Australian-set animated comedy about a divorced dad and his teenage son premieres January 8. It's produced by Bento Box and Princess Pictures.",
+   "date": "2026-12-09",
+   "image": "thumbs/8277d691a703d4a1.webp",
+   "extra": true
+  },
+  {
+   "id": "283d3e803915",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Netflix trailer for the anime Hirayasumi lands ahead of January 9",
+   "url": "https://www.cartoonbrew.com/anime/hirayasumi-viz-media-netflix-270178.html",
+   "summary": "Kei Suezawa directs the Tokyo-set story of two cousins sharing a small house, with character design by Naoyuki Asano.",
+   "date": "2026-12-08",
+   "image": "thumbs/a2343c0d02921266.webp",
+   "extra": true
+  },
+  {
+   "id": "5ab33ee25cb6",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Ghost of Tsushima Legends anime gets an official trailer for its 2028 release",
+   "url": "https://www.cartoonbrew.com/anime/ghost-of-tsushima-legends-trailer-270346.html",
+   "summary": "Crunchyroll's series adapts the game's supernatural multiplayer mode, pitting samurai against Mongol invaders and demons.",
+   "date": "2026-12-09",
+   "image": "thumbs/5da7da7899ccc9f9.webp",
+   "extra": true
+  },
+  {
+   "id": "e35305551895",
+   "topic": "pipeline",
+   "source": "CG Channel",
+   "title": "Redshift 2027.1 adds a Boolean Clipper for cutaway renders",
+   "url": "https://www.cgchannel.com/2026/12/maxon-releases-redshift-2027-1/",
+   "summary": "Maxon's GPU renderer update also revises the Fur procedural and Redshift Live. The clipper makes sectional and cutaway visualisation simpler without modelling the cuts.",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "74ff13207f0c",
+   "topic": "pipeline",
+   "source": "r/vfx",
+   "title": "IllusionFX 1.2 adds a 3D camera tracker, 3D layers and a viewport",
+   "url": "https://www.reddit.com/r/vfx/comments/1ygac7d/ive_just_added_3d_compositing_to_illusionfx_12/",
+   "summary": "A solo developer's compositing app can now track a shot, solve the camera and place elements in 3D space. It's an indie contender to watch in a field of expensive tools.",
+   "date": "2026-12-08",
+   "image": "thumbs/5621f37bc2803496.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "cec53cdf34fc",
+   "topic": "pipeline",
+   "source": "Bryan Holt ",
+   "title": "Houdini tutorial builds a shockwave with no simulation, using distance, smoothing and lerp",
+   "url": "https://www.youtube.com/watch?v=gtnBuOzWN9U",
+   "summary": "A short technique video shows how to fake a shockwave procedurally with a few VEX-style operations. It's cheap, controllable and a good lesson in distance-field thinking.",
+   "date": "2026-12-10",
+   "image": "thumbs/43ae778549c225f1.webp",
+   "kind": "video"
+  },
+  {
+   "id": "afa98f23b919",
+   "topic": "pipeline",
+   "source": "Mass Craft",
+   "title": "Beginner's guide explains Houdini's geometry primitives",
+   "url": "https://www.youtube.com/watch?v=QdfWW1nUM_I",
+   "summary": "An introductory video covering Houdini's primitive types, useful as a refresher on how geometry is structured.",
+   "date": "2026-12-10",
+   "image": "thumbs/99ef1b4a8bfbb931.webp",
+   "kind": "video"
+  },
+  {
+   "id": "507846ba97c7",
+   "topic": "pipeline",
+   "source": "DP CreativeVerse",
+   "title": "Introductory Houdini tutorial covers the basics of materials",
+   "url": "https://www.youtube.com/watch?v=SRAf9II0LVk",
+   "summary": "A starter walkthrough on creating and assigning materials in Houdini. It's basic, but handy for newcomers.",
+   "date": "2026-12-11",
+   "image": "thumbs/1938124f94d04dd6.webp",
+   "kind": "video"
+  },
+  {
+   "id": "4aacac24d102",
+   "topic": "stationery",
+   "source": "The Pen Addict",
+   "title": "Pen Addict podcast: uniball's Zento lineup for Spring 2027 and a pencil ranking",
+   "url": "https://www.penaddict.com/blog/2026/12/10/the-pen-addict-podcast-episode-744-one-of-the-most-pencily-pencils",
+   "summary": "The hosts discuss new Zento ink colours and barrel styles coming next spring, and whether uniball might rebrand around the Zento name. The second half ranks pencils.",
+   "date": "2026-12-10",
+   "image": "thumbs/3cae705e188889a7.webp"
+  },
+  {
+   "id": "eeb0931ebe42",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "Pilot Custom 845 in Prussian Blue, inked with Diamine Asa Blue",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1yghlhm/pilot_custom_845_prussian_blue/",
+   "summary": "A collector finally tracks down the pen. The medium nib writes wet and lays down a clean line, and they hope to add the matching ballpoint.",
+   "date": "2026-12-09",
+   "kind": "reddit"
+  },
+  {
+   "id": "215a2c83f3f6",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Using a Hobonichi My 100 list to track fountain pen inks",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ygp8p4/my_100/",
+   "summary": "One owner dedicated the 100-item list to inks for a year and asks others to share how they use theirs. It's a good thread of ideas for the 2027 planning.",
+   "date": "2026-12-09",
+   "image": "thumbs/1769a23a65e35dd0.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "4284a2088b0c",
+   "topic": "stationery",
+   "source": "手帳とか、革細工とか、生活とか。",
+   "title": "Video reviews a year of Hobonichi Cousin use and plans the 2027 setup",
+   "url": "https://www.youtube.com/watch?v=lPjrxzku9RM",
+   "summary": "A Japanese journaler looks back at how they used the A5 Cousin this year and what to change for 2027. It's a practical look at refining a record-keeping system.",
+   "date": "2026-12-11",
+   "title_ja": "【ほぼ日カズン】今年の使い方を振り返りながら、2027年の記録手帳を考える。",
+   "image": "thumbs/c296a335e97e58d7.webp",
+   "kind": "video"
+  },
+  {
+   "id": "8449360146d7",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "A 1969 Nat Geo moon-landing spread becomes a Hobonichi Weeks collage",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ygqymd/incorporated_an_old_nat_geo_spread_about_the_moon/",
+   "summary": "A 53-cent find at a creative reuse store gets worked into a Weeks spread, a good reminder to mine scrap paper for themed pages.",
+   "date": "2026-12-09",
+   "kind": "reddit"
+  },
+  {
+   "id": "f4bbd0ad3516",
+   "topic": "stationery",
+   "source": "なつおのおうちと手帳じかん",
+   "title": "Refining a Hobonichi Weeks system after a year of daily use",
+   "url": "https://www.youtube.com/watch?v=GkehKTvH-bc",
+   "summary": "A video on what worked and what changed in the owner's Weeks routine, with ideas on how to set up the pages for the coming year.",
+   "date": "2026-12-10",
+   "image": "thumbs/504b065794189fd5.webp",
+   "kind": "video"
+  },
+  {
+   "id": "ec175078da5d",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "How a Hobonichi cut one user's screen time",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ygmtl6/the_hobonichi_has_reduced_my_screen_time/",
+   "summary": "The owner uses it for schedules, meals, exam tracking, habits and puzzles, and describes how a single compact notebook replaced app-checking.",
+   "date": "2026-12-09",
+   "kind": "reddit"
+  },
+  {
+   "id": "dba91b44d8ee",
+   "topic": "stationery",
+   "source": "The Goulet Pen Company",
+   "title": "Goulet Pens compilation profiles five fountain pen brands, including Pilot and Namiki",
+   "url": "https://www.youtube.com/watch?v=CLXmYy_Y6Po",
+   "summary": "Brian Goulet covers history and model lineups for Pilot, Namiki, Pelikan, TWSBI and Tom Hessin. It's useful background on Japanese flagship pens.",
+   "date": "2026-12-10",
+   "image": "thumbs/72d5398a7043144c.webp",
+   "kind": "video"
+  },
+  {
+   "id": "96deeb1929b5",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Weighing a year-end A5 Hobonichi, plus favourite messy spreads",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yguldb/3_pounds_and_85_ounces_heavyweight_champion/",
+   "summary": "Inspired by Austin Kleon, one journaler weighs their overstuffed A5 and shows a few chaotic pages. It's a fun look at how a planner fattens over a year.",
+   "date": "2026-12-09",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "acec5c9b57bd",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "End-of-year check on an A5 Hobonichi cover and how its pages are used",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yg8v87/end_of_year_chonk_check/",
+   "summary": "A year-end look at how a Hobonichi x moonin cover has aged. It shows daily-activity entries next to scrapbook-style pages for busy or travel days.",
+   "date": "2026-12-08",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "500ebc82d7d8",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Media-tracker title pages prepared for a 2027 Hobonichi journal",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yft00v/media_tracker_title_pages_for_2027/",
+   "summary": "A set of title pages for a media journal, showing how to design a dedicated tracking section.",
+   "date": "2026-12-08",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "a7e2b902f4f7",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Using Hobonichi Weeks as a reflective record-keeper, first spread",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yfnd54/first_weekly_spread/",
+   "summary": "The owner plans to treat the weekly spreads as a reflection log rather than a schedule, and shares the first page.",
+   "date": "2026-12-08",
+   "image": "thumbs/f1fb8dda3da61aad.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "2e31408d60dd",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "Vintage Swan safety pen with flex nib, inked with Manyo haha",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1ygmg03/vintage_flex_pen/",
+   "summary": "A showcase of a vintage flex pen paired with a Japanese ink.",
+   "date": "2026-12-09",
+   "kind": "reddit",
+   "extra": true
+  }
+ ]
+}
