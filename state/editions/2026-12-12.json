@@ -1,0 +1,399 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T21:11:11+13:00",
+ "headline": "Befores & afters rounds up every Godzilla Minus Zero breakdown, fxguide looks at Gaussian splats in production, and Platinum refreshes its #3776 Century.",
+ "writer": "claude-sonnet-5-5",
+ "sources_ok": 37,
+ "sources_total": 40,
+ "source_errors": {
+  "r/Hobonichi": "RuntimeError: Arctic Shift: HTTP 422: {\"data\":null,\"error\":\"Timeout. Maybe slow down a bit\"}",
+  "r/midori": "RuntimeError: Arctic Shift: HTTP 422: {\"data\":null,\"error\":\"Timeout. Maybe slow down a bit\"}",
+  "r/GraphicsProgramming": "no stories found"
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "bdecc1340157",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "Every Godzilla Minus Zero VFX breakdown collected in one place",
+   "url": "https://beforesandafters.com/2026/12/12/all-the-godzilla-minus-zero-vfx-breakdowns-in-one-place/",
+   "summary": "Befores & afters gathers all the shot breakdowns for the film into a single page and points to its dedicated magazine issue. A handy reference for how the monster and its water interaction were built.",
+   "date": "2026-12-11",
+   "image": "thumbs/bf1b39edb7ba7ebc.webp"
+  },
+  {
+   "id": "469f6e53184a",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "Whalefall: practical whale stomachs, stereo-robotics scanning and digital effects",
+   "url": "https://beforesandafters.com/2026/12/11/building-practical-whale-stomachs-scanning-them-with-stereo-robotics-cameras-and-crafting-digital-vfx/",
+   "summary": "Magazine issue #75 covers how the film mixed physical whale-stomach sets with scanning by stereo robotics cameras and digital VFX. It is a useful look at blending practical builds with CG.",
+   "date": "2026-12-11",
+   "image": "thumbs/61072ac7ac33de41.webp"
+  },
+  {
+   "id": "59c41570608b",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Lord and Miller on animation's influence on Project Hail Mary and Spider-Verse",
+   "url": "https://www.cartoonbrew.com/feature-film/project-hail-mary-lord-miller-animation-spider-verse-270414.html",
+   "summary": "The directors describe how story reels and finding shots on set carried over from animation into live action. They also say what they are bringing back to Spider-Verse as the two workflows converge.",
+   "date": "2026-12-11",
+   "image": "thumbs/cc22a9e6652ed84d.webp",
+   "also": [
+    {
+     "source": "Cartoon Brew",
+     "url": "https://www.cartoonbrew.com/newsletter/lord-game-awards-reveals-garfields-2d-return-270475.html"
+    }
+   ]
+  },
+  {
+   "id": "f5c6acc16138",
+   "topic": "vfx",
+   "source": "Fandango (Stream)",
+   "title": "The Odyssey visual effects featurette arrives",
+   "url": "https://www.youtube.com/watch?v=a0ZkUT5BpOQ",
+   "summary": "A new featurette gives an official look at the visual effects work on The Odyssey, with 17k views so far.",
+   "date": "2026-12-08",
+   "image": "thumbs/858af32e3d6acbd5.webp",
+   "kind": "video"
+  },
+  {
+   "id": "05570bf5e7e9",
+   "topic": "vfx",
+   "source": "r/vfx",
+   "title": "James Gray weighs in on AI versus CGI in Fincher's Cliff Booth",
+   "url": "https://www.reddit.com/r/vfx/comments/1yhs02s/james_gray_statement_on_david_finchers_cliff/",
+   "summary": "The director asks what really separates AI from CGI, which kicked off a long r/vfx discussion. It touches on how the industry defines and credits synthetic imagery.",
+   "date": "2026-12-10",
+   "image": "thumbs/d9922cea823f02f1.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "043c887c3893",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "First look at Fallout season 3, with a giant robot reveal",
+   "url": "https://www.artofvfx.com/fallout-season-3/",
+   "summary": "Art of VFX shares a first look at the season, due summer 2027, with VFX supervisor Jay Worth. It shows sweeping wasteland environments and a giant robot.",
+   "date": "2026-12-11",
+   "image": "thumbs/68d33a558b664d22.webp"
+  },
+  {
+   "id": "4272ce4c44be",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Why Paramount+'s Garfield series fought to stay hand-drawn 2D",
+   "url": "https://www.cartoonbrew.com/series/garfield-dave-h-johnson-john-trabbic-iii-270450.html",
+   "summary": "The creators explain how they won the argument to bring back the 1980s look with Jim Davis's blessing. They also describe giving Jon more room for comedy.",
+   "date": "2026-12-11",
+   "image": "thumbs/60a19026c4802858.webp"
+  },
+  {
+   "id": "f310e4867e4c",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "European animation producers push for streamer investment quotas and a protected MEDIA budget",
+   "url": "https://www.cartoonbrew.com/business/european-animation-animar-quotas-media-budget-270456.html",
+   "summary": "At Animar in Lille, producers asked the EU to ring-fence MEDIA funding. They also want IP ownership to count when deciding what qualifies as a European work.",
+   "date": "2026-12-11",
+   "image": "thumbs/6da2e2d2ff6a4873.webp"
+  },
+  {
+   "id": "1a5bcf7b3ff5",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Epic Yarn director Andrew Gordon on his painterly CG Oscar-contender short",
+   "url": "https://www.cartoonbrew.com/awards/epic-yarn-director-andrew-gordon-270463.html",
+   "summary": "The Pixar veteran talks about giving a gentle lamb story a painterly CG treatment. The film is on the 2027 Oscar shorts contender list.",
+   "date": "2026-12-11",
+   "image": "thumbs/f8f751ddc9976a83.webp",
+   "extra": true
+  },
+  {
+   "id": "045f1fdc93ce",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "Netflix shows a first look at Narnia: The Magician's Nephew",
+   "url": "https://www.artofvfx.com/narnia-the-magicians-nephew/",
+   "summary": "A behind-the-scenes first look at the world, creatures and landscapes of Netflix's Narnia prequel.",
+   "date": "2026-12-11",
+   "image": "thumbs/32f219eb4b505437.webp",
+   "extra": true
+  },
+  {
+   "id": "099261820dea",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Game Awards animation news: Cyberpunk series, Silent Hill anthology, Fortiche's Valorant short",
+   "url": "https://www.cartoonbrew.com/videogames/game-awards-2026-animation-announcements-270454.html",
+   "summary": "A new Cyberpunk series, a Silent Hill anthology and a 24-minute Fortiche Valorant short were announced. Secret Level also returns with Halo and Pong stories.",
+   "date": "2026-12-11",
+   "image": "thumbs/6164451bc4811bb4.webp",
+   "extra": true
+  },
+  {
+   "id": "ebe059974151",
+   "topic": "pipeline",
+   "source": "fxguide",
+   "title": "Chris Nichols on 3D Gaussian splats in an indie feature",
+   "url": "https://www.fxguide.com/fxpodcasts/chris-nichols-on-3d-gaussian-splats-and-more/",
+   "summary": "fxguide talks with Nichols about using Gaussian splats while making his independent Western, June, July. It covers what the technique offers production and where it falls short of traditional capture.",
+   "date": "2026-12-11",
+   "image": "thumbs/7fa77ff19b3feb06.webp"
+  },
+  {
+   "id": "fe36f3401adc",
+   "topic": "pipeline",
+   "source": "cgside",
+   "title": "VEX and optimisation tips to speed up Houdini work",
+   "url": "https://www.youtube.com/watch?v=AIWMg9DY3dI",
+   "summary": "cgside shares practical VEX and optimisation habits for faster Houdini scenes. The kind of tweak that pays off on heavy simulations and procedural setups.",
+   "date": "2026-12-11",
+   "image": "thumbs/8bd492ced33ec3e2.webp",
+   "kind": "video"
+  },
+  {
+   "id": "7a9abf242d15",
+   "topic": "pipeline",
+   "source": "Houdini",
+   "title": "Ivo Van Roij on rapid game design with Houdini and Unreal",
+   "url": "https://www.youtube.com/watch?v=Y5-cX62Ik78",
+   "summary": "A Tokyo Mini HIVE 2026 talk shows how procedural Houdini setups keep iteration quick when feeding Unreal.",
+   "date": "2026-12-11",
+   "image": "thumbs/dc17e7320f9bfdc4.webp",
+   "kind": "video"
+  },
+  {
+   "id": "c0da02001e03",
+   "topic": "pipeline",
+   "source": "CG Channel",
+   "title": "Free 30-minute ZBrush tutorial on sculpting creature fur",
+   "url": "https://www.cgchannel.com/2026/12/free-tutorial-master-fur-sculpting-in-zbrush/",
+   "summary": "Blizzard artist Krystal Sae Eua walks through production-proven fur sculpting techniques in a free video.",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "1bb8012ef956",
+   "topic": "pipeline",
+   "source": "CG Channel",
+   "title": "Insydium NeXus 2026.1 adds multi-materials and new simulation tools",
+   "url": "https://www.cgchannel.com/2026/12/insydium-releases-nexus-2026-1/",
+   "summary": "The multiphysics add-on for Blender and Cinema 4D gets unified dynamics, multi-materials and new destruction, liquid and fire tools.",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "62cfb17c6610",
+   "topic": "pipeline",
+   "source": "IndyZone チャンネル",
+   "title": "Beginner's introduction to rendering with Karma in Houdini",
+   "url": "https://www.youtube.com/watch?v=Wz6Jwp_XyPE",
+   "summary": "A walkthrough of the basics of setting up and rendering with Karma, aimed at newcomers to Houdini's renderer.",
+   "date": "2026-12-06",
+   "image": "thumbs/cea713613137e977.webp",
+   "kind": "video"
+  },
+  {
+   "id": "5f232123fe13",
+   "topic": "obsidian",
+   "source": "Liam Carter",
+   "title": "Building an AI second brain with Obsidian and Claude Code",
+   "url": "https://www.youtube.com/watch?v=_cXOzVmxrc4",
+   "summary": "A video walkthrough of connecting an Obsidian vault to Claude Code so notes can be queried and organised by an AI assistant.",
+   "date": "2026-12-08",
+   "image": "thumbs/374e6637196cf5f8.webp",
+   "kind": "video"
+  },
+  {
+   "id": "1a2cfc171f9d",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "New user's tangled graph view prompts a debate on why links matter",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1yh0g1u/i_started_to_use_obsidian_recently_and_my_graph/",
+   "summary": "A beginner asks whether a messy graph means they're doing it wrong. The 52 comments explain what links are actually for and how to use them.",
+   "date": "2026-12-09",
+   "image": "thumbs/94cf9eebfc7c2a4a.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "51d971ba8e36",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Clipping news articles into Obsidian as a clean, ad-free archive",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1yhmihn/a_great_use_for_obsidian/",
+   "summary": "A user praises exporting paywalled-style news articles to Obsidian to keep clean copies without ads. They then share them with friends.",
+   "date": "2026-12-10",
+   "kind": "reddit"
+  },
+  {
+   "id": "27b600e75e9c",
+   "topic": "obsidian",
+   "source": "Dangerous Media",
+   "title": "Obsidian and AI setup on Windows with Claude Code, ChatGPT and Antigravity",
+   "url": "https://www.youtube.com/watch?v=at3fSc2ZtbI",
+   "summary": "A step-by-step Windows setup for pairing Obsidian with several AI coding and chat tools.",
+   "date": "2026-12-11",
+   "image": "thumbs/5b004e1d5ff44fd5.webp",
+   "kind": "video"
+  },
+  {
+   "id": "0aa2f5a252aa",
+   "topic": "obsidian",
+   "source": "Christian Venteo",
+   "title": "Running an Obsidian second brain 24/7 on a server with Hermes",
+   "url": "https://www.youtube.com/watch?v=N2d-HFVy3ps",
+   "summary": "A video on hosting an Obsidian-backed AI agent on a server so it runs around the clock.",
+   "date": "2026-12-08",
+   "image": "thumbs/e62c8e8136560480.webp",
+   "kind": "video"
+  },
+  {
+   "id": "1553602c2e2c",
+   "topic": "stationery",
+   "source": "ヤキツの小物箱",
+   "title": "Platinum's #3776 Century gets a refresh",
+   "url": "https://www.youtube.com/watch?v=-U94GxrxsbQ",
+   "summary": "The weekly Japanese stationery news video reports a renewed version of Platinum's flagship #3776 Century fountain pen, with details on what has changed.",
+   "date": "2026-12-07",
+   "title_ja": "#3776センチュリーがリニューアル【第173回 今週の文房具新情報】",
+   "image": "thumbs/eaad119f572e4ebb.webp",
+   "kind": "video"
+  },
+  {
+   "id": "46af8bb80838",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "New Pilot releases: Kakuno Tiny Friends and a landscape series",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1yhhz7j/new_pilot_releases/",
+   "summary": "Pilot's Tiny Friends Kakuno designs and a landscape series are already selling out at Singapore shops. The blue crab F nib is nearly gone.",
+   "date": "2026-12-10",
+   "kind": "reddit"
+  },
+  {
+   "id": "093d01ee1ae8",
+   "topic": "stationery",
+   "source": "ほぼ日手帳 公式チャンネル",
+   "title": "Hobonichi official review of a year with the 'My 100' layout",
+   "url": "https://www.youtube.com/watch?v=cpcMyxkgcqE",
+   "summary": "Hobonichi's channel looks back on a full year of using the My 100 approach. It shows how people actually use it and what worked.",
+   "date": "2026-12-11",
+   "title_ja": "【2026年振り返り】ほぼ日手帳「My 100」の使い方｜1年使ってみてどうだった？",
+   "image": "thumbs/74915af8d2fed0a6.webp",
+   "kind": "video"
+  },
+  {
+   "id": "c07eada0874f",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "Sailor Shikiori ink swatched with a Drillog Kodachi nib on Maruman paper",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1yhpp2v/swatching_sailor_shikiori_with_drillog_kodachi_nib/",
+   "summary": "A well-documented swatch of Sailor's nadeshiko ink with a Drillog Kodachi nib held in a Kaweco clutch. It's a handy ink and paper pairing reference.",
+   "date": "2026-12-10",
+   "image": "thumbs/8a3928546af5a7fe.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "59d0923837ec",
+   "topic": "stationery",
+   "source": "r/stationery",
+   "title": "Journal spreads using PET tape, washi and an A6 daily planner",
+   "url": "https://www.reddit.com/r/stationery/comments/1yhr8p1/pet_washi_a6_inspiration_pt_2/",
+   "summary": "A user shares finished A6 spreads built from PET tape and washi, including one hand-drawn page. Good inspiration for layering materials.",
+   "date": "2026-12-10",
+   "kind": "reddit"
+  },
+  {
+   "id": "7ac6c730b457",
+   "topic": "stationery",
+   "source": "r/Journaling",
+   "title": "DIY stationery advent turns each ink sample into a journaling prompt",
+   "url": "https://www.reddit.com/r/Journaling/comments/1yhl0pr/diy_advent_25_days_of_prompts_day_10_liminal/",
+   "summary": "Day 10 pairs a Diamine 1864 Blue Black sampler with the prompt 'liminal'. It's a neat habit for turning ink experiments into daily writing.",
+   "date": "2026-12-10",
+   "image": "thumbs/eec24bd095e0dc2f.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "248014b661d9",
+   "topic": "stationery",
+   "source": "makko  手帳と猫のいる暮らし",
+   "title": "Hobonichi Techo September daily pages and a cafe journaling session",
+   "url": "https://www.youtube.com/watch?v=wVZXQAQJ-Mc",
+   "summary": "A flip through real Hobonichi daily pages with a journaling session, showing how one person fills and reflects with the layout.",
+   "date": "2026-12-11",
+   "image": "thumbs/3164219b7fbadb12.webp",
+   "kind": "video"
+  },
+  {
+   "id": "f3877e4c7cc1",
+   "topic": "stationery",
+   "source": "r/stationery",
+   "title": "Pentel's Japan-exclusive cat collabs and a new set coming this month",
+   "url": "https://www.reddit.com/r/stationery/comments/1yhadiv/pentel_why_are_all_the_cute_kitty_collabs/",
+   "summary": "A collector shows the Japan-only Pentel cat collaboration set and a second release due at month's end, sparking talk about regional exclusives.",
+   "date": "2026-12-10",
+   "kind": "reddit"
+  },
+  {
+   "id": "8efd0ad65b02",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "Kobe California Teal Blue on Tomoe River paper, matching Pantone's Aqua Splash",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1yhglde/what_do_we_think_of_the_new_pantone_colour_of_the/",
+   "summary": "A flex-nib Leonardo pen with Kobe ink on 52gsm Tomoe River shows how well the Japanese ink and paper suit a teal colour-of-the-year theme.",
+   "date": "2026-12-10",
+   "image": "thumbs/65f658d0c50fb87b.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "4a5e24c4d534",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "First Platinum #3776 pens and the pull of limited editions",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1yhpfpg/first_platinum_fountain_pens/",
+   "summary": "A newcomer shares first Platinum fountain pens and explains how rising prices made them pickier about which ones to buy.",
+   "date": "2026-12-10",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "2e116595d6c0",
+   "topic": "stationery",
+   "source": "r/stationery",
+   "title": "Making a utilitarian planner kawaii with custom inserted pages",
+   "url": "https://www.reddit.com/r/stationery/comments/1yhor2y/planning_but_make_it_kawaii/",
+   "summary": "A user adds their own decorative pages to a Hemlock & Oak planner. It shows how to personalise a plain setup.",
+   "date": "2026-12-10",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "4f1807014891",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "Signing house-closing papers with a Pilot Grance and Namiki Black",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1yhkhtx/i_closed_on_a_house_today/",
+   "summary": "A story about choosing a burgundy Pilot Grance with 14K nib for a big moment, which drew a lively thread.",
+   "date": "2026-12-10",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "dd152566041f",
+   "topic": "stationery",
+   "source": "Mel Upton",
+   "title": "A first Traveler's Notebook setup and opening spread",
+   "url": "https://www.youtube.com/watch?v=10GinJh3AKM",
+   "summary": "A newcomer walks through setting up a Traveler's Notebook and filling the first journal spread.",
+   "date": "2026-12-10",
+   "image": "thumbs/c4e3f9265fae0f7a.webp",
+   "kind": "video",
+   "extra": true
+  }
+ ]
+}
