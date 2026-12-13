@@ -1,0 +1,219 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T19:23:16+13:00",
+ "headline": "Obsidian gets two new two-pane and Linux-ready tools, a Dune shot recreation breakdown lands on r/vfx, and a Lumen-free path tracer reaches 100+ FPS in UE 5.8.",
+ "writer": "claude-sonnet-5-5",
+ "sources_ok": 35,
+ "sources_total": 40,
+ "source_errors": {
+  "r/fountainpens": "RuntimeError: Arctic Shift: HTTP 422: {\"data\":null,\"error\":\"Timeout. Maybe slow down a bit\"}",
+  "r/stationery": "RuntimeError: Arctic Shift: HTTP 422: {\"data\":null,\"error\":\"Timeout. Maybe slow down a bit\"}",
+  "YouTube · journaling": "no stories found",
+  "r/Houdini": "no stories found",
+  "YouTube · Houdini & USD": "no stories found"
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "6ee75d383b2d",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Lynx gives Obsidian a Bear-style two-pane notes browser",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1yhwzcr/lynx_a_twopane_obsidian_ux_inspired_by_bear_and/",
+   "summary": "A new Obsidian interface adds browsable folders and tags, plus a note list with previews, modelled on Bear and Apple Notes. It targets the one thing many people miss when coming back to Obsidian: quick browsing.",
+   "date": "2026-12-10",
+   "image": "thumbs/e0ad671d636c95cc.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "977a0d799b47",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "MarkdownPoint slide tool for Obsidian now runs on Linux",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1yibojv/markdownpoint_for_obsidian_is_now_available_for/",
+   "summary": "The plain-text presentation plugin and its companion desktop app now support Linux after community testing. Each deck is a folder of Markdown plus layout files, so slides stay portable and diff-friendly.",
+   "date": "2026-12-11",
+   "image": "thumbs/bfa9a027634f271f.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "ef1476a3f717",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Tracecards plugin turns atomic notes into draggable, printable picture cards",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1yibdjx/cards_for_visual_knowledge_management/",
+   "summary": "A new community plugin gives notes illustrated covers and drag-and-drop cards, with a print option for off-screen review. It is aimed at visual recall for people who keep atomic notes.",
+   "date": "2026-12-11",
+   "image": "thumbs/4b03804a7b947f12.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "a58fd6d0bf98",
+   "topic": "stationery",
+   "source": "集まれ文具ラバーズ【文具店勤務13年目】",
+   "title": "Japanese shop clerk recaps January–March 2026 new writing instruments",
+   "url": "https://www.youtube.com/watch?v=R92ufXYKzsk",
+   "summary": "A video roundup of the year's early Japanese pen releases, including a LAMY Kuru Toga, the Frixion Ball Switch, the Sorairo fountain pen and the uni-ball One 3. It is a handy catch-up on new launches.",
+   "date": "2026-12-12",
+   "title_ja": "【今年の筆記具ニュースを一気見！】2026年1月〜3月 新作筆記具ニュースまとめ｜LAMYクルトガ・フリクションボールスイッチ・空色万年筆・ユニボールワン3ほか",
+   "image": "thumbs/d8e447a4d0136cc4.webp",
+   "kind": "video"
+  },
+  {
+   "id": "cb310b13fe7a",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Two plain Hobonichi Weeks layouts that show a simple setup works",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yi1eld/my_boringbutfunctional_weeks_layout/",
+   "summary": "Two users show deliberately unfancy Weeks and A6 setups. One uses matching monthly Mildliner colours to flag work days and keeps task lists short. Good proof you don't need artistic skill to use a planner.",
+   "date": "2026-12-11",
+   "image": "thumbs/3369e11cbc24e055.webp",
+   "also": [
+    {
+     "source": "r/hobonichi",
+     "url": "https://www.reddit.com/r/hobonichi/comments/1yi6pma/in_case_you_needed_ideas_on_how_to_be_boring/"
+    }
+   ],
+   "kind": "reddit"
+  },
+  {
+   "id": "324a2e4f3de7",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Iron-on patches on a Hobonichi Weeks cover: results and tips",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yh3v56/patches_fabric_weeks/",
+   "summary": "A follow-up to earlier instructions reports that iron-on patches caused no warping or melting on a Weeks Mega, and the clear cover still fits. It's a practical cover-customisation technique, shown on the 2027 book.",
+   "date": "2026-12-09",
+   "also": [
+    {
+     "source": "r/hobonichi",
+     "url": "https://www.reddit.com/r/hobonichi/comments/1yh3v2e/patches_fabric_weeks/"
+    }
+   ],
+   "kind": "reddit"
+  },
+  {
+   "id": "733f525024f3",
+   "topic": "stationery",
+   "source": "r/bulletjournal",
+   "title": "A year of bullet journal themes, shown month by month",
+   "url": "https://www.reddit.com/r/bulletjournal/comments/1yiaxsb/my_2026_in_bullet_journal_themes_which_is_your/",
+   "summary": "A 2026 year-in-review flip-through of monthly bullet journal themes, with a lively discussion on which spreads worked best. It's a good source of layout inspiration for next year.",
+   "date": "2026-12-11",
+   "kind": "reddit"
+  },
+  {
+   "id": "32e0c05b15a1",
+   "topic": "stationery",
+   "source": "r/bulletjournal",
+   "title": "One A5 notebook at a time: a 20-year journaling system",
+   "url": "https://www.reddit.com/r/bulletjournal/comments/1yief3n/my_journal_system_for_the_last_20_years/",
+   "summary": "A long-time journaler explains the single soft-cover A5 notebook method they have stuck with for over a decade. It's plain-looking, but a durable example of a habit that actually lasts.",
+   "date": "2026-12-11",
+   "kind": "reddit"
+  },
+  {
+   "id": "31c7b38c6464",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Recolouring an unloved yellow Hobonichi Weeks with alcohol and acrylic markers",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yi37lu/hated_the_color_of_this_yellow_weeks_then/",
+   "summary": "A disliked cover colour gets a second life with alcohol and acrylic markers. It is a clever, low-cost way to customise a Hobonichi that doesn't suit you.",
+   "date": "2026-12-11",
+   "image": "thumbs/c95a8a9f10fa33f6.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "03b6413f3114",
+   "topic": "stationery",
+   "source": "r/Journaling",
+   "title": "Keeping a daily photo journal in an A6 Midori without costly printing",
+   "url": "https://www.reddit.com/r/Journaling/comments/1yhzk5z/how_do_you_realistically_maintain_a_daily/",
+   "summary": "A thread on keeping up a photo-and-memory journal in an A6 Midori without paying for mini-printer refills. The comments gather cheaper ways to include everyday photos.",
+   "date": "2026-12-11",
+   "kind": "reddit"
+  },
+  {
+   "id": "0c13fac6078f",
+   "topic": "stationery",
+   "source": "r/Journaling",
+   "title": "DIY stationery advent: a prompt for each day's item",
+   "url": "https://www.reddit.com/r/Journaling/comments/1yidg09/diy_advent_25_days_of_prompts_day_10_favorite/",
+   "summary": "A journaler gives every advent-calendar stationery item a writing prompt. Day 11 pairs a brass page clip with 'favorite animals'. It's a neat way to build a daily journaling habit.",
+   "date": "2026-12-11",
+   "image": "thumbs/1d477de810397934.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "6c37c0224f76",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Using Hobonichi Original's back pages for a 365-day coffee tracker",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yihyaq/365_days_checkoff_idea/",
+   "summary": "A simple year-long check-off grid on the rarely used back pages, decorated with leftover stickers. A small idea that makes those extra pages useful.",
+   "date": "2026-12-11",
+   "image": "thumbs/020b1879b7937e3e.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "312975b8856d",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Colorverse Gentle Coon struggles to dry on Hobonichi Weeks and Cousin paper",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yi83tm/gentle_coon_from_colorverse_is_not_weeks_or/",
+   "summary": "A user finds this ink swatches fine but dries poorly in writing on Hobonichi's thin paper. Comments suggest trying a drier or larger nib. A useful ink-and-paper pairing warning.",
+   "date": "2026-12-11",
+   "image": "thumbs/35e5408490c196ce.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "7f251cd7c7f6",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "First Hobonichi A5 impressions: fountain pen glides on the paper",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yifrcf/my_first_hobonichi/",
+   "summary": "A newcomer chose an A5 notebook rather than a planner layout and reports that fountain pens glide across the paper. A useful note for anyone pairing nibs with Hobonichi paper.",
+   "date": "2026-12-11",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "f4c98ffd8bc4",
+   "topic": "vfx",
+   "source": "r/vfx",
+   "title": "Artist recreates a Dune: Part Three shot with off-the-shelf tools",
+   "url": "https://www.reddit.com/r/vfx/comments/1yigq5k/dune_part_three_shot_recreation_breakdown/",
+   "summary": "A breakdown of a shot recreation made with After Effects, Element 3D, ActionVFX assets and Trapcode Particular. It shows how far a stock-element workflow can get toward a big-budget look.",
+   "date": "2026-12-11",
+   "image": "thumbs/d422073ff3c44b6c.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "0d52bcf71ac0",
+   "topic": "vfx",
+   "source": "Corridor Crew",
+   "title": "Corridor Crew VFX artists react to good and bad CGI with Kane Parsons",
+   "url": "https://www.youtube.com/watch?v=4Ymqr7Qug5k",
+   "summary": "Corridor's latest reaction episode, guest-hosted by Backrooms creator Kane Parsons, critiques CGI examples from the artists' perspective. It's lightweight, but a window into how artists read shots.",
+   "date": "2026-12-12",
+   "image": "thumbs/f99a43e8f568b258.webp",
+   "kind": "video"
+  },
+  {
+   "id": "a755b8db2253",
+   "topic": "pipeline",
+   "source": "r/GraphicsProgramming",
+   "title": "Custom Lumen-free DXR path tracer hits 100+ FPS in Unreal Engine 5.8",
+   "url": "https://www.reddit.com/r/GraphicsProgramming/comments/1yhsfsk/built_a_custom_lumenfree_11_dxr_path_tracer_in_ue/",
+   "summary": "A developer built a 1:1 hardware path tracer in UE 5.8, using MegaLights for direct light and DLSS Ray Reconstruction. It reaches 100+ FPS at native 1440p on an RTX 4080, a notable real-time light-transport data point.",
+   "date": "2026-12-10",
+   "image": "thumbs/b4ea2bb106ff3e6f.webp",
+   "kind": "reddit"
+  }
+ ]
+}
