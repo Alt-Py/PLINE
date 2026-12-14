@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T19:22:42+13:00",
+ "headline": "Realtime caustics through a diamond with spectral dispersion lead rendering, Houdini 22 gets free USD tools, and the Materia UI Final Fantasy theme arrives for Obsidian.",
+ "writer": "claude-sonnet-5-5",
+ "sources_ok": 37,
+ "sources_total": 40,
+ "source_errors": {
+  "Nicole van der Hoeven": "no stories found",
+  "Linking Your Thinking": "no stories found",
+  "Entagma": "no stories found"
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "a9bcfc11d7e2",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Materia UI brings a pixel-art Final Fantasy look to Obsidian",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1yj5gw0/materia_ui_theme_release/",
+   "summary": "A new theme recreates the classic FF7 menu windows with bevelled borders, an embedded pixel font and game sprite icons. Colour presets are adjustable through Style Settings, and scaling stays crisp at any zoom level.",
+   "date": "2026-12-12",
+   "image": "thumbs/f14f1e5d1cf91593.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "b0ff4bf20d8a",
+   "topic": "obsidian",
+   "source": "Zsolt's Visual Personal Knowledge Management",
+   "title": "K-Plex video shows how to publish a vault as an interactive site",
+   "url": "https://www.youtube.com/watch?v=C9PA-s4tymU",
+   "summary": "A walkthrough of turning Obsidian notes into an interactive website with K-Plex. It is useful if you want to share a linked knowledge base without Obsidian Publish.",
+   "date": "2026-12-13",
+   "image": "thumbs/6a3da2ff29001adb.webp",
+   "kind": "video"
+  },
+  {
+   "id": "3dfca78f26f2",
+   "topic": "obsidian",
+   "source": "neovimothee",
+   "title": "A tour of one user's Obsidian setup heading into 2027",
+   "url": "https://www.youtube.com/watch?v=OvB0BHWnAT4",
+   "summary": "A video walkthrough of a current vault configuration, useful for borrowing plugin and workflow ideas for the new year.",
+   "date": "2026-12-13",
+   "image": "thumbs/db20b93a2d77d3af.webp",
+   "kind": "video"
+  },
+  {
+   "id": "d07a6e911831",
+   "topic": "obsidian",
+   "source": "Paul's Obsidian Systems",
+   "title": "Learning system in Obsidian where notes file themselves",
+   "url": "https://www.youtube.com/watch?v=A6W0P4GGuYk",
+   "summary": "A video demo of a study workflow built to sort notes automatically. It could suit course or lecture material.",
+   "date": "2026-12-13",
+   "image": "thumbs/894c7537f55f29c4.webp",
+   "kind": "video"
+  },
+  {
+   "id": "da0f0816e545",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "Weekly journaling session with a Pilot Custom 743 and Rikka ink",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1yiv6fd/perfect_friday_journaling_setting/",
+   "summary": "A fountain-pen journaling catch-up in a converted-church brewery, with a Pilot Custom 743 filled with Iroshizuku Rikka. The thread discusses whether scenic places or a familiar desk work better for journaling.",
+   "date": "2026-12-12",
+   "image": "thumbs/86a010b3e2988656.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "17740b3541af",
+   "topic": "stationery",
+   "source": "문방구석 Stationery Corner",
+   "title": "First-timer's report from the 2026 Tokyo Pen Show",
+   "url": "https://www.youtube.com/watch?v=SNI91ljJQV0",
+   "summary": "A walk through limited editions and new releases at the show, with the purchases and prices shown. It also asks whether the ¥8,000 fast pass paid for itself.",
+   "date": "2026-12-13",
+   "title_ja": "2026 東京ペンショー | 限定品から話題の新作まで！人生初のペンショー | 購入品・金額公開＆8,000円のファストパスは元が取れた？",
+   "image": "thumbs/e846b93bfab4e70e.webp",
+   "kind": "video"
+  },
+  {
+   "id": "b32ee9dd8f1f",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Re-dating a 2026 Hobonichi Hon for 2027 with a numbering stamp",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yiw8wg/2026_hon_redating_for_2027_with_watercolor_and_a/",
+   "summary": "Tombow correction tape removes the old dates, and a Shachihata sequential-number stamp adds the 2027 ones. The pages are finished with watercolour. It is a clever way to reuse a discounted planner.",
+   "date": "2026-12-12",
+   "kind": "reddit"
+  },
+  {
+   "id": "dfd2848910b0",
+   "topic": "stationery",
+   "source": "うたたね。",
+   "title": "Simple Hobonichi Cousin decorating tips, plus a week of spreads",
+   "url": "https://www.youtube.com/watch?v=QUGLKic6Ww8",
+   "summary": "Easy decoration habits for Cousin pages, followed by a full week of finished journal spreads to copy.",
+   "date": "2026-12-13",
+   "title_ja": "【Hobonichi Techo Cousin】My Simple Tips for Decorating! Plus, a Week of Journal Decoration | Plann...",
+   "image": "thumbs/79d1ee72d54b5737.webp",
+   "kind": "video"
+  },
+  {
+   "id": "802674637ac1",
+   "topic": "stationery",
+   "source": "AOI note",
+   "title": "Hobonichi journaling at home and in cafés without fearing blank pages",
+   "url": "https://www.youtube.com/watch?v=OmnnhWw5PJo",
+   "summary": "A journaler explains how she stopped worrying about empty space and shows her routine in two settings.",
+   "date": "2026-12-13",
+   "title_ja": "Journaling at Home and at a Café with My Hobonichi 📖☕️ | Why Blank Pages Don’t Bother Me Anymore",
+   "image": "thumbs/2e4d25dd23f4123c.webp",
+   "kind": "video"
+  },
+  {
+   "id": "3e712da6e859",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "A Hobonichi Cousin December spread that improved as it filled up",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yit9qc/stick_with_it/",
+   "summary": "A journaler shares a December Cousin page that looked stressful in its first days but came together. Her advice is to keep going despite small mistakes.",
+   "date": "2026-12-12",
+   "image": "thumbs/a8356818e84b4da9.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "de66f0209d97",
+   "topic": "stationery",
+   "source": "From Jenn",
+   "title": "2027 Traveler's Notebook setup with a Baum-kuchen dashboard",
+   "url": "https://www.youtube.com/watch?v=X1EzQzw2gdE",
+   "summary": "A planner setup combining a Traveler's Notebook, a Baum-kuchen dashboard insert and Sarica Studio pieces, showing how the layers fit together.",
+   "date": "2026-12-13",
+   "image": "thumbs/736dcd48a4f8cc5d.webp",
+   "kind": "video"
+  },
+  {
+   "id": "bb1556ce067d",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Watercolour cloud study painted in a Hobonichi",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yizdjm/another_cloud_study/",
+   "summary": "A cumulonimbus sketch from the series of unfamiliar subjects, using an orange palette the artist rarely reaches for.",
+   "date": "2026-12-12",
+   "image": "thumbs/8d5c50d14df3b3bc.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "3281f17c3d62",
+   "topic": "stationery",
+   "source": "The Little Red Typewriter",
+   "title": "Minimal 2027 Hobonichi Weeks setup walkthrough",
+   "url": "https://www.youtube.com/watch?v=Kv9D2M__qQo",
+   "summary": "A deliberately simple Weeks layout for the new year. It suits anyone who wants less fuss in a planner.",
+   "date": "2026-12-13",
+   "image": "thumbs/25718ce870d888b2.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "5fcb8dd5abfc",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "Choosing a souvenir pen at Kingdom Note in Tokyo",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1yiurju/something_to_remember_my_trip/",
+   "summary": "A traveller picks a pen minutes before closing at the Tokyo pen shop and praises the staff's patience with testing.",
+   "date": "2026-12-12",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "7929c626822b",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "First Hobonichi decorated 'all out' with stickers and doodles",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yixzsl/went_all_out_for_my_first_hobonichi/",
+   "summary": "A new user shows a heavily decorated cover and spreads, with plenty of layout ideas for beginners.",
+   "date": "2026-12-12",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "d38577ea261f",
+   "topic": "stationery",
+   "source": "marcsmellow",
+   "title": "Refreshing a messy Traveler's Notebook lineup for 2027",
+   "url": "https://www.youtube.com/watch?v=y054g-bnpQY",
+   "summary": "A vlogmas episode showing how one user reshuffles inserts in a Traveler's Notebook for the new year.",
+   "date": "2026-12-13",
+   "image": "thumbs/831970e897db0e66.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "7a3d5d9fd0a3",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Hobonichi doodles and a packing checklist page",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yi2m04/more_doodles_and_a_packing_checklist/",
+   "summary": "Small doodle spreads and a practical travel packing list page, showing a useful everyday use of the planner.",
+   "date": "2026-12-11",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "44b8ad71303c",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "On-set picture of Denis Villeneuve filming Dune: Part Three",
+   "url": "https://beforesandafters.com/2026/12/14/on-the-set-pic-dune-part-three-3/",
+   "summary": "befores & afters shares a behind-the-scenes still of the director at work on the new Dune film. It is a first look at the production for anyone following the franchise's visual approach.",
+   "date": "2026-12-13",
+   "image": "thumbs/cdc0d699ef8855fa.webp"
+  },
+  {
+   "id": "2efbd7b56614",
+   "topic": "vfx",
+   "source": "CO2",
+   "title": "How indie filmmakers fake Hollywood-style VFX on tiny budgets",
+   "url": "https://www.youtube.com/watch?v=G_tT7mrtPSs",
+   "summary": "A video on the cheap tricks and tools independent creators use to get blockbuster-looking effects.",
+   "date": "2026-12-11",
+   "image": "thumbs/38f61b6c1e94c3e1.webp",
+   "kind": "video"
+  },
+  {
+   "id": "ea9c7e60b3c9",
+   "topic": "pipeline",
+   "source": "r/GraphicsProgramming",
+   "title": "Realtime noise-free caustics from a diamond, with spectral dispersion",
+   "url": "https://www.reddit.com/r/GraphicsProgramming/comments/1yj59sr/realtime_noise_free_reverse_caustics_no_baking/",
+   "summary": "A GPU demo casts reverse caustics from a diamond with no baking and free movement. Light is split into eight wavelength groups, each with its own refractive index, and ray work is limited to small screen regions. It is a neat spectral-rendering trick.",
+   "date": "2026-12-12",
+   "image": "thumbs/70c1381f2d9a7400.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "0919a6f74971",
+   "topic": "pipeline",
+   "source": "Inside The Mind",
+   "title": "Free USD tools for Houdini 22 walked through",
+   "url": "https://www.youtube.com/watch?v=8H_4OeCsuZQ",
+   "summary": "A video tour of free USD utilities for Houdini 22, useful for anyone building Solaris and OpenUSD workflows.",
+   "date": "2026-12-12",
+   "image": "thumbs/7e9e90ea1822ce7f.webp",
+   "kind": "video"
+  },
+  {
+   "id": "b54ffd9f020e",
+   "topic": "pipeline",
+   "source": "r/GraphicsProgramming",
+   "title": "Real-time renderer for many signed distance fields, with a sparse octree",
+   "url": "https://www.reddit.com/r/GraphicsProgramming/comments/1yijp1q/rendering_many_signed_distance_fields_in_realtime/",
+   "summary": "A Rust and wgpu engine renders large analytic SDF scenes using TLAS/BLAS acceleration, octree chunk evaluation and a virtual-memory scheme for sparse storage.",
+   "date": "2026-12-11",
+   "image": "thumbs/bab8d43acf5a190c.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "02b3ed191c4f",
+   "topic": "pipeline",
+   "source": "Kotov Roman",
+   "title": "Animated gold bars built in Houdini",
+   "url": "https://www.youtube.com/watch?v=3uDoYkWt_9s",
+   "summary": "A Houdini tutorial for animating stacks of gold bars, aimed at motion-graphics-style procedural work.",
+   "date": "2026-12-10",
+   "image": "thumbs/73ad1019ab044cb9.webp",
+   "kind": "video"
+  },
+  {
+   "id": "c4aa9e618a32",
+   "topic": "pipeline",
+   "source": "r/Houdini",
+   "title": "Houdini Vellum sim rendered in Octane",
+   "url": "https://www.reddit.com/r/Houdini/comments/1yih7kr/houdini_vellumoctane/",
+   "summary": "A showcase of a Vellum cloth or soft-body simulation lit and rendered with Octane.",
+   "date": "2026-12-11",
+   "image": "thumbs/224a15a995bc6795.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "3f8d5f3e3c5b",
+   "topic": "pipeline",
+   "source": "r/Houdini",
+   "title": "Houdini 'Flower power' octopus showcase",
+   "url": "https://www.reddit.com/r/Houdini/comments/1yilyq3/flower_power/",
+   "summary": "A community Houdini piece mixing floral and octopus forms, shared on r/Houdini.",
+   "date": "2026-12-11",
+   "image": "thumbs/fe37a7ce3c6253c4.webp",
+   "kind": "reddit"
+  }
+ ]
+}
