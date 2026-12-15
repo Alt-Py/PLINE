@@ -1,0 +1,500 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T01:37:35+13:00",
+ "headline": "Base FX breaks down 684 VisionQuest shots, Gaussian splats reach Unreal and RenderMan, and Substance 3D Designer 16.1 adds MaterialX support.",
+ "writer": "claude-sonnet-5-5",
+ "sources_ok": 39,
+ "sources_total": 40,
+ "source_errors": {
+  "r/bulletjournal": "no stories found"
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "ca30f23e330e",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Full Calendar Remastered 0.13.8 adds AI ghost previews and mobile fixes",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1yjtt3f/full_calendar_remastered_v0138_brings_ongrid/",
+   "summary": "The calendar plugin now shows AI-suggested events and edits directly on the grid, with an optional bring-your-own-key LLM mode. It also gets mobile layout fixes, relative workspace dates and Russian support.",
+   "date": "2026-12-13",
+   "image": "thumbs/d479fe5521b6704f.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "d4b2a06537d1",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Plugin brings Notion-style hover handles and block menus to Obsidian",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1yjgtk8/i_built_a_notionstyle_hover_toolbar_for_obsidian/",
+   "summary": "A new plugin shows a handle beside any block you hover over. Clicking it opens a menu of block actions, so you don't need the command palette or keyboard shortcuts for common edits.",
+   "date": "2026-12-12",
+   "kind": "reddit"
+  },
+  {
+   "id": "8db395fbbe7a",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Outline Tree gives your vault a Workflowy-style collapsible outline",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1yjznhu/i_made_outline_tree_a_workflowystyle_outline_of/",
+   "summary": "A sidebar plugin turns folders and notes into one collapsible outline. Every bullet stays an ordinary .md file or folder, so nothing is locked into a proprietary structure. It is now in the community catalogue.",
+   "date": "2026-12-13",
+   "kind": "reddit"
+  },
+  {
+   "id": "210cd5f1f173",
+   "topic": "obsidian",
+   "source": "Andy Stapleton",
+   "title": "Video sets up Obsidian for research with Zotero and free templates",
+   "url": "https://www.youtube.com/watch?v=wrWhdUzLDSA",
+   "summary": "A walkthrough of a research workflow that links Zotero references to Obsidian notes, with downloadable templates. It is useful if you collect papers and want literature notes that stay connected to your sources.",
+   "date": "2026-12-15",
+   "image": "thumbs/4c72058f2afcb587.webp",
+   "kind": "video"
+  },
+  {
+   "id": "4980b3280333",
+   "topic": "obsidian",
+   "source": "Julian Goldie SEO",
+   "title": "Quick tour of what Obsidian 1.16.1 changes",
+   "url": "https://www.youtube.com/watch?v=QB6rYMVLbyk",
+   "summary": "A hype-heavy video walkthrough of the 1.16.1 update. It is worth a skim for the changes, but check the official changelog for details.",
+   "date": "2026-12-11",
+   "image": "thumbs/1eddc2d8ea350fad.webp",
+   "kind": "video"
+  },
+  {
+   "id": "1a230df82931",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "Bhagavad Gita fountain pen painted in raised taka-maki-e lacquer",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1yjvp32/krishna_and_arjuna_in_makie_a_bhagavad/",
+   "summary": "A maker shows a commissioned pen depicting Krishna and Arjuna in traditional Japanese raised lacquer. They explain how they researched the epic's iconography before designing it. A rare look at maki-e craft from design to finish.",
+   "date": "2026-12-13",
+   "kind": "reddit"
+  },
+  {
+   "id": "8bfa35aabc98",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "Posca dot pattern turns a plain Pilot Kakuno into a custom pen",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1yjy70l/i_painted_my_pilot_kakuno/",
+   "summary": "A fountain pen fan hand-painted a Pilot Kakuno with paint pens, following the trend of customised Kakunos. A cheap, approachable mod, filled with Diamine Autumn Oak ink.",
+   "date": "2026-12-13",
+   "kind": "reddit"
+  },
+  {
+   "id": "4ca30d88dfe2",
+   "topic": "stationery",
+   "source": "Pilot",
+   "title": "Pilot surveys office workers on New Year cards for 2027",
+   "url": "https://www.pilot.co.jp/press_release/2026/12/15/20268_1.html",
+   "summary": "Pilot Corporation published survey results on how Japanese business people approach nengajo, the handwritten New Year greeting. A snapshot of how hand-written culture holds up in the workplace.",
+   "date": "2026-12-15",
+   "title_ja": "2027年（令和9年）ビジネスパーソンの年賀状に関するアンケート調査",
+   "image": "thumbs/21ec62ea380a76bf.webp"
+  },
+  {
+   "id": "0947feefefb2",
+   "topic": "stationery",
+   "source": "だふぃお / Dafio stationery",
+   "title": "Seven new Japanese stationery releases to watch this December",
+   "url": "https://www.youtube.com/watch?v=K7GNwfGVtmg",
+   "summary": "A popular Japanese stationery channel rounds up this month's new pens, notebooks and accessories. A fast way to catch new releases before the holidays.",
+   "date": "2026-12-14",
+   "image": "thumbs/858dcc292cc60b05.webp",
+   "kind": "video"
+  },
+  {
+   "id": "932b22fc1050",
+   "topic": "stationery",
+   "source": "手帳とか、革細工とか、生活とか。",
+   "title": "Rethinking a Hobonichi Original so writing leads to follow-through",
+   "url": "https://www.youtube.com/watch?v=ZxJnjtomPb4",
+   "summary": "A planner user adjusts their Hobonichi Original setup so entries turn into action, not just records. Practical ideas for anyone whose journal pages fill up but rarely get used.",
+   "date": "2026-12-15",
+   "title_ja": "書くだけで終わらせないために｜ほぼ日オリジナルの使い方を少し見直しました",
+   "image": "thumbs/96a7c906fb6cb79a.webp",
+   "kind": "video"
+  },
+  {
+   "id": "2e8d54ae3fd2",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Hobonichi Weeks layout with a daily to-do box and mini reflection",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yjin1j/my_first_layout_i_love/",
+   "summary": "A first-time layout splits each day into a small to-do square and a larger reflection box. The grid side adds a weekly sticky note and a photo reflection area. A clear, copyable structure.",
+   "date": "2026-12-13",
+   "image": "thumbs/1fb6f2dd8a85422e.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "9be1d2264a8a",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Polymer-clay charm matches a Hobonichi Weeks cover and loops onto the bookmarks",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yk1ifx/i_made_a_matching_charm_for_my_weeks/",
+   "summary": "A handmade charm attached to the planner's bookmarks with a phone-strap loop. It stays secure without a clear cover and doesn't get in the way of the bookmarks. A very popular, easy-to-copy customisation.",
+   "date": "2026-12-13",
+   "kind": "reddit"
+  },
+  {
+   "id": "b2be3b293356",
+   "topic": "stationery",
+   "source": "喫茶なるの巣 ☕️🪿",
+   "title": "A calm Hobonichi HON session, step by step",
+   "url": "https://www.youtube.com/watch?v=72lhYk5OdEM",
+   "summary": "A Japanese creator walks through how they use the Hobonichi HON in their regular planner time. Real pages and a relaxed routine.",
+   "date": "2026-12-14",
+   "title_ja": "ほぼ日手帳HONの使い方｜かわいいスピーカーをお供にいつもの手帳タイム",
+   "image": "thumbs/9d4c929659e30953.webp",
+   "kind": "video"
+  },
+  {
+   "id": "99c85ad641db",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Readers share their 2027 Hobonichi setups and decorated covers",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yk6iw4/my_2027_setups/",
+   "summary": "A popular thread of next year's Hobonichi line-ups, with covers and decorations. Good for seeing how people combine sizes and cover styles.",
+   "date": "2026-12-13",
+   "image": "thumbs/f87a533ad92615a5.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "305f421567d9",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Going back from A5 Cousin to A6 to ease page-filling pressure",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yjh85k/hobonichi_2027/",
+   "summary": "A longtime Hobonichi user explains the switch to A6 for 2027 and the cover choice behind it. Useful if you find large pages intimidating.",
+   "date": "2026-12-12",
+   "image": "thumbs/cf43d9c177ccab2f.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "9377987e8cf0",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "How do Weeks cover owners actually use the pockets?",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yjv6ja/if_you_have_a_weeks_cover_how_do_you_use_the/",
+   "summary": "A discussion on practical uses for the Hobonichi Weeks cover pockets after two weeks of use. A good place to pick up setup ideas.",
+   "date": "2026-12-13",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "736628b24f78",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Using a Hobonichi Weeks to get comfortable making a mess",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yk51cx/first_weeks/",
+   "summary": "A hoarder of stationery commits to using the planner for appointments and habits. The aim is a year-long record to look back on, written without perfectionism.",
+   "date": "2026-12-13",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "0ed7e3220adf",
+   "topic": "stationery",
+   "source": "Denise Yan",
+   "title": "End-of-year journal review and annotated 2027 notebook setup",
+   "url": "https://www.youtube.com/watch?v=cBklTKhcL9w",
+   "summary": "A journaler reviews the past year's pages, resets and annotates new 2027 notebooks. A look at a year-end routine.",
+   "date": "2026-12-14",
+   "image": "thumbs/af2ff097e82b0a62.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "09319d8c0a7f",
+   "topic": "stationery",
+   "source": "Platinum",
+   "title": "Platinum Preppy fountain pen featured in Croissant magazine's best-buys issue",
+   "url": "https://www.platinum-pen.co.jp/news/13664/",
+   "summary": "Platinum announces that its inexpensive Preppy fountain pen appears in Croissant magazine's issue no. 1179 feature on purchases people were glad they made. A small but telling sign of mainstream interest in entry-level fountain pens.",
+   "title_ja": "「クロワッサン」買ってよかったもの特集にて「プレピー万年筆」が掲載されました",
+   "image": "thumbs/cc624308a7204cbc.webp",
+   "extra": true
+  },
+  {
+   "id": "dd4743abd877",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Yellow TWSBI Eco EF paired with an A6 Hobonichi cover",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yjb8jr/my_a6_pen_and_cover_combo_for_2027/",
+   "summary": "A discontinued translucent-yellow TWSBI was finally found at retail price and matched to an A6 cover. A neat pen-and-cover colour pairing for next year's planner.",
+   "date": "2026-12-12",
+   "image": "thumbs/06534c43f0a5a604.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "ce513a2a16ae",
+   "topic": "stationery",
+   "source": "いぐ【いぐのて】",
+   "title": "Hobonichi sneaker cover and Mini 6 planner session, deciding on next year's daily",
+   "url": "https://www.youtube.com/watch?v=MyyehhxHkTo",
+   "summary": "A Japanese creator relaxes with a Hobonichi sneaker-themed cover and a mini 6 planner, while weighing which daily format to use next year.",
+   "date": "2026-12-14",
+   "title_ja": "ほぼ日スニーカー＆ミニ６でのんびり手帳タイム｜来年のデイリーを迷い中！",
+   "image": "thumbs/c8f424d1e9bc8bbe.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "d10ae6e8725a",
+   "topic": "vfx",
+   "source": "CG Channel",
+   "title": "Base FX shows its work on 684 VisionQuest shots",
+   "url": "https://www.cgchannel.com/2026/12/watch-basefxs-varied-vfx-breakdown-for-visionquest/",
+   "summary": "The studio breaks down its work on the Marvel series, from the digital city of Madripoor to character effects, big action and a severed eyeball. A good look at a large episodic workload.",
+   "date": "2026-12-14",
+   "image": "thumbs/bdf1d25b23a65103.webp",
+   "also": [
+    {
+     "source": "Art of VFX",
+     "url": "https://www.artofvfx.com/visionquest-behind-the-visual-effects-of-base-fx/"
+    }
+   ]
+  },
+  {
+   "id": "b55b97ef2b0a",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "How ILM created the Borg Queen's entrance in Star Trek: First Contact",
+   "url": "https://beforesandafters.com/2026/12/15/how-they-made-that-amazing-borg-queen-entrance/",
+   "summary": "A look back at the ILM shot where the Borg Queen is lowered into her body. A classic of practical-plus-digital character work.",
+   "date": "2026-12-15",
+   "image": "thumbs/5ded274e16ae3fbb.webp"
+  },
+  {
+   "id": "2b6979026283",
+   "topic": "vfx",
+   "source": "r/vfx",
+   "title": "r/vfx debates generative AI and Weta's work, with 256 comments",
+   "url": "https://www.reddit.com/r/vfx/comments/1yk0dvj/generative_ai_really_loves_to_steal_didnt_it/",
+   "summary": "A heated thread about generative AI trained on, or imitating, work like Weta's. Relevant to anyone in the industry thinking about attribution and ownership.",
+   "date": "2026-12-13",
+   "image": "thumbs/0bb06daac067ed33.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "57ae53abd2e9",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "VFX supervisor Dan Glass on the ambitious effects of Ramayana: Part One",
+   "url": "https://beforesandafters.com/2026/12/14/how-the-hugely-ambitious-visual-effects-for-ramayana-part-one-were-achieved/",
+   "summary": "A behind-the-scenes conversation with Dan Glass about how the epic's visual effects were achieved. A rare view of a huge Indian production's scale.",
+   "date": "2026-12-14",
+   "image": "thumbs/00313adadf443ae3.webp"
+  },
+  {
+   "id": "3984c76cfe8a",
+   "topic": "vfx",
+   "source": "r/vfx",
+   "title": "SGI workstations behind Jurassic Park and Toy Story, and the veterans who used them",
+   "url": "https://www.reddit.com/r/vfx/comments/1yk7hm7/silicon_graphics_sgi_built_the_workstations/",
+   "summary": "A short documentary on Silicon Graphics prompts old-timers to share memories of IRIX machines. Good for history of the hardware that built early CG.",
+   "date": "2026-12-13",
+   "image": "thumbs/1f7ff69c52f011e4.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "e453580b84b0",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "Behind the scenes of the animated short Optimus Prime: Awakening",
+   "url": "https://beforesandafters.com/2026/12/15/behind-the-scenes-of-optimus-prime-awakening/",
+   "summary": "A look at how the Transformers short was made. For a rendering person, a view of an animation pipeline built around hard-surface characters.",
+   "date": "2026-12-15",
+   "image": "thumbs/a4e5657b4fc020b7.webp"
+  },
+  {
+   "id": "ee362d0b0e18",
+   "topic": "vfx",
+   "source": "r/vfx",
+   "title": "Poll: 40% of Americans lose interest in films that use AI",
+   "url": "https://www.reddit.com/r/vfx/comments/1yk96mu/40_of_americans_immediately_lose_interest_in_a/",
+   "summary": "A survey suggests many viewers are put off by AI in movies, though most are fine with AI-made visual effects. Fuels the debate over how studios should disclose and position AI work.",
+   "date": "2026-12-14",
+   "image": "thumbs/4848ef23037d3fdb.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "c82f0cbf6029",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Cartoon Movie 2027 lineup includes Werner Herzog and Orwell's 1984",
+   "url": "https://www.cartoonbrew.com/events/cartoon-movie-2027-lineup-werner-herzog-270572.html",
+   "summary": "The European animated-feature market announces its selection, with two-thirds international co-productions and a two-to-one split of kids' films to adult films. A gauge of where European features are heading.",
+   "date": "2026-12-15",
+   "image": "thumbs/5631a7b0e3ceca2f.webp"
+  },
+  {
+   "id": "07514106d03b",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "Zoic's Pirate Clark effects for Backrooms in an Autodesk video",
+   "url": "https://beforesandafters.com/2026/12/15/behind-the-scenes-of-pirate-clark-for-backrooms/",
+   "summary": "An Autodesk video presents Zoic's visual-effects work on the film's Pirate Clark character, with behind-the-scenes detail.",
+   "date": "2026-12-14",
+   "image": "thumbs/a413156209562452.webp",
+   "extra": true
+  },
+  {
+   "id": "1c0f915e8857",
+   "topic": "vfx",
+   "source": "r/vfx",
+   "title": "LA job post offers $2,000 for 150 VFX shots, about $13 each",
+   "url": "https://www.reddit.com/r/vfx/comments/1yk5xt8/2000_for_150_shots_job_post/",
+   "summary": "Artists on r/vfx call out a Craigslist ad seeking a VFX artist for a short film at a rate that works out to roughly $13 per shot. A reminder of the pressure on rates at the low end.",
+   "date": "2026-12-13",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "05847512d9c2",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "First look at The Lord of the Rings: The Hunt for Gollum",
+   "url": "https://www.artofvfx.com/the-lord-of-the-rings-the-hunt-for-gollum/",
+   "summary": "The first look at the Middle-earth film set between The Hobbit and The Fellowship of the Ring, following a ranger tasked with keeping the One Ring's whereabouts secret.",
+   "date": "2026-12-14",
+   "image": "thumbs/8976830edfeb6c17.webp",
+   "extra": true
+  },
+  {
+   "id": "c23bf9c4f090",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "First teaser for A Knight of the Seven Kingdoms season 2",
+   "url": "https://www.artofvfx.com/a-knight-of-the-seven-kingdoms-season-2/",
+   "summary": "HBO's Game of Thrones prequel returns, with its unlikely knight and young squire continuing a century before the original series.",
+   "date": "2026-12-14",
+   "image": "thumbs/3af7da92771de165.webp",
+   "extra": true
+  },
+  {
+   "id": "34d7669b2887",
+   "topic": "vfx",
+   "source": "r/vfx",
+   "title": "Compositor asked which AI model generated their weeks-long comp shot",
+   "url": "https://www.reddit.com/r/vfx/comments/1yjmysq/someone_asked_me_what_ai_model_i_used_to_generate/",
+   "summary": "A compositor shares an uneasy reaction to being asked what AI made a difficult shot they spent weeks on. Raises questions about how audiences read finished VFX.",
+   "date": "2026-12-13",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "322381bc3b52",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Inside the Black Sea Animation Workshop in Istanbul",
+   "url": "https://www.cartoonbrew.com/events/black-sea-animation-workshop-269819.html",
+   "summary": "Six filmmakers spend five days pitching and reworking their shorts, with five places at Annecy's Mifa up for grabs. A look at how new animation talent is developed.",
+   "date": "2026-12-14",
+   "image": "thumbs/52741b7a7ea561ee.webp",
+   "extra": true
+  },
+  {
+   "id": "f89b7b19c346",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Oscar-shortlisted Quinta's Ghost director sets Spanish folk horror Villanueva",
+   "url": "https://www.cartoonbrew.com/feature-film/james-a-castillo-spanish-horror-villanueva-feature-debut-270533.html",
+   "summary": "James A. Castillo makes his feature debut with a film produced by Enrique López Lavigne for Apache Films.",
+   "date": "2026-12-14",
+   "image": "thumbs/a882d4d4c00c056f.webp",
+   "extra": true
+  },
+  {
+   "id": "314287c5c950",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Romanian sci-fi feature Orphan Gods gets an exclusive trailer",
+   "url": "https://www.cartoonbrew.com/feature-film/anca-damian-orphan-gods-dan-panaitescu-270527.html",
+   "summary": "Aparte Films unveils Dan Panaitescu's debut feature about a boy who can rewrite fate, only to find his family's has already been rewritten.",
+   "date": "2026-12-14",
+   "image": "thumbs/66e509772f8e2dc6.webp",
+   "extra": true
+  },
+  {
+   "id": "c655932a49d5",
+   "topic": "pipeline",
+   "source": "Radiance Fields (Gaussian Splatting, NeRF, & More)",
+   "title": "Gaussian splats now ship in Unreal Engine and Pixar's RenderMan",
+   "url": "https://www.youtube.com/watch?v=vXq-GPqvE64",
+   "summary": "A video covers radiance-field support arriving in both a real-time engine and a production renderer. A step toward splats being usable assets in rendering pipelines.",
+   "date": "2026-12-14",
+   "image": "thumbs/5922da3603f8ee1a.webp",
+   "kind": "video"
+  },
+  {
+   "id": "e839698c408f",
+   "topic": "pipeline",
+   "source": "CG Channel",
+   "title": "Substance 3D Designer 16.1 adds MaterialX support and a redesigned node graph",
+   "url": "https://www.cgchannel.com/2026/12/adobe-releases-substance-3d-designer-16-1/",
+   "summary": "Adobe's material-authoring tool gains MaterialX support, which matters for moving looks between renderers and DCCs. The release also updates the node graph's look.",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "02d56cabc41f",
+   "topic": "pipeline",
+   "source": "TimeWarp Academy",
+   "title": "Tutorial gets RenderMan 28 working inside Blender 5.2",
+   "url": "https://www.youtube.com/watch?v=FoxwHHAtLsg",
+   "summary": "A step-by-step video for installing and running Pixar's renderer in the latest Blender. Handy for anyone wanting to test RenderMan without a full studio setup.",
+   "date": "2026-12-13",
+   "image": "thumbs/c74fb32ace844cf3.webp",
+   "kind": "video"
+  },
+  {
+   "id": "81d552d6869d",
+   "topic": "pipeline",
+   "source": "r/Houdini",
+   "title": "Hardhat structural analysis tool for Houdini goes open source on GitHub",
+   "url": "https://www.reddit.com/r/Houdini/comments/1yje7p0/hardhat_is_now_on_github_free_structural_analysis/",
+   "summary": "The author released their structural-analysis tool inside Houdini after finding no testers. It could be useful for destruction setups that need physically sensible failure.",
+   "date": "2026-12-12",
+   "kind": "reddit"
+  },
+  {
+   "id": "d5b4f6cb3b4c",
+   "topic": "pipeline",
+   "source": "Factory Digital Twin",
+   "title": "Learn OpenUSD episode explains scenegraph instancing",
+   "url": "https://www.youtube.com/watch?v=el1rxTYdFDI",
+   "summary": "Episode 37 of the series covers how instancing works in a USD scenegraph. Useful background for keeping large scenes light.",
+   "date": "2026-12-11",
+   "image": "thumbs/4d5ae155afb73a4a.webp",
+   "kind": "video"
+  },
+  {
+   "id": "5f87e08996a8",
+   "topic": "pipeline",
+   "source": "Dave Edwards",
+   "title": "Houdini tutorial builds stone ruins with an RBD Hitter object",
+   "url": "https://www.youtube.com/watch?v=yqO7b_pXiL4",
+   "summary": "The seventh part of a destruction primer shows how to break stone ruins using a hitter object in Houdini's RBD workflow.",
+   "date": "2026-12-15",
+   "image": "thumbs/0ef8ee7168529a94.webp",
+   "kind": "video"
+  },
+  {
+   "id": "f80cea95e919",
+   "topic": "pipeline",
+   "source": "CG Channel",
+   "title": "Substance 3D Sampler 6.1 adds a Performance mode for low-end hardware",
+   "url": "https://www.cgchannel.com/2026/12/adobe-releases-substance-3d-sampler-6-1/",
+   "summary": "Adobe's capture-to-material tool gets a mode aimed at slower machines, along with other changes.",
+   "date": "2026-12-14"
+  }
+ ]
+}
