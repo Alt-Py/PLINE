@@ -1,0 +1,447 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T12:01:14+13:00",
+ "headline": "The Academy's Oscar VFX shortlist lands with Dune: Part Three and Godzilla Minus Zero, an open-source neural path-tracing denoiser appears, and Hobonichi 2027 setups take over.",
+ "writer": "claude-sonnet-5-5",
+ "sources_ok": 37,
+ "sources_total": 40,
+ "source_errors": {
+  "r/midori": "no stories found",
+  "r/bulletjournal": "RuntimeError: Arctic Shift: HTTP 422: {\"data\":null,\"error\":\"Timeout. Maybe slow down a bit\"}",
+  "r/Houdini": "no stories found"
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "b17ad9ffab47",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Community picks the plugins that turn Obsidian into a different tool",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1ykpmx2/what_are_your_best_obsidian_plugins_that/",
+   "summary": "A busy r/ObsidianMD thread collects plugins that rework the vault interface or core behaviour. It's a quick way to find niche, workflow-changing add-ons beyond the usual staples.",
+   "date": "2026-12-14",
+   "kind": "reddit"
+  },
+  {
+   "id": "08edc4b7476b",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Reddit spots a new format blending PDF and Markdown features",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1ykd0j9/recently_new_format_comes_with_feature_mix_of_pdf/",
+   "summary": "A popular r/ObsidianMD post shows a recently arrived format that mixes PDF-style layout with Markdown editing. Worth a look if you export or annotate documents from your vault.",
+   "date": "2026-12-14",
+   "kind": "reddit"
+  },
+  {
+   "id": "e9b715106b52",
+   "topic": "obsidian",
+   "source": "Theo Stowell",
+   "title": "Workshop walkthrough of distilling periodic notes in Obsidian",
+   "url": "https://www.youtube.com/watch?v=jTYZdQ3phi4",
+   "summary": "A video shows a full workflow for condensing daily and periodic notes into lasting knowledge. Useful for anyone who keeps a running work log and wants to review it.",
+   "date": "2026-12-16",
+   "image": "thumbs/670f222c9f17afe5.webp",
+   "kind": "video"
+  },
+  {
+   "id": "ebe752216816",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Users compare giant vaults after one hits nearly 8,000 notes",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1yklxzh/i_have_nearly_8000_notes_in_my_vault_anyone_here/",
+   "summary": "An r/ObsidianMD thread asks who runs larger vaults, with comments on scale and performance. It gives a sense of how Obsidian holds up under heavy use.",
+   "date": "2026-12-14",
+   "image": "thumbs/91d4a23c7b2d3474.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "c44243318864",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "Oscars VFX shortlist: ten films including Dune: Part Three and Wildwood",
+   "url": "https://beforesandafters.com/2026/12/16/the-oscars-vfx-shortlist-is-here/",
+   "summary": "The Academy has published shortlists for the 99th Oscars. The ten-film visual effects list includes Digger, Dune: Part Three, Godzilla Minus Zero and The Odyssey, and Wildwood is on four shortlists. Toy Story 5 and Coyote vs. Acme also advance.",
+   "date": "2026-12-16",
+   "image": "thumbs/7d6c0d4b085f91b6.webp",
+   "also": [
+    {
+     "source": "fxguide",
+     "url": "https://www.fxguide.com/quicktakes/oscars-shortlists-announced-for-the-99th-academy-awards/"
+    },
+    {
+     "source": "Cartoon Brew",
+     "url": "https://www.cartoonbrew.com/awards/2027-oscars-shortlists-wildwood-animation-vfx-270638.html"
+    },
+    {
+     "source": "Cartoon Brew",
+     "url": "https://www.cartoonbrew.com/newsletter/oscars-shortlist-unveiled-cartoon-movie-lineup-chiikawa-heads-stateside-270608.html"
+    },
+    {
+     "source": "Art of VFX",
+     "url": "https://www.artofvfx.com/oscars-2027-the-academy-reveals-its-visual-effects-shortlist/"
+    }
+   ]
+  },
+  {
+   "id": "840c595ded63",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "Giant squids and icebergs: the visual effects of 'Below'",
+   "url": "https://beforesandafters.com/2026/12/16/the-visual-effects-of-below/",
+   "summary": "befores & afters looks at the VFX behind 'Below', from enormous sea creatures to ice environments. It should cover how the water and ice work was built.",
+   "date": "2026-12-16",
+   "image": "thumbs/6b5f16bf752af9e8.webp"
+  },
+  {
+   "id": "da6ef91cf53d",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "DNEG breaks down Street Fighter's physics-defying energy and combat effects",
+   "url": "https://www.artofvfx.com/street-fighter-dneg-takes-on-the-legendary-fighters/",
+   "summary": "DNEG shows how it translated the games' signature moves into live-action fight effects. Interesting for stylised energy FX that still has to read as physically grounded.",
+   "date": "2026-12-16",
+   "image": "thumbs/65f69f0163115dd3.webp",
+   "also": [
+    {
+     "source": "CG Channel",
+     "url": "https://www.cgchannel.com/2026/12/check-out-dnegs-ass-kicking-vfx-breakdown-for-street-fighter/"
+    }
+   ]
+  },
+  {
+   "id": "ca5823afa96e",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "Wylie Co. delivered over 1,100 VFX and postvis shots on Project Hail Mary",
+   "url": "https://www.artofvfx.com/project-hail-mary-over-1100-vfx-and-postvis-shots-by-wylie-co/",
+   "summary": "The studio details 483 final shots and 640 postvis shots, including CG star maps and visualising scientific concepts. A good look at how postvis and final work feed each other.",
+   "date": "2026-12-16",
+   "image": "thumbs/c34d075fca78eb98.webp"
+  },
+  {
+   "id": "c1471adbd796",
+   "topic": "vfx",
+   "source": "r/vfx",
+   "title": "Joe Russo and Kevin Feige say Doomsday uses no AI",
+   "url": "https://www.reddit.com/r/vfx/comments/1yl9npg/there_is_no_ai_in_doomsday_says_director_joe_russo/",
+   "summary": "In a promo interview the Avengers: Doomsday director says there is no AI in the film, and Feige says Marvel hasn't used it yet. The r/vfx thread is lively and sceptical.",
+   "date": "2026-12-15",
+   "image": "thumbs/acde7d34f20144a4.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "03fe243dfd9d",
+   "topic": "vfx",
+   "source": "r/vfx",
+   "title": "Artist reflects on a year outside VFX after 40+ films",
+   "url": "https://www.reddit.com/r/vfx/comments/1ykt9vw/life_one_year_after_leaving_vfx/",
+   "summary": "A former VFX artist describes leaving for a corporate job after five years of crunch and burnout. The thread is a frank look at the industry's labour conditions.",
+   "date": "2026-12-14",
+   "kind": "reddit"
+  },
+  {
+   "id": "b0218e569686",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Saudi PIF to fold Electronic Arts into its Savvy Entertainment gaming group",
+   "url": "https://www.cartoonbrew.com/business/saudi-arabia-pif-electronic-arts-savvy-entertainment-270735.html",
+   "summary": "Only four months after the $55 billion takeover, EA faces further consolidation. It comes as the games industry continues to see layoffs and closures.",
+   "date": "2026-12-16",
+   "image": "thumbs/2b789c7d31f708e0.webp"
+  },
+  {
+   "id": "e2bd42cc4d22",
+   "topic": "vfx",
+   "source": "Movie VFX",
+   "title": "FIN VFX shows its work on Lanterns in a breakdown reel",
+   "url": "https://www.youtube.com/watch?v=oFrUntEuYp8",
+   "summary": "A new VFX breakdown video from FIN VFX covers its shots for the series Lanterns.",
+   "date": "2026-12-16",
+   "image": "thumbs/dcccba5e0a3a89b6.webp",
+   "kind": "video"
+  },
+  {
+   "id": "65f6d1352a4f",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "John Knoll looks back at supervising Rogue One at ILM",
+   "url": "https://www.artofvfx.com/rogue-one-a-star-wars-story-john-knoll-overall-vfx-supervisor-chief-creative-officer-industrial-light-magic/",
+   "summary": "Art of VFX revisits its interview with the ILM chief creative officer, who co-created Photoshop. It covers his work on the Star Wars films.",
+   "date": "2026-12-16",
+   "image": "thumbs/842a35527717b949.webp",
+   "extra": true
+  },
+  {
+   "id": "6068df421c39",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Sundance 2027 picks ten animated shorts, including Mantzaris, Jones and Pelling",
+   "url": "https://www.cartoonbrew.com/festivals/sundance-2027-animated-shorts-lineup-270600.html",
+   "summary": "Kijek and Adamski's 'States' is the only world premiere in the section, and four shorts will also screen online.",
+   "date": "2026-12-15",
+   "image": "thumbs/bb99d8080e29a42b.webp",
+   "extra": true
+  },
+  {
+   "id": "9d8feaaec45e",
+   "topic": "vfx",
+   "source": "r/vfx",
+   "title": "Fans praise War of the Worlds (2005) for holding up so well",
+   "url": "https://www.reddit.com/r/vfx/comments/1yl350i/war_of_the_worlds_2005_visual_effects_are/",
+   "summary": "An r/vfx thread admires how convincingly the tripod is composited into the scene. It is good for discussion of what makes older practical-digital integration still work.",
+   "date": "2026-12-15",
+   "image": "thumbs/6168f5472871524b.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "9f9e96b94348",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Ottawa's artistic director diarises animation festivals in wartime Ukraine",
+   "url": "https://www.cartoonbrew.com/festivals/chris-robinson-animation-festivals-wartime-ukraine-270736.html",
+   "summary": "A first-hand account of attending festivals in Kyiv and Dnipro, with air raid sirens and packed screenings.",
+   "date": "2026-12-16",
+   "image": "thumbs/c4c9af040d849bf0.webp",
+   "extra": true
+  },
+  {
+   "id": "c99b9c768653",
+   "topic": "pipeline",
+   "source": "r/GraphicsProgramming",
+   "title": "Open-source path tracer ships with a neural denoiser anyone can use",
+   "url": "https://www.reddit.com/r/GraphicsProgramming/comments/1yl6r3z/open_source_path_tracing_engine_neural_denoiser/",
+   "summary": "A developer releases a path tracing engine with a neural denoiser, as an alternative to hardware-locked, proprietary options like DLSS Ray Reconstruction. Relevant to anyone watching ML denoising for production rendering.",
+   "date": "2026-12-15",
+   "image": "thumbs/1760cb699e49d41a.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "221cf0d1dc18",
+   "topic": "pipeline",
+   "source": "InspirationTuts",
+   "title": "RenderMan update, new cloth solver and animation software roundup on video",
+   "url": "https://www.youtube.com/watch?v=2ykOFwrCsyU",
+   "summary": "A video covers a significant RenderMan update alongside a new cloth solver and animation tool. It is a quick catch-up on recent changes to your tools.",
+   "date": "2026-12-15",
+   "image": "thumbs/58617a649d42af38.webp",
+   "kind": "video"
+  },
+  {
+   "id": "a83c62990fa2",
+   "topic": "pipeline",
+   "source": "r/GraphicsProgramming",
+   "title": "VFFGI: cheap, fully dynamic global illumination for voxel worlds",
+   "url": "https://www.reddit.com/r/GraphicsProgramming/comments/1ykopzg/vffgi_voxel_flood_fill_global_illumination_fully/",
+   "summary": "A voxel flood-fill GI technique that avoids the memory and performance costs of SDF and octree path-traced approaches. A tidy real-time lighting idea, even though it targets games.",
+   "date": "2026-12-14",
+   "kind": "reddit"
+  },
+  {
+   "id": "0cd338a8abcb",
+   "topic": "pipeline",
+   "source": "CG Channel",
+   "title": "The Third Floor's rigging tricks and real-time lighting on Optimus Prime: Awakening",
+   "url": "https://www.cgchannel.com/2026/12/discover-how-the-third-floor-created-optimus-prime-awakening/",
+   "summary": "The studio explains how its Hummingbird real-time lighting system and custom rigs produced the new Transformers short. It shows real-time lighting being used in a production pipeline.",
+   "date": "2026-12-15"
+  },
+  {
+   "id": "46d75b3038b8",
+   "topic": "pipeline",
+   "source": "7thFX",
+   "title": "Can AI make realistic simulations in Houdini with Astra 6.3?",
+   "url": "https://www.youtube.com/watch?v=zTewYnWv7zw",
+   "summary": "A video tests an AI-driven simulation tool inside Houdini and judges how realistic the results are.",
+   "date": "2026-12-13",
+   "image": "thumbs/b15809806e84263e.webp",
+   "kind": "video"
+  },
+  {
+   "id": "442473b52b64",
+   "topic": "pipeline",
+   "source": "blendereverything",
+   "title": "Overview video surveys what Houdini can do",
+   "url": "https://www.youtube.com/watch?v=i_9YwTnG0Pw",
+   "summary": "A broad tour of Houdini's capabilities, from FX to procedural modelling. A useful intro to share with newcomers.",
+   "date": "2026-12-13",
+   "image": "thumbs/a54e0f9577463a96.webp",
+   "kind": "video"
+  },
+  {
+   "id": "f09f00576158",
+   "topic": "pipeline",
+   "source": "CG Channel",
+   "title": "Marmoset adds 140+ free assets to Toolbag 5 in Library Drop 08",
+   "url": "https://www.cgchannel.com/2026/12/download-marmosets-free-materials-for-toolbag-5/",
+   "summary": "The drop includes new materials and 23 brushes for the real-time rendering and look-dev tool.",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "88862402f29a",
+   "topic": "pipeline",
+   "source": "CG Channel",
+   "title": "Marvelous Designer 2026.2 can pose and animate imported MetaHumans",
+   "url": "https://www.cgchannel.com/2026/12/clo-virtual-fashion-releases-marvelous-designer-2026-2/",
+   "summary": "The 3D clothing tool's latest release adds MetaHuman posing and animation among its new features.",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "ad6126bd345a",
+   "topic": "pipeline",
+   "source": "CG Channel",
+   "title": "Rebelle 8.5 adds a Linux edition of the natural-media painting app",
+   "url": "https://www.cgchannel.com/2026/12/escape-motions-releases-rebelle-8/",
+   "summary": "Escape Motions' painting software now runs on Linux as well as Windows and macOS.",
+   "date": "2026-12-16",
+   "extra": true
+  },
+  {
+   "id": "d84396c0826f",
+   "topic": "stationery",
+   "source": "ほぼ日手帳 公式チャンネル",
+   "title": "Hobonichi's official channel shows how to use the 2027 Techo for work, hobbies and scrapbooking",
+   "url": "https://www.youtube.com/watch?v=rJPau0JW8vI",
+   "summary": "The Hobonichi team's 2027 planning session walks through three ways of using the notebook: as a work planner, a hobby journal and a scrapbook. It's a good source of real usage ideas straight from the maker.",
+   "date": "2026-12-16",
+   "title_ja": "【手帳会議2027】ほぼ日手帳どう使う？｜仕事手帳・趣味手帳・スクラップブック",
+   "image": "thumbs/e90c045737bccd52.webp",
+   "kind": "video"
+  },
+  {
+   "id": "742683f22d53",
+   "topic": "stationery",
+   "source": "集まれ文具ラバーズ【文具店勤務13年目】",
+   "title": "ZENTO gets new Blue-Black and Brown-Black ink colours",
+   "url": "https://www.youtube.com/watch?v=PYw4vyq3V7I",
+   "summary": "A December stationery news video covers the new ink colours for the ZENTO pen, along with other new releases from Japanese makers.",
+   "date": "2026-12-16",
+   "title_ja": "[New Ink Colors for ZENTO] Blue-Black & Brown-Black Are Here! December New Stationery News | ILMI...",
+   "image": "thumbs/1f1387e9a6545d1e.webp",
+   "kind": "video"
+  },
+  {
+   "id": "5e21c3525506",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Fan-made scans of the new Hobonichi Weeks pages help with digital layout planning",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ykrshe/hobonichi_weeks_page_scans/",
+   "summary": "A Hobonichi user shares scans and edits of the Weeks page layouts so you can mock up spreads digitally before committing pen to paper. It's a handy, practical resource for planning.",
+   "date": "2026-12-14",
+   "kind": "reddit"
+  },
+  {
+   "id": "48fe74d664cb",
+   "topic": "stationery",
+   "source": "HEROTV Stationery【文房具レビューチャンネル】",
+   "title": "S20 limited colour compared against the standard model in a Japanese review",
+   "url": "https://www.youtube.com/watch?v=wbRQqb7nuss",
+   "summary": "A detailed review puts the newly released limited colour next to the regular S20 and explains the differences.",
+   "date": "2026-12-14",
+   "title_ja": "遂に発売されたS20の限定色を通常モデルと比較しながら解説＆レビュー",
+   "image": "thumbs/3905d21acc19bc27.webp",
+   "kind": "video"
+  },
+  {
+   "id": "a74ff71ca0dc",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Hobonichi weekly layout keeps tasks fixed and changes the right page each week",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yl9i51/this_weeks_spread_now_with_100_more_stickers/",
+   "summary": "A user explains a simple, durable system: a permanent Tasks and Pending block at the top, with a flexible right-hand page that adapts to the week. A practical template for avoiding rigid planning.",
+   "date": "2026-12-15",
+   "image": "thumbs/4e1f3608e543cf56.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "46e38784be9d",
+   "topic": "stationery",
+   "source": "The Well-Appointed Desk",
+   "title": "Inkmas review: Robert Oster x Galen Leather Vivianite Green is a vivid yellow-green",
+   "url": "https://www.wellappointeddesk.com/2026/12/inkmas-day-6-robert-oster-x-galen-leather-vivianite-green/",
+   "summary": "The Well-Appointed Desk reviews this eye-searing, springlike ink, a $19 collaboration between Robert Oster and Galen Leather.",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "670b2b7405dd",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Hobonichi Weeks owner uses My 100 as a bucket list and 365 challenge as a mood tracker",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ykt024/second_week_in_my_weeks/",
+   "summary": "A week-50 spread shows creative uses for the Weeks' back pages, with ideas for yearly trackers and blank-page layouts.",
+   "date": "2026-12-14",
+   "kind": "reddit"
+  },
+  {
+   "id": "6a85cefdeccd",
+   "topic": "stationery",
+   "source": "KRISTAN KREMER",
+   "title": "2027 Hobonichi Weeks analog journal setup, shown on video",
+   "url": "https://www.youtube.com/watch?v=-ZI_kS6dL1E",
+   "summary": "A creator walks through setting up the new Weeks for a year of analog journaling, from layouts to page use.",
+   "date": "2026-12-16",
+   "image": "thumbs/bb5bfad63126bd24.webp",
+   "kind": "video"
+  },
+  {
+   "id": "bbd5fa15214e",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Hobonichi and Sanrio release a Hello Kitty collaboration journal",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ykcsoz/dreams_really_do_come_true/",
+   "summary": "An r/hobonichi owner shows off the Sanrio Hello Kitty x Hobonichi collaboration, which has delighted fans of the character.",
+   "date": "2026-12-14",
+   "image": "thumbs/51ecdaccc4f66a90.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "f382c9a38cdb",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Side-by-side look at the 2026 and 2027 Hobonichi designs",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ykbkli/2026_vs_2027/",
+   "summary": "A popular r/hobonichi post compares this year's and next year's Hobonichi planners.",
+   "date": "2026-12-14",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "f0006a2f0807",
+   "topic": "stationery",
+   "source": "The Pen Addict",
+   "title": "Wearingeul Glass Dip Pen reviewed for ink swatching season",
+   "url": "https://www.penaddict.com/blog/2026/12/11/wearingeul-glass-dip-pen-dip-nib-review",
+   "summary": "The Pen Addict tests the Korean glass dip pen's nib, a handy tool for swatching and testing new inks.",
+   "date": "2026-12-11",
+   "image": "thumbs/d4f6db7b5ef511ee.webp",
+   "extra": true
+  },
+  {
+   "id": "7a651954f07e",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Hobonichi 'My 100' repurposed to track foods that avoid inflammation pain",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ylc6tn/week_50_and_my_100/",
+   "summary": "A user turns the My 100 page into a tracker to look for patterns in diet, and drops a stretching log that wasn't working. It's a practical example of adapting a page to a real need.",
+   "date": "2026-12-15",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "b2f7effb740c",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Weeks pages combined with dark shimmering fountain pen ink swatches",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yklk5j/last_week/",
+   "summary": "A new fountain pen user shows how inks and swatches fit into their Hobonichi Weeks pages.",
+   "date": "2026-12-14",
+   "image": "thumbs/4482527e49ae35f4.webp",
+   "kind": "reddit",
+   "extra": true
+  }
+ ]
+}
