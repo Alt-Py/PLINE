@@ -1,0 +1,413 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T09:31:39+13:00",
+ "headline": "The Academy's VFX Oscar shortlist lands, Entagma launches a Gaussian Splats 101 course, and JetPens interviews Kakimori's founder.",
+ "writer": "claude-sonnet-5-5",
+ "sources_ok": 40,
+ "sources_total": 40,
+ "source_errors": {},
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "e5aab429b4b5",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "34 free macOS-style Obsidian icons, with a site to browse and download",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1ylualm/i_made_34_free_custom_icons_for_obsidian_plus_a/",
+   "summary": "A community designer follow-up offers app icons in four styles (Color, Black, White and Nebula), adapted for Windows and Linux. A small picker site makes grabbing them easier. This is a quick way to freshen up your vault's look.",
+   "date": "2026-12-15",
+   "kind": "reddit"
+  },
+  {
+   "id": "a771e2936087",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Living without community plugins on an old phone, and liking it",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1ylfhkg/my_phone_cannot_handle_obsidian_community_plugins/",
+   "summary": "A user whose old iPhone can't run plugins relies on core features and Bases for daily logs and an art database. The thread is a useful look at how much of Obsidian works with nothing added.",
+   "date": "2026-12-15",
+   "kind": "reddit"
+  },
+  {
+   "id": "129deb2d3201",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Reddit thread on organising a lifelong vault without overthinking it",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1ykvesp/how_do_you_guys_take_notes_and_organize_your/",
+   "summary": "A newcomer building a long-term vault asks how others structure notes without stalling on organisation. The comments collect practical advice on keeping a vault simple enough to keep using.",
+   "date": "2026-12-14",
+   "kind": "reddit"
+  },
+  {
+   "id": "5bdc39338ce8",
+   "topic": "stationery",
+   "source": "JetPens blog",
+   "title": "Kakimori's founder talks dip nibs, inks and the joy of writing",
+   "url": "https://www.jetpens.com/blog/Interview-with-Takuma-Hirose-Founder-CEO-of-Kakimori/pt/1059",
+   "summary": "JetPens interviews Takuma Hirose about Kakimori's history since 2010, and how its brass nibs, holders and inks were developed. It's a good look behind a small Tokyo maker with a strong design philosophy.",
+   "date": "2026-12-17",
+   "image": "thumbs/75ddc70296bdc53c.webp"
+  },
+  {
+   "id": "f34206899e1b",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "Pilot's new Sakura Elite and Sakura Gozen Vanishing Point show up on r/fountainpens",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1ylxx7y/a_very_exciting_new_pen_day/",
+   "summary": "A collector shows the new pink Pilot Elite alongside a Vanishing Point in the Sakura Gozen finish, and asks for ink pairing ideas. It gives a first user-side look at Pilot's new pink pens.",
+   "date": "2026-12-16",
+   "image": "thumbs/301f7fec311e07ee.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "e12830af08f3",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Hobonichi Weeks spreads written with a Sailor fountain pen, with Q&A",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ylv1w8/update_week_1_start_of_week_2_and_journaling_pages/",
+   "summary": "A follow-up post shows weekly pages and journaling pages. The poster answers questions about which fountain pens and setup they use on Tomoe River paper, which is useful if you pair pens and paper.",
+   "date": "2026-12-15",
+   "kind": "reddit"
+  },
+  {
+   "id": "abb5ac4c6d12",
+   "topic": "stationery",
+   "source": "The Goulet Pen Company",
+   "title": "Goulet Pens' December arrivals include Platinum Preppy 1980s and new inks",
+   "url": "https://www.youtube.com/watch?v=HtdG-dj9jNg",
+   "summary": "Brian Goulet runs through new pens and inks, including a new brand called Consul, Platinum's retro Preppy 1980s colours, and shimmer inks from Colorverse and Wearingeul.",
+   "date": "2026-12-17",
+   "image": "thumbs/7c215fe8c33debeb.webp",
+   "kind": "video"
+  },
+  {
+   "id": "bc6e639bc675",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Embroidered patches turn Hobonichi Weeks pages into textured collage spreads",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ylrmgt/shoutout_to_the_person_who_posted_their_weeks/",
+   "summary": "A user took inspiration from an earlier post and decorated weekly spreads with embroidered patches from their collection. It's a tactile layout idea that works well for a new year's setup.",
+   "date": "2026-12-15",
+   "image": "thumbs/ebb8ddd14fd088c1.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "28c63c5f3952",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "Which lesser-known ink brands deserve attention? A long r/fountainpens thread",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1ylzrl0/most_underrated_ink_brandsinks_iso_littleknown/",
+   "summary": "Prompted by discovering Kyo-no-oto and Journalize, the thread gathers hidden-gem ink recommendations from collectors. It is a good source of ideas beyond Pilot, Sailor and the other big names.",
+   "date": "2026-12-16",
+   "kind": "reddit"
+  },
+  {
+   "id": "da17333a3917",
+   "topic": "stationery",
+   "source": "手帳と毛糸のひとりごと",
+   "title": "How one user sets up her 2027 Hobonichi Weeks, with no pressure",
+   "url": "https://www.youtube.com/watch?v=TDg_4RZO-d4",
+   "summary": "A Japanese video walks through a relaxed approach to using the 2027 Weeks. It focuses on a low-stress planner routine that suits people who struggle to stay consistent.",
+   "date": "2026-12-17",
+   "title_ja": "【手帳タイム】2027年のほぼ日weeksの使い方 | 頑張らない手帳時間",
+   "image": "thumbs/fe7bd4e0bbb1c9ca.webp",
+   "kind": "video"
+  },
+  {
+   "id": "68bfe6153ad2",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Winter and Christmas Hobonichi Weeks spreads, moved over from a Traveler's Notebook",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ym1577/my_hobonichi_weeks_winter_christmas_spreads/",
+   "summary": "A user shares their themed weekly layouts after switching from a Traveler's Notebook weekly insert to Weeks. It's a look at how people adapt layouts when they change formats.",
+   "date": "2026-12-16",
+   "kind": "reddit"
+  },
+  {
+   "id": "0a8787dc549b",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "What to do with the Hobonichi 365-day check-off page? Ideas thread",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ylsdun/365_day_check_off_page/",
+   "summary": "The Hobonichi's yearly checkbox grid puzzles many owners. This thread gathers tracker ideas beyond habits and spending, and is worth a skim before you set up your 2027 book.",
+   "date": "2026-12-15",
+   "image": "thumbs/8432c7c974251df1.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "6dd7088addf5",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Decorating Hobonichi weekly spreads months in advance, with one reusable layout",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ylydf2/some_of_my_favorite_future_spreads/",
+   "summary": "A user prepares future pages whenever creativity strikes and sticks to a single functional layout. It's a practical tactic for staying consistent without last-minute stress.",
+   "date": "2026-12-16",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "fddbf38c3864",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Retiring the 2026 Hobonichi and switching from Mega to regular Weeks for 2027",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ylif5v/changing_of_the_guard_is_bittersweet/",
+   "summary": "A user compares a year-worn stack of books with the new Weeks. They reason about page needs and thickness after finding the extra pages unused. It's a useful year-in-review of what format fits.",
+   "date": "2026-12-15",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "9280ca228a2d",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "2027 bingo cards as a journaling prompt in the Hobonichi community",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ylrz3o/2027_bingo_card/",
+   "summary": "Several users share bingo-card layouts mixing real goals with wishful ones, and ask others to post theirs. It's a playful setup idea for a new year's opening page.",
+   "date": "2026-12-15",
+   "image": "thumbs/1ab5705d0de30201.webp",
+   "also": [
+    {
+     "source": "r/hobonichi",
+     "url": "https://www.reddit.com/r/hobonichi/comments/1ylluuy/if_yall_got_a_2027_bingo_card_i_wanna_see_them/"
+    },
+    {
+     "source": "r/hobonichi",
+     "url": "https://www.reddit.com/r/hobonichi/comments/1ylmnbw/my_2027_bingo/"
+    }
+   ],
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "fd35a53b939e",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Using Hobonichi extra pages as a reality-TV watch tracker",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1yl3flu/extra_pages_tracker_for_my_reality_tv_obsession/",
+   "summary": "A clever setup gives a streaming app's weak progress tracking a paper replacement. It's a small example of using the spare pages for a specific personal log.",
+   "date": "2026-12-15",
+   "image": "thumbs/60c5814672579b8a.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "aec49c384e90",
+   "topic": "stationery",
+   "source": "JetPens blog",
+   "title": "JetPens picks its best stationery for 2027 across pens, paper and more",
+   "url": "https://www.jetpens.com/blog/The-Best-Stationery-for-2027/pt/1058",
+   "summary": "A category-by-category guide from JetPens recommends writing tools, notebooks and paper. It is a useful reference for Japanese-made options, though it is a broad roundup.",
+   "date": "2026-12-15",
+   "extra": true
+  },
+  {
+   "id": "ad7494868fdd",
+   "topic": "vfx",
+   "source": "r/vfx",
+   "title": "Academy VFX Oscar shortlist includes Dune: Part Three, The Odyssey and Spider-Man: Brand New Day",
+   "url": "https://www.reddit.com/r/vfx/comments/1ylqt4m/vfx_oscar_shortlist/",
+   "summary": "The visual effects shortlist also features Project Hail Mary, Godzilla Minus Zero, The Mandalorian and Grogu and more. It sets up this awards season's contenders, and the r/vfx thread debates the picks.",
+   "date": "2026-12-15",
+   "kind": "reddit"
+  },
+  {
+   "id": "938366a4cabc",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "DNEG's Dan Glass on supervising VFX for Ramayana: Rise of a Legend",
+   "url": "https://www.artofvfx.com/ramayana-rise-of-a-legend-dan-glass-production-vfx-supervisor-dneg/",
+   "summary": "The production VFX supervisor, whose recent credits include Furiosa and Mickey 17, discusses a very different kind of project. It's a rare supervisor-level look at a large epic.",
+   "date": "2026-12-17",
+   "image": "thumbs/ee49435525dcd42b.webp"
+  },
+  {
+   "id": "ddd124dbd6aa",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "Rodeo FX builds period environments and an iconic chocolate for Hershey",
+   "url": "https://www.artofvfx.com/hershey-building-a-world-of-chocolate-and-dreams-with-rodeo-fx/",
+   "summary": "Art of VFX details Rodeo FX's work, from the creation of the signature chocolate piece to digital reconstructions of Milton Hershey's era. Period environment extensions and seamless invisible VFX are the highlight.",
+   "date": "2026-12-17",
+   "image": "thumbs/c128cd9a0e1d4840.webp"
+  },
+  {
+   "id": "319170923744",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "befores & afters revisits the Hulk in Spider-Man versus Hulk",
+   "url": "https://beforesandafters.com/2026/12/17/re-imagining-the-green-guy/",
+   "summary": "An excerpt from issue #70 of the magazine looks at how the green guy was re-imagined for the confrontation with Spider-Man.",
+   "date": "2026-12-17",
+   "image": "thumbs/d10931bae7050f64.webp"
+  },
+  {
+   "id": "da0776fea5ed",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "How the science of beavers shaped the animation of Pixar's Hoppers",
+   "url": "https://www.cartoonbrew.com/awards/pixar-peta-award-hoppers-science-animation-craft-270782.html",
+   "summary": "Director Daniel Chong and beaver expert Dr. Emily Fairfax discuss real-world behaviour, character design and animation choices. It shows how research drives stylised animation at Pixar.",
+   "date": "2026-12-17",
+   "image": "thumbs/7a9070af4769f454.webp"
+  },
+  {
+   "id": "cdc692546c3b",
+   "topic": "vfx",
+   "source": "SBNEnter",
+   "title": "How the 2026 Backrooms film built its eerie visual effects",
+   "url": "https://www.youtube.com/watch?v=vzG5ZXcM40w",
+   "summary": "A behind-the-scenes video explains the effects that created the film's unsettling spaces. Its nearly 16,000 views make it the most-watched breakdown of the day.",
+   "date": "2026-12-14",
+   "image": "thumbs/ce913e7aa5904497.webp",
+   "kind": "video"
+  },
+  {
+   "id": "9b9516a29716",
+   "topic": "vfx",
+   "source": "KibaKibi",
+   "title": "Graphic designer breaks down the VFX in the King trailer",
+   "url": "https://www.youtube.com/watch?v=lsIbRQhp26k",
+   "summary": "KibaKibi's video examines the trailer's effects shot by shot, and has drawn over 100,000 views. It's a popular, designer-focused take on how the shots were put together.",
+   "date": "2026-12-17",
+   "image": "thumbs/b26e739cf2e3eb14.webp",
+   "kind": "video"
+  },
+  {
+   "id": "ed1c5117b230",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Oscar-shortlisted short Saba, made of 14,000 frames with zero cuts, streams free",
+   "url": "https://www.cartoonbrew.com/shorts/liron-topaz-oscar-shortlisted-saba-now-online-270775.html",
+   "summary": "Liron Topaz's one-take animated short debuts online at Cartoon Brew and is free to watch through January 10. It is a chance to see a shortlisted film that relies on continuous camera and animation planning.",
+   "date": "2026-12-17",
+   "image": "thumbs/16f31780e703274c.webp"
+  },
+  {
+   "id": "fc86a312efd7",
+   "topic": "vfx",
+   "source": "r/vfx",
+   "title": "Framestore sends staff a Christmas greeting that sparks a busy r/vfx thread",
+   "url": "https://www.reddit.com/r/vfx/comments/1ylt2x9/framestore_just_sent_out_this_xmas_greeting_to/",
+   "summary": "A greeting shared by an employee has drawn nearly 100 comments from industry peers, reflecting the mood across studios at the end of the year.",
+   "date": "2026-12-15",
+   "image": "thumbs/c8fc1f2a635dfaa6.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "82f1518798c7",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Makoto Shinkai returns to science fiction with Window Between Us",
+   "url": "https://www.cartoonbrew.com/feature-film/makoto-shinkai-window-between-us-2027-270778.html",
+   "summary": "The Your Name and Suzume director's next feature heads to Japanese theatres in 2027 and marks his return to sci-fi roots.",
+   "date": "2026-12-17",
+   "image": "thumbs/5db951ab81d540c7.webp",
+   "extra": true
+  },
+  {
+   "id": "637cc2adacf6",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "TikTok gets a record $2 billion EU fine over addictive design",
+   "url": "https://www.cartoonbrew.com/law/tiktok-2-billion-fine-european-union-digital-services-act-270796.html",
+   "summary": "Cartoon Brew explores how forced design changes could affect creators and studios who rely on the platform for reach and hits.",
+   "date": "2026-12-17",
+   "image": "thumbs/2a36c3482a091666.webp",
+   "extra": true
+  },
+  {
+   "id": "0ec0aaf4f5af",
+   "topic": "vfx",
+   "source": "r/vfx",
+   "title": "r/vfx revisits Godzilla 1998 and argues some shots still look photoreal",
+   "url": "https://www.reddit.com/r/vfx/comments/1yl4of9/am_i_the_only_one_who_thinks_this_shot_looks/",
+   "summary": "A well-upvoted thread defends the film's visual effects against common criticism, pointing to individual shots that hold up. It prompts a debate on how older CG ages.",
+   "date": "2026-12-15",
+   "image": "thumbs/0d7fe96f62fb4ebc.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "23cfb55694ee",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Goya animation nominations led by The Violinist, The Quinta's Ghost and Corpus Cristi",
+   "url": "https://www.cartoonbrew.com/awards/goya-award-nominations-2027-270584.html",
+   "summary": "Spain's Goya awards list their best animated short nominees, with the Annecy-winning The Violinist among the leaders.",
+   "date": "2026-12-15",
+   "image": "thumbs/57258ca5ec00ecbd.webp",
+   "extra": true
+  },
+  {
+   "id": "454611be4ff8",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "The Wolf's Dinner gives the Big Bad Wolf a PR makeover in its trailer",
+   "url": "https://www.cartoonbrew.com/tv/the-wolfs-dinner-trailer-270772.html",
+   "summary": "Director Joeri Christiaen and producer Perrine Gauthier discuss the origins and theatrical ambitions of their animated special.",
+   "date": "2026-12-17",
+   "image": "thumbs/314e880b0a642156.webp",
+   "extra": true
+  },
+  {
+   "id": "61e5c071a36b",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Cynthia Calvi's mermaid fairy tale Gigi is now free to watch online",
+   "url": "https://www.cartoonbrew.com/cartoon-brew-pick/gigi-cynhtia-calvi-free-to-watch-270595.html",
+   "summary": "Calvi uses playful 2D animation and aquatic imagery to tell a friend's coming-of-age and gender transition story.",
+   "date": "2026-12-15",
+   "image": "thumbs/ec57451a31eaeaf2.webp",
+   "extra": true
+  },
+  {
+   "id": "e07804d62df5",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Filmmaker Diane Obomsawin talks about her style and her personal films",
+   "url": "https://www.cartoonbrew.com/animators/diane-obomsawin-profile-270587.html",
+   "summary": "Chris Robinson interviews the Canadian cartoonist about her career and the experiences behind her animated work.",
+   "date": "2026-12-15",
+   "image": "thumbs/281157ca9aa68608.webp",
+   "extra": true
+  },
+  {
+   "id": "29a73bf2767c",
+   "topic": "pipeline",
+   "source": "Entagma",
+   "title": "Entagma announces Gaussian Splats 101, with a free overview episode",
+   "url": "https://www.youtube.com/watch?v=k3tuT59MsoI",
+   "summary": "The new premium course covers Gaussian splats from the ground up. Episode zero outlines the topics for free on YouTube, and the first lesson is on Patreon. Splatting is increasingly relevant to scene capture and neural rendering.",
+   "date": "2026-12-17",
+   "image": "thumbs/481debe2188b2580.webp",
+   "kind": "video"
+  },
+  {
+   "id": "b896219dbb26",
+   "topic": "pipeline",
+   "source": "Mass Craft",
+   "title": "Six lesser-known Houdini nodes worth adding to your toolkit",
+   "url": "https://www.youtube.com/watch?v=g3ei-nV_L9w",
+   "summary": "A short Houdini tutorial highlights nodes that many artists overlook. It's worth a quick look for workflow ideas.",
+   "date": "2026-12-17",
+   "image": "thumbs/e30813ff10bb5148.webp",
+   "kind": "video"
+  },
+  {
+   "id": "9d37ead23d2c",
+   "topic": "pipeline",
+   "source": "r/Houdini",
+   "title": "Houdini artist posts a 2027 commercials and FX demo reel and asks for critique",
+   "url": "https://www.reddit.com/r/Houdini/comments/1ylj6de/my_2027_demoreel_for_commercials_fx/",
+   "summary": "After running a small commercial studio for three years, the artist is seeking a studio role and wants feedback on the reel.",
+   "date": "2026-12-15",
+   "image": "thumbs/0b15d38bf5663c6f.webp",
+   "kind": "reddit"
+  }
+ ]
+}
