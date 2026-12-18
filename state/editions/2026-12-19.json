@@ -1,0 +1,173 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T09:29:31+13:00",
+ "headline": "Disney's 'Lilo & Scratch' reveals a hybrid hand-drawn/CG pipeline, DJV 3.8 adds HDR and a paid Studio tier, and Houdini COPs get a modeling tutorial.",
+ "writer": "claude-sonnet-5-5",
+ "sources_ok": 39,
+ "sources_total": 40,
+ "source_errors": {
+  "r/GraphicsProgramming": "no stories found"
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "344935922bc8",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Lilo & Scratch co-director explains Disney's hybrid hand-drawn and CG pipeline",
+   "url": "https://www.cartoonbrew.com/shorts/lilo-scratch-malcon-pierce-interview-2d-cg-pipeline-270830.html",
+   "summary": "Malcon Pierce describes how 2D and CG artists worked side by side on the short, and how the setup supported its physical comedy. It is a useful look at mixing drawn and 3D workflows inside one studio.",
+   "date": "2026-12-18",
+   "image": "thumbs/d8580477a64fdbb0.webp"
+  },
+  {
+   "id": "3291f78fe594",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "The Mill breaks down dreamlike surreal environments for Les Yeux Verts",
+   "url": "https://www.artofvfx.com/les-yeux-verts-the-mill-brings-a-dreamlike-world-to-life/",
+   "summary": "The Mill explains how VFX turned everyday locations into surreal landscapes that fit the film's magical realism. The breakdown covers the environment work developed with the filmmakers.",
+   "date": "2026-12-18",
+   "image": "thumbs/6e636d483b8da6ab.webp"
+  },
+  {
+   "id": "bbbbe5d5aa27",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "befores & afters announces a print and digital issue on 25 years of The Lord of the Rings",
+   "url": "https://beforesandafters.com/2026/12/18/coming-soon-a-very-special-issue-of-the-magazine-on-25-years-of-the-lord-of-the-rings/",
+   "summary": "A special magazine issue looks back at the trilogy's 25th anniversary. It is likely to be of particular interest given your work at Weta FX.",
+   "date": "2026-12-18",
+   "image": "thumbs/7614498fe4154cdd.webp"
+  },
+  {
+   "id": "fff422abeaf2",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "Clayface featurette explores the creature's body-horror evolution, with a Framestore interview",
+   "url": "https://www.artofvfx.com/clayface/",
+   "summary": "A new featurette traces Clayface from the comics to its final on-screen form. Art of VFX also links a Framestore interview about the film's effects.",
+   "date": "2026-12-18",
+   "image": "thumbs/eb164a5501dbe1ee.webp"
+  },
+  {
+   "id": "03f364521d94",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Powerhouse Animation unveils its hand-drawn Hamlet feature, with first trailer",
+   "url": "https://www.cartoonbrew.com/feature-film/powerhouse-animation-hamlet-animated-feature-trailer-270829.html",
+   "summary": "The Texas studio has revealed a feature adaptation developed in-house over three decades, a passion project for co-founder Brad Graeber. It is a rare large-scale hand-drawn feature.",
+   "date": "2026-12-18",
+   "image": "thumbs/6af1fec14d645e42.webp",
+   "also": [
+    {
+     "source": "Cartoon Brew",
+     "url": "https://www.cartoonbrew.com/newsletter/powerhouse-unveils-hamlet-saba-now-streaming-the-wolfs-dinner-trailer-270857.html"
+    }
+   ]
+  },
+  {
+   "id": "f8b505c64b6b",
+   "topic": "vfx",
+   "source": "JoBlo Behind-the-Scenes + Bloopers",
+   "title": "Street Fighter (2026) VFX breakdown in 4K",
+   "url": "https://www.youtube.com/watch?v=luA1QZljxpw",
+   "summary": "A video breakdown shows how the film's effects shots were assembled, covering the fight-heavy visual effects work.",
+   "date": "2026-12-17",
+   "image": "thumbs/04259d18ad454870.webp",
+   "kind": "video"
+  },
+  {
+   "id": "0a05ca416a56",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "GKIDS dates Chiikawa The Movie for a US release in April",
+   "url": "https://www.cartoonbrew.com/distribution/chiikawa-the-movie-gkids-us-release-date-270604.html",
+   "summary": "The film is Japan's highest-grossing of 2026. Anime Limited will release it in the UK and Ireland on April 9, the same day as the North American theatrical debut.",
+   "date": "2026-12-15",
+   "image": "thumbs/1251950aea9630df.webp"
+  },
+  {
+   "id": "540bc1d0ab56",
+   "topic": "vfx",
+   "source": "MrFlickMan",
+   "title": "Bad vs Good VFX: a side-by-side look at Doomsday",
+   "url": "https://www.youtube.com/watch?v=mHIAOUFWt2Y",
+   "summary": "A popular video compares weak and strong VFX shots, using Doomsday as the example. It is a quick lesson in what separates convincing work from the rest.",
+   "date": "2026-12-18",
+   "image": "thumbs/0933a313a6830efe.webp",
+   "kind": "video"
+  },
+  {
+   "id": "bc381155b673",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "George Gendi on moving from Apple & Onion to Netflix adult comedy Living the Dream",
+   "url": "https://www.cartoonbrew.com/series/george-gendi-netflix-living-the-dream-270770.html",
+   "summary": "The creator talks about the shift into adult animation, keeping improvised comedy spontaneous, and finding humour in modern London life.",
+   "date": "2026-12-18",
+   "image": "thumbs/0b4a64160d45c5eb.webp",
+   "extra": true
+  },
+  {
+   "id": "3078a8a84b5c",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Sam Chou's award-winning animated Christmas horror short In the Heat is free online",
+   "url": "https://www.cartoonbrew.com/cartoon-brew-pick/in-the-heat-sam-chou-animated-christmas-horror-short-270847.html",
+   "summary": "The short is a dark reimagining of the Santa myth and is now free on YouTube.",
+   "date": "2026-12-18",
+   "image": "thumbs/8b5b25ee28034475.webp",
+   "extra": true
+  },
+  {
+   "id": "b0f399f0c97a",
+   "topic": "vfx",
+   "source": "Daskel",
+   "title": "Video breakdown of how Marvel built Avengers: Endgame's VFX",
+   "url": "https://www.youtube.com/watch?v=nNXdw8-knx4",
+   "summary": "A retrospective video walks through the effects work behind the film's biggest sequences.",
+   "date": "2026-12-14",
+   "image": "thumbs/f1fded9059e00786.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "807d477a7dd2",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Cartoon Network International greenlights 2D preschool series Barbara!",
+   "url": "https://www.cartoonbrew.com/series/cartoon-network-barbara-hanna-barbera-studios-europe-270764.html",
+   "summary": "Hanna-Barbera Studios Europe will make the series, directed by Peppa Pig veteran Joris van Hulzen. It adapts Nadia Shireen's picture book.",
+   "date": "2026-12-16",
+   "image": "thumbs/294b7ac56f600dad.webp",
+   "extra": true
+  },
+  {
+   "id": "ad98bf8db52c",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Dandelooo secures French and German broadcasters for 2D preschool series The Doggies",
+   "url": "https://www.cartoonbrew.com/business/dandelooo-the-doggies-preschool-animation-series-270731.html",
+   "summary": "The 78-episode series is based on Dorothée de Monfreid's books. It will be produced at the Ooolala studio for 2028 delivery.",
+   "date": "2026-12-16",
+   "image": "thumbs/9a6a3786f27f0401.webp",
+   "extra": true
+  },
+  {
+   "id": "daeb05383111",
+   "topic": "vfx",
+   "source": "Kosuke a.k.a Pugman",
+   "title": "Building a cinematic VFX breakdown tool with Blueprints in Unreal Engine 5.8",
+   "url": "https://www.youtube.com/watch?v=XTVu3MAFrG4",
+   "summary": "A tutorial on using Blueprints to build a tool for presenting VFX breakdowns inside Unreal Engine.",
+   "date": "2026-12-18",
+   "image": "thumbs/ffea0641619c7a4c.webp",
+   "kind": "video",
+   "extra": true
+  }
+ ]
+}
