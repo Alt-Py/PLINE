@@ -1,0 +1,321 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T08:47:31+13:00",
+ "headline": "DJV 3.8 adds HDR and annotation tools plus a paid Studio edition; Zoic details its Maya-built Backrooms creature; Yokohama's Bungu Joshi-haku draws big crowds.",
+ "writer": "claude-sonnet-5-5",
+ "sources_ok": 37,
+ "sources_total": 40,
+ "source_errors": {
+  "r/midori": "no stories found",
+  "r/Houdini": "no stories found",
+  "r/GraphicsProgramming": "no stories found"
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "6260a63f8d9b",
+   "topic": "pipeline",
+   "source": "CG Channel",
+   "title": "DJV 3.8 image viewer adds HDR display support and a $79 Studio tier",
+   "url": "https://www.cgchannel.com/2026/12/get-free-vfx-image-viewer-djv-3-8-and-its-new-79-studio-edition/",
+   "summary": "The free open-source VFX viewer gains annotation tools and HDR display support, and a paid Studio edition arrives. A handy option for reviewing renders and plates without a commercial player.",
+   "date": "2026-12-17"
+  },
+  {
+   "id": "e849a4ba0bab",
+   "topic": "pipeline",
+   "source": "Daniel Poul Production",
+   "title": "GPT-6.3 and Claude Opus 5.5 face off on one Houdini task",
+   "url": "https://www.youtube.com/watch?v=3pHCpwUsfsI",
+   "summary": "A head-to-head test of two AI models on the same Houdini challenge. It shows how far they get with node setups and VEX-style problem solving, which is useful if you're curious about AI in procedural work.",
+   "date": "2026-12-15",
+   "image": "thumbs/f5dac50bf982c5db.webp",
+   "kind": "video"
+  },
+  {
+   "id": "061846a73788",
+   "topic": "vfx",
+   "source": "Autodesk Media & Entertainment and Autodesk",
+   "title": "Zoic Studios explains building Pirate Clark in Maya for \"Backrooms\"",
+   "url": "https://www.youtube.com/watch?v=61VW7JxO2eM",
+   "summary": "Zoic walks through how Maya was used to create the Pirate Clark creature for A24's horror hit. A look at a modest-budget character pipeline that works well on screen.",
+   "date": "2026-12-14",
+   "image": "thumbs/bc87dfc91df2e921.webp",
+   "kind": "video"
+  },
+  {
+   "id": "08885be655a7",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "Art of VFX spotlight: Rogue One at ten, with ILM's John Knoll",
+   "url": "https://www.artofvfx.com/weekend-spotlight-december-19th-2026/",
+   "summary": "The weekly roundup marks the 10th anniversary of Rogue One with ILM's John Knoll and also covers the effects of Ramayana: Rise of a Nation. A good source for deeper reading.",
+   "date": "2026-12-19",
+   "image": "thumbs/2a1644c96e18980c.webp"
+  },
+  {
+   "id": "1954b52723d6",
+   "topic": "vfx",
+   "source": "Vanity Fair",
+   "title": "Denis Villeneuve breaks down a scene from Dune: Part Three",
+   "url": "https://www.youtube.com/watch?v=lhcR6zzcdXw",
+   "summary": "The director dissects a sequence from the new film in a Vanity Fair video that has passed a million views. It gives a view of how large-scale effects work is planned and staged.",
+   "date": "2026-12-16",
+   "image": "thumbs/7ccfff8ca39f5c8b.webp",
+   "kind": "video"
+  },
+  {
+   "id": "d1fbb4eb7c9a",
+   "topic": "vfx",
+   "source": "Corridor Crew",
+   "title": "Corridor Crew artists react to Fincher's controversial use of AI",
+   "url": "https://www.youtube.com/watch?v=ZsLXEuYCUfA",
+   "summary": "The crew discusses the debate over AI use in David Fincher's latest film, alongside their usual good and bad CGI breakdowns. An artist's view on where generative tools fit in production.",
+   "date": "2026-12-19",
+   "image": "thumbs/14a503f43a6713c2.webp",
+   "kind": "video"
+  },
+  {
+   "id": "3b7a7665265a",
+   "topic": "vfx",
+   "source": "genery",
+   "title": "Why the best movie effects go unnoticed",
+   "url": "https://www.youtube.com/watch?v=rszRfte6PoE",
+   "summary": "A short explainer on invisible effects work, the kind of fixes and set extensions audiences never register. Light fare, but a decent introduction to the subject.",
+   "date": "2026-12-15",
+   "image": "thumbs/f057747d5819a3a1.webp",
+   "kind": "video"
+  },
+  {
+   "id": "c96588c4cb19",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "A 43 GB Obsidian vault holds ten fictional universes and 32 million words",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1ymwhzd/my_vault_world_building/",
+   "summary": "A worldbuilder shares a vault with over 7,000 notes, 66,500 wiki links and around 1,900 characters. A striking example of how far Obsidian scales for large linked projects.",
+   "date": "2026-12-17",
+   "kind": "reddit"
+  },
+  {
+   "id": "8ece3a669932",
+   "topic": "obsidian",
+   "source": "r/ObsidianMD",
+   "title": "Wikigraph turns all of English Wikipedia into an interactive graph",
+   "url": "https://www.reddit.com/r/ObsidianMD/comments/1ymn271/an_interactive_graph_of_all_of_english_wikipedia/",
+   "summary": "Not an Obsidian tool, but this explorable knowledge-graph visualisation of Wikipedia appeals to anyone who likes graph view. It also shows how well big link networks can be rendered in the browser.",
+   "date": "2026-12-16",
+   "image": "thumbs/abf20013eea60b78.webp",
+   "kind": "reddit"
+  },
+  {
+   "id": "a6e434ff2bea",
+   "topic": "obsidian",
+   "source": "Hisashi Space",
+   "title": "Two walkthroughs show Claude Code working inside an Obsidian vault",
+   "url": "https://www.youtube.com/watch?v=8BEXhBeDGRE",
+   "summary": "Two creators demonstrate setting up Claude Code and other AI tools against a local vault, including what they use it for day to day. Small channels, but practical for anyone trying AI on their notes.",
+   "date": "2026-12-13",
+   "image": "thumbs/ee4065f2b143cf04.webp",
+   "also": [
+    {
+     "source": "Dangerous Media",
+     "url": "https://www.youtube.com/watch?v=y1sx9oXoTIU"
+    }
+   ],
+   "kind": "video"
+  },
+  {
+   "id": "5fbce730e8eb",
+   "topic": "stationery",
+   "source": "maimai＊手帳と文具で楽しくLife Log＊",
+   "title": "Bungu Joshi-haku 2026 in Yokohama: limited items and favourite finds",
+   "url": "https://www.youtube.com/watch?v=ab4yS-fv9iU",
+   "summary": "Two popular videos tour Japan's big stationery expo in Yokohama and show the exclusive items on sale there. A useful look at what Japanese makers are releasing in limited runs.",
+   "date": "2026-12-17",
+   "title_ja": "【文具女子博2026購入品】限定アイテムをたっぷり紹介❣️今年のお買い物はこちら🌟",
+   "image": "thumbs/2d27981cf030f82c.webp",
+   "also": [
+    {
+     "source": "MiiCHOS",
+     "url": "https://www.youtube.com/watch?v=OXcX6vIhs7Y"
+    }
+   ],
+   "kind": "video"
+  },
+  {
+   "id": "d484ec134466",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "Free beginner's pamphlet explains the main types of fountain pen ink",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1yn50dh/a_digital_file_for_a_beginner_guide_to_different/",
+   "summary": "A reader has made a free downloadable guide to ink types, covering what differentiates dye, pigment and other formulations. A clear reference that is well worth saving, and it drew a lot of discussion.",
+   "date": "2026-12-17",
+   "kind": "reddit"
+  },
+  {
+   "id": "96e30a4eca6c",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Hobonichi Weeks owner dyes the cloth cover with alcohol ink",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ymeott/dyed_my_hobonichi_techno/",
+   "summary": "After working out that the cover is rayon, a user coloured a yellow Hobonichi Weeks cover with alcohol-based ink to get the look they wanted. A clever customisation, shown step by step.",
+   "date": "2026-12-16",
+   "kind": "reddit"
+  },
+  {
+   "id": "6a1f8f2c0126",
+   "topic": "stationery",
+   "source": "Marcie's Art",
+   "title": "Four years into a Hobonichi 5-year journal: tips and ideas",
+   "url": "https://www.youtube.com/watch?v=JvaS46mnwRY",
+   "summary": "A long-term user shares what has worked in a five-year journal, with layout and habit ideas and real pages to flip through. Practical for anyone planning to commit to the format.",
+   "date": "2026-12-18",
+   "image": "thumbs/b3c440183cea7d8a.webp",
+   "kind": "video"
+  },
+  {
+   "id": "07ae48f997f1",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "Dusty green Waka-Uguisu ink compared with Chiku-Rin, matcha style",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1ymxdfv/found_my_perfect_matcha_shade/",
+   "summary": "A user swatches a powdery Japanese green ink beside Chiku-Rin and explains why it hits the matcha shade they wanted. Handy if you're choosing between Japanese greens.",
+   "date": "2026-12-17",
+   "kind": "reddit"
+  },
+  {
+   "id": "99d91b6b45e4",
+   "topic": "stationery",
+   "source": "AOI note",
+   "title": "A 2026 planner flip-through of Hobonichi HON, Weeks and a ring planner",
+   "url": "https://www.youtube.com/watch?v=5pbsPygXEoU",
+   "summary": "A year-end look through three planners in use, showing how the same person divides tasks and notes between formats. A real-pages example for anyone planning their 2027 setup.",
+   "date": "2026-12-19",
+   "image": "thumbs/30246fad0ecb056d.webp",
+   "kind": "video"
+  },
+  {
+   "id": "db1f452ebda6",
+   "topic": "stationery",
+   "source": "Julia Kelly - With Love from London",
+   "title": "How a full-time author uses her Hobonichi planners",
+   "url": "https://www.youtube.com/watch?v=khuD_Un8wlo",
+   "summary": "An author explains how she uses Hobonichi books to track writing work and daily life, with examples of her pages. A useful look at a working routine, not just decoration.",
+   "date": "2026-12-17",
+   "image": "thumbs/8f1cc80158a8efca.webp",
+   "kind": "video"
+  },
+  {
+   "id": "83bbec505c0a",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "Pilot Kakuno with Platinum Carbon ink makes a light sketching setup",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1ymut5e/my_first_fountain_pen/",
+   "summary": "A user pairs the Kakuno Fine with a CON-70N converter and Platinum Carbon ink for urban sketching. A cheap, light and waterproof-line combination that works well for field drawing.",
+   "date": "2026-12-17",
+   "kind": "reddit"
+  },
+  {
+   "id": "63bf70abd677",
+   "topic": "stationery",
+   "source": "Sarica Studio",
+   "title": "A 2027 journal ecosystem across Traveler's Notebooks, Midori and more",
+   "url": "https://www.youtube.com/watch?v=hwBE3Wv32go",
+   "summary": "A creator shows how several notebooks are split by purpose for the coming year. Useful ideas for organising a multi-notebook setup.",
+   "date": "2026-12-18",
+   "image": "thumbs/fba36997ba63b4d4.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "95f71c7a5cb9",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Hobonichi Weeks pages decorated with sticker collections",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ym7eyl/some_of_the_weeks_pages_ive_worked_on/",
+   "summary": "A user shows finished weekly spreads built around stickers, with the layouts visible in detail. Good inspiration for light, quick decoration.",
+   "date": "2026-12-16",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "a7e9979cfe2c",
+   "topic": "stationery",
+   "source": "まろん",
+   "title": "Using Hobonichi Weeks for study tracking and scheduling",
+   "url": "https://www.youtube.com/watch?v=AE0eNtBikZg",
+   "summary": "A walkthrough of planning study time and logging progress in a Weeks planner. A practical layout idea for anyone with deadlines or learning goals.",
+   "date": "2026-12-17",
+   "image": "thumbs/78f61c7fc5aadcd6.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "cf04826f68d9",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "Side-by-side comparison of the 2026 and 2027 Hobonichi yellows",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ymq4kp/2026_2027_yellow_comparison/",
+   "summary": "A fan photographs last year's and this year's yellow weeks colour together, finding the new shade disappointing. A handy reference if you're choosing a cover colour for 2027.",
+   "date": "2026-12-17",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "ae67d6deda25",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "First-time Hobonichi user shares a set of spreads",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ymehhn/happy_hobonichi/",
+   "summary": "A newcomer posts early pages from their first Hobonichi, showing how they fill the layout. A good example of a simple start.",
+   "date": "2026-12-16",
+   "also": [
+    {
+     "source": "r/hobonichi",
+     "url": "https://www.reddit.com/r/hobonichi/comments/1ymiho9/happy_hobonichi/"
+    }
+   ],
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "432e38519d4d",
+   "topic": "stationery",
+   "source": "r/hobonichi",
+   "title": "A decorated December monthly spread in a Hobonichi",
+   "url": "https://www.reddit.com/r/hobonichi/comments/1ymhphc/december_monthly/",
+   "summary": "A user finishes a monthly page with seasonal decoration and notes what they'd add next time. A small example of monthly layout ideas.",
+   "date": "2026-12-16",
+   "image": "thumbs/30cc839ca10baf54.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "da267f5e50f1",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "A 105,000-word book draft handwritten across five A6 notebooks",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1yn2pel/i_wrote_a_book/",
+   "summary": "A writer shows which fountain pens got the most use over a full draft, with cheap, light pens winning for comfort. The text was then transcribed with AI OCR, so it's a practical case study in long-form handwriting.",
+   "date": "2026-12-17",
+   "image": "thumbs/b9559a4b15cddaa2.webp",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "e1f20620cc1e",
+   "topic": "stationery",
+   "source": " Official Bella’s World",
+   "title": "2027 Hobonichi Cousin setup for an artist running a business",
+   "url": "https://www.youtube.com/watch?v=HOLWZAPuA1E",
+   "summary": "A creator sets up a Cousin planner to balance creative work and business tasks. A practical look at structuring a year in the A5 format.",
+   "date": "2026-12-18",
+   "image": "thumbs/14c568c76f11f5cd.webp",
+   "kind": "video",
+   "extra": true
+  }
+ ]
+}
