@@ -1,0 +1,186 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T08:58:37+13:00",
+ "headline": "Weta's Gollum featurette marks the LOTR anniversary, a Houdini tornado tutorial series begins, and 2027 Hobonichi and bullet-journal setups lead stationery.",
+ "writer": "claude-sonnet-5-5",
+ "sources_ok": 33,
+ "sources_total": 40,
+ "source_errors": {
+  "r/ObsidianMD": "no stories found",
+  "r/midori": "no stories found",
+  "r/journaling": "no stories found",
+  "r/bulletjournal": "no stories found",
+  "r/vfx": "no stories found",
+  "r/Houdini": "no stories found",
+  "r/GraphicsProgramming": "no stories found"
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "9888c4640e29",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "Official Gollum making-of featurette arrives for Lord of the Rings anniversary",
+   "url": "https://beforesandafters.com/2026/12/20/gollum-featurette-released-for-lotr-anniversary/",
+   "summary": "A new official featurette looks back at how Gollum was made, released to mark the LOTR anniversary alongside news of an upcoming magazine. It's worth watching as a look at the character's performance-capture and animation legacy.",
+   "date": "2026-12-19",
+   "image": "thumbs/9342a38ff57f2720.webp"
+  },
+  {
+   "id": "0fec19caed7e",
+   "topic": "vfx",
+   "source": "Corridor Crew",
+   "title": "Corridor Crew artists compete to spot hidden effects in real and green-screen shots",
+   "url": "https://www.youtube.com/watch?v=GFyQQd7odek",
+   "summary": "Four VFX artists build shots mixing real footage and green-screen work, then challenge each other to spot the fakes. It's a light but instructive look at which compositing tells give shots away.",
+   "date": "2026-12-20",
+   "image": "thumbs/8818a8bb789c1714.webp",
+   "kind": "video"
+  },
+  {
+   "id": "5530ab25bc50",
+   "topic": "pipeline",
+   "source": "INDIAN VFX SCHOOL ",
+   "title": "Houdini large-scale tornado series begins with shaping the funnel",
+   "url": "https://www.youtube.com/watch?v=vHYbNH-10lI",
+   "summary": "The first part of a Houdini tutorial series on building a large-scale tornado covers shaping the funnel before simulation. It's a useful starting point for anyone studying large-scale FX setups.",
+   "date": "2026-12-20",
+   "image": "thumbs/d32dcb416f21d1f3.webp",
+   "kind": "video"
+  },
+  {
+   "id": "79a5325b9344",
+   "topic": "stationery",
+   "source": "はむきっずTV |文房具・手帳記録と中学受験伴走",
+   "title": "Three Hobonichi 2027 books split between main diary, parenting and exam-prep logs",
+   "url": "https://www.youtube.com/watch?v=7VzGcS0EJyc",
+   "summary": "A walkthrough of setting up three original-size Hobonichi Techo for 2027, with each book given a distinct job and its own pens. It's a practical example of dividing one journaling habit across several notebooks.",
+   "date": "2026-12-20",
+   "title_ja": "【ほぼ日手帳2027】オリジナル3冊使い分け＆セットアップ｜メイン日記・育児日記・中学受験日記の中身と文房具紹介",
+   "image": "thumbs/c922080d125f9210.webp",
+   "kind": "video"
+  },
+  {
+   "id": "3bdd60f67343",
+   "topic": "stationery",
+   "source": "うたたね。",
+   "title": "Hobonichi Cousin journaling session, including an A6 sticker book build",
+   "url": "https://www.youtube.com/watch?v=pf5yC7HLlh4",
+   "summary": "A Hobonichi Techo Cousin user makes an A6 sticker book, then does a full journaling session on camera. It shows real layouts and how stickers are stored and used on the page.",
+   "date": "2026-12-19",
+   "image": "thumbs/f38cd0465968b044.webp",
+   "kind": "video"
+  },
+  {
+   "id": "a183aa4c2e86",
+   "topic": "stationery",
+   "source": "jam and butter",
+   "title": "Full 2027 bullet journal setup, page by page",
+   "url": "https://www.youtube.com/watch?v=Xwmn69HIs0o",
+   "summary": "A popular video walks through a complete 2027 bullet journal setup with the spreads and pens used. It's a good source of layout ideas for planning the year.",
+   "date": "2026-12-15",
+   "image": "thumbs/33c8f87f38bab9b9.webp",
+   "kind": "video"
+  },
+  {
+   "id": "5b6ae6bf056a",
+   "topic": "stationery",
+   "source": "小鳥 | KOTORI",
+   "title": "Holiday art vlog sets up a 2027 planner and enjoys new inks",
+   "url": "https://www.youtube.com/watch?v=-UCdhxu2_4U",
+   "summary": "A quiet journal-with-me session that sets up a 2027 手帳 and tries out inks along the way. It's a gentle look at how ink and paper pairings feel in everyday journaling.",
+   "date": "2026-12-18",
+   "title_ja": "art vlog | 2027年手帳とインクを楽しむ休日 + journal with me 📖🌲",
+   "image": "thumbs/b6bef4e82e00ead8.webp",
+   "kind": "video"
+  },
+  {
+   "id": "7536dd8df8bc",
+   "topic": "stationery",
+   "source": "Heart Breathings",
+   "title": "Setting up a 2027 Sterling Ink journal from scratch",
+   "url": "https://www.youtube.com/watch?v=rtoEu4WBt84",
+   "summary": "A start-to-finish setup of a Sterling Ink journal for the new year, showing how the pages are laid out and organised. It's useful for comparing how different people structure a yearly journal.",
+   "date": "2026-12-18",
+   "image": "thumbs/7804927290409ea0.webp",
+   "kind": "video"
+  },
+  {
+   "id": "d2f0089da931",
+   "topic": "stationery",
+   "source": "maimai＊手帳と文具で楽しくLife Log＊",
+   "title": "Bungu Joshi Haku 2026 haul shows early-release and new Japanese stationery",
+   "url": "https://www.youtube.com/watch?v=KDyBuvGiCO4",
+   "summary": "A tour of purchases from the Bungu Joshi Haku stationery expo, including early-sale items and new releases. It gives a quick look at current Japanese notebook, pen and sticker trends.",
+   "date": "2026-12-20",
+   "title_ja": "【文具女子博2026購入品】先行販売＆新作が盛りだくさん❣️可愛い文房具をたっぷり紹介✨",
+   "image": "thumbs/c46ba976a3f20a13.webp",
+   "kind": "video"
+  },
+  {
+   "id": "21a58bb6f7e7",
+   "topic": "stationery",
+   "source": "日々と手帳日和",
+   "title": "Traveler's Notebook Passport size unboxed and turned into an M6 binder",
+   "url": "https://www.youtube.com/watch?v=7NjWqm3yx7E",
+   "summary": "An unboxing of a Traveler's Notebook in Passport size, followed by converting it into an M6 system-style planner. It's a small but practical customisation idea for Traveler's users.",
+   "date": "2026-12-19",
+   "title_ja": "【開封動画】トラベラーズノートパスポートサイズをお迎え📓M6システム手帳にする♡",
+   "image": "thumbs/5093c007ed3c2cb8.webp",
+   "kind": "video"
+  },
+  {
+   "id": "071d63c9d2f0",
+   "topic": "stationery",
+   "source": "The Goulet Pen Company",
+   "title": "Goulet Q&A tests whether fountain pen erasers work and picks 2027 inks",
+   "url": "https://www.youtube.com/watch?v=MS-AYv43m1o",
+   "summary": "Brian Goulet's final Q&A of 2026 covers whether ink erasers really work, ink picks for the 2027 Pantone colour, and fixing a finicky pen's flow. It's handy troubleshooting advice.",
+   "date": "2026-12-18",
+   "image": "thumbs/9f20e7c2793a39b1.webp",
+   "kind": "video"
+  },
+  {
+   "id": "b5efe67331d4",
+   "topic": "stationery",
+   "source": "r/fountainpens",
+   "title": "Newcomer shares a year-long fountain pen journey from Lamy Safari onward",
+   "url": "https://www.reddit.com/r/fountainpens/comments/1yn3vru/hi_fountain_pens_fellows_this_is_my_first_ever/",
+   "summary": "A first-time poster on r/fountainpens describes going from feathering and bleed-through on cheap notebooks to a growing pen habit. It drew a warm community response and shows how paper choice shapes a beginner's experience.",
+   "date": "2026-12-17",
+   "kind": "reddit",
+   "extra": true
+  },
+  {
+   "id": "ad52f7993f31",
+   "topic": "obsidian",
+   "source": "Md Al Mamun",
+   "title": "Two video guides show how to wire Claude and AI agents into Obsidian",
+   "url": "https://www.youtube.com/watch?v=R6bsGIH8iVk",
+   "summary": "Two tutorials explain connecting Claude to an Obsidian vault and building a four-step AI-agent workflow around your notes. Both are early-stage and low-view, but they show a growing trend of agents working over a markdown vault.",
+   "date": "2026-12-20",
+   "image": "thumbs/c248a5fcab3d710d.webp",
+   "also": [
+    {
+     "source": "Shiki",
+     "url": "https://www.youtube.com/watch?v=p9qVfJ1joyc"
+    }
+   ],
+   "kind": "video"
+  },
+  {
+   "id": "9b6fbd92e944",
+   "topic": "obsidian",
+   "source": "Micha Gruber",
+   "title": "Creator explains his move from Apple Notes to Obsidian",
+   "url": "https://www.youtube.com/watch?v=uWaW--onpVM",
+   "summary": "A personal account of why one user left Apple Notes for Obsidian. It's mostly useful as a look at how newcomers weigh up the app.",
+   "date": "2026-12-20",
+   "image": "thumbs/5627bc9848f942b3.webp",
+   "kind": "video"
+  }
+ ]
+}
