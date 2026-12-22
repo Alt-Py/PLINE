@@ -1,0 +1,320 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T10:25:21+13:00",
+ "headline": "Wētā FX looks back at 25 years of The Lord of the Rings, while ILM's Whalefall breakdown and Mike Schmitz's Obsidian news roundup lead the day.",
+ "writer": "claude-sonnet-5-5",
+ "sources_ok": 30,
+ "sources_total": 40,
+ "source_errors": {
+  "r/ObsidianMD": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/fountainpens": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/stationery": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/Hobonichi": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/midori": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/journaling": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/bulletjournal": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/vfx": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/Houdini": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/GraphicsProgramming": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}"
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "701552ffa539",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "Wētā FX crew reflect on the art and tech of The Lord of the Rings",
+   "url": "https://beforesandafters.com/2026/12/22/looking-back-at-the-art-and-tech-of-the-lord-of-the-rings/",
+   "summary": "A roundtable with key Wētā FX people marks 25 years since the trilogy. It's a look at the craft and technology behind a landmark in digital effects, and it's from Thomas's own studio.",
+   "date": "2026-12-22",
+   "image": "thumbs/e989085fa0ecebad.webp"
+  },
+  {
+   "id": "876a270943dd",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "ILM supervisors detail the visual effects and animation of Whalefall",
+   "url": "https://www.artofvfx.com/whalefall-david-seager-gabriel-reichle-vfx-supervisors-matt-shumway-animation-supervisor-ilm/",
+   "summary": "VFX supervisors David Seager and Gabriel Reichle and animation supervisor Matt Shumway discuss ILM's work on the film. Expect insight into creature animation and water-heavy effects, a very different job from Tron: Ares.",
+   "date": "2026-12-22",
+   "image": "thumbs/f542714c797392eb.webp"
+  },
+  {
+   "id": "31e2fb4cc57a",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "EDI's digital piglet and fire sequence for Netflix's Il Capo Perfetto",
+   "url": "https://www.artofvfx.com/il-capo-perfetto-edi-effetti-digitali-italiani-brings-a-digital-piglet-to-the-screen/",
+   "summary": "The Italian studio explains how it made a CG piglet and a dramatic fire sequence for the series. It's a compact example of mid-size studio creature and FX work.",
+   "date": "2026-12-22",
+   "image": "thumbs/29670b14b7150886.webp"
+  },
+  {
+   "id": "c6ca2d837468",
+   "topic": "vfx",
+   "source": "VFXwire",
+   "title": "Outpost VFX breaks down how Demerzel melts in Foundation",
+   "url": "https://www.youtube.com/watch?v=fguYJHjG8Hs",
+   "summary": "A shot breakdown video shows how Outpost VFX created the melting effect for the character Demerzel in Foundation.",
+   "date": "2026-12-21",
+   "image": "thumbs/5e865a906ba057cf.webp",
+   "kind": "video"
+  },
+  {
+   "id": "b900c46851c4",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Anna Mantzaris on her favourite shot from Oscar-shortlisted Please",
+   "url": "https://www.cartoonbrew.com/awards/anna-mantzaris-please-favorite-shot-270930.html",
+   "summary": "The director breaks down the character animation, music and teamwork behind a scene about loneliness and belonging, as part of Cartoon Brew's Oscar shortlist interview series.",
+   "date": "2026-12-22",
+   "image": "thumbs/7548bfdecd984d7a.webp"
+  },
+  {
+   "id": "5275a1a74267",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Cartoon Brew picks its 2026 favourites and covers anime's AI pushback",
+   "url": "https://www.cartoonbrew.com/newsletter/our-2026-favorites-animes-ai-pushback-christmas-cartoon-curiosities-270939.html",
+   "summary": "The year-end edition collects the writers' favourite animated features, series and shorts, and also flags resistance to AI in anime.",
+   "date": "2026-12-22",
+   "image": "thumbs/ac0266b715cf95a9.webp"
+  },
+  {
+   "id": "169515fd0e07",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "First trailer arrives for live-action The Legend of Zelda",
+   "url": "https://www.artofvfx.com/the-legend-of-zelda/",
+   "summary": "Nintendo's franchise makes the leap to live-action, and the trailer shows Hyrule's landscapes and dark forces. Worth watching for the scale of environment and creature work.",
+   "date": "2026-12-22",
+   "image": "thumbs/420ee1da72e9c122.webp"
+  },
+  {
+   "id": "44fbcd825cc6",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "A history of weird theatrical Christmas cartoons before Rudolph and the Grinch",
+   "url": "https://www.cartoonbrew.com/cartoon-study/classic-christmas-cartoons-before-tv-specials-257791.html",
+   "summary": "Cartoon Brew looks at early theatrical shorts that mixed sentimentality with gleeful violence. A fun bit of animation history for the holidays.",
+   "date": "2026-12-22",
+   "image": "thumbs/4c94f37d1f28ed68.webp"
+  },
+  {
+   "id": "1b9e5753c954",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "Sonic the Hedgehog 4 trailer sends the gang racing through time",
+   "url": "https://www.artofvfx.com/sonic-the-hedgehog-4/",
+   "summary": "The new trailer shows an old enemy trying to rewrite history, with Sonic and friends travelling through time. It continues the series' blend of CG characters and live action.",
+   "date": "2026-12-15",
+   "image": "thumbs/3bfc772103270318.webp",
+   "extra": true
+  },
+  {
+   "id": "da40b1f0468d",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "Road House 2 teaser shows Dalton in an underground fighting tournament",
+   "url": "https://www.artofvfx.com/road-house-2/",
+   "summary": "The first teaser follows Dalton away from the Florida Keys into a global fight circuit. It's a lighter item for action VFX followers.",
+   "date": "2026-12-16",
+   "image": "thumbs/421113072d74bf24.webp",
+   "extra": true
+  },
+  {
+   "id": "b95c29f2980f",
+   "topic": "obsidian",
+   "source": "Mike Schmitz",
+   "title": "Mike Schmitz brings back his Obsidian news roundup",
+   "url": "https://www.youtube.com/watch?v=tj_CWH_VsWg",
+   "summary": "The roundup video catches you up on recent Obsidian developments, so it's a quick way to see what you've missed across releases and plugins.",
+   "date": "2026-12-21",
+   "image": "thumbs/e4cbf074849169fb.webp",
+   "kind": "video"
+  },
+  {
+   "id": "00099c304f5f",
+   "topic": "obsidian",
+   "source": "Vladimir Campos [EN]",
+   "title": "Beginner's walkthrough of formulas in Obsidian Bases",
+   "url": "https://www.youtube.com/watch?v=6h-rk0sfYgo",
+   "summary": "A video explains how to write formulas in Bases, the core database-style feature. It's useful for building computed properties and richer views of your vault.",
+   "date": "2026-12-22",
+   "image": "thumbs/fd1367f5a9bee89b.webp",
+   "kind": "video"
+  },
+  {
+   "id": "1eeef687515f",
+   "topic": "obsidian",
+   "source": "Eric Michaud",
+   "title": "Video argues an over-built second brain can hurt AI results",
+   "url": "https://www.youtube.com/watch?v=6VZvuLCVl_A",
+   "summary": "The creator discusses why a cluttered vault may make AI tools perform worse and suggests a fix. It's relevant if you plan to feed your notes to an assistant.",
+   "date": "2026-12-22",
+   "image": "thumbs/edfb44f77827455b.webp",
+   "kind": "video"
+  },
+  {
+   "id": "2be493233bd7",
+   "topic": "obsidian",
+   "source": "ICOR with Tom | AI Productivity",
+   "title": "Creator explains why he changed his mind about Obsidian",
+   "url": "https://www.youtube.com/watch?v=qu5awRMPzt0",
+   "summary": "A personal take on what shifted his view of the app, aimed at people weighing it against other note tools.",
+   "date": "2026-12-21",
+   "image": "thumbs/d85e491b6c3437a3.webp",
+   "kind": "video"
+  },
+  {
+   "id": "c468c9033637",
+   "topic": "stationery",
+   "source": "The禅【畳一畳分の書斎】",
+   "title": "Review of new Blue Black and Brown Black Uni-ball Zento colours",
+   "url": "https://www.youtube.com/watch?v=bmmdnEOGxMw",
+   "summary": "A Japanese video takes a close look at the two new Zento shades from Mitsubishi Pencil, covering how the colours write.",
+   "date": "2026-12-22",
+   "title_ja": "【文房具】ユニボール ZENTO新色ブルーブラック＆ブラウンブラックを徹底",
+   "image": "thumbs/203b5f2c75b71304.webp",
+   "kind": "video"
+  },
+  {
+   "id": "d8dd434e307e",
+   "topic": "stationery",
+   "source": "手帳とか、革細工とか、生活とか。",
+   "title": "Using Hobonichi Weeks to record work, hobbies and health in one place",
+   "url": "https://www.youtube.com/watch?v=zOZMRvWL45E",
+   "summary": "A Japanese planner user shows how a single Weeks diary holds all areas of life. It's a practical example of a combined layout.",
+   "date": "2026-12-22",
+   "title_ja": "【ほぼ日weeks】趣味も仕事も健康も ひとつの暮らしの記録として",
+   "image": "thumbs/11cfe14bfe0b485c.webp",
+   "kind": "video"
+  },
+  {
+   "id": "d3b5f343f702",
+   "topic": "stationery",
+   "source": "sora's locket 🗝",
+   "title": "Mint-and-brown Hobonichi Weeks setup shown page by page",
+   "url": "https://www.youtube.com/watch?v=Pz460_e_LM8",
+   "summary": "A journal-with-me video walks through a colour-themed Weeks spread. It's a good source of layout and decoration ideas.",
+   "date": "2026-12-16",
+   "image": "thumbs/40e804c49cbe473d.webp",
+   "kind": "video"
+  },
+  {
+   "id": "0a5309715bee",
+   "topic": "stationery",
+   "source": "CreativEmme",
+   "title": "Decorate your Hobonichi with a collage made in Canva",
+   "url": "https://www.youtube.com/watch?v=3-t7Ycc5_Qk",
+   "summary": "A short tutorial shows how to build collage pages digitally for a planner. It's an easy technique for adding decoration without lots of supplies.",
+   "date": "2026-12-19",
+   "image": "thumbs/9be30b7ebc1a21f2.webp",
+   "kind": "video"
+  },
+  {
+   "id": "77e9285b82b9",
+   "topic": "stationery",
+   "source": "あきの手帳",
+   "title": "First attempt at Hobonichi Weeks, shown in a planner session",
+   "url": "https://www.youtube.com/watch?v=87l9Zp-M-7c",
+   "summary": "A Japanese user shares her first Weeks pages and how she approaches them, which is handy for newcomers to the format.",
+   "date": "2026-12-20",
+   "title_ja": "手帳タイム。ほぼ日weeksに初挑戦したよ",
+   "image": "thumbs/960bacda73751cc5.webp",
+   "kind": "video"
+  },
+  {
+   "id": "e0794a37b77c",
+   "topic": "stationery",
+   "source": "CreativEmme",
+   "title": "Planning memory-keeping in the Hobonichi Cousin 2027",
+   "url": "https://www.youtube.com/watch?v=T69tgub4zQE",
+   "summary": "A video lays out how the creator will organise memories in the larger Cousin planner next year.",
+   "date": "2026-12-15",
+   "image": "thumbs/d96e45cb4a5bdc70.webp",
+   "kind": "video"
+  },
+  {
+   "id": "90f041ec1058",
+   "topic": "stationery",
+   "source": "Key Lime Ink",
+   "title": "Pros and cons of the new Fuumuui Traveler's Notebook and watercolour set",
+   "url": "https://www.youtube.com/watch?v=NrTunTqyZjY",
+   "summary": "A video weighs the strengths and weaknesses of the new Traveler's-style notebook paired with a watercolour set.",
+   "date": "2026-12-17",
+   "image": "thumbs/7cd29de84d393fd7.webp",
+   "kind": "video"
+  },
+  {
+   "id": "ffe219c1599b",
+   "topic": "stationery",
+   "source": "名帆子nahoko",
+   "title": "2027 Hobonichi haul plus decorating the December pages",
+   "url": "https://www.youtube.com/watch?v=qLL3PTz5wyM",
+   "summary": "A Japanese video shows next year's Hobonichi purchases and then decorates the month's spreads, which gives some inspiration for lettering and stickers.",
+   "date": "2026-12-20",
+   "title_ja": "2027年ほぼ日手帳購入品と12月分を手帳デコしよう",
+   "image": "thumbs/49ecdf7afe40829e.webp",
+   "kind": "video"
+  },
+  {
+   "id": "685c8d994e96",
+   "topic": "stationery",
+   "source": "The Pen Addict",
+   "title": "Fountain pen showdown: Dominant Industry Keyno versus Wearingeul Preface",
+   "url": "https://www.penaddict.com/blog/2026/12/18/dominant-industry-keyno-vs-wearingeul-preface-series-a-fountain-pen-showdown",
+   "summary": "A head-to-head review compares two Korean pens, looking at how each one writes and feels. It's a non-Japanese comparison, but a detailed one.",
+   "date": "2026-12-18",
+   "image": "thumbs/66afc464e8cefe18.webp",
+   "extra": true
+  },
+  {
+   "id": "e4cefacef07b",
+   "topic": "stationery",
+   "source": "The Well-Appointed Desk",
+   "title": "Inkmas finale: Van Dieman's Undertow, a dual-toned sea-glass ink",
+   "url": "https://www.wellappointeddesk.com/2026/12/inkmas-day-10-van-diemans-underflow/",
+   "summary": "A review of a minty green and teal ink with a hint of purple and visible pigment.",
+   "date": "2026-12-22",
+   "image": "thumbs/c9c00b14d5c1836b.webp",
+   "extra": true
+  },
+  {
+   "id": "333f9fa788cb",
+   "topic": "stationery",
+   "source": "JetPens blog",
+   "title": "JetPens guide to choosing paint markers, led by Uni Posca",
+   "url": "https://www.jetpens.com/blog/The-Best-Paint-Markers-For-Arts-and-Crafts/pt/917",
+   "summary": "The guide explains how to pick a paint pen for different uses, with the Uni Posca as its top choice.",
+   "date": "2026-12-21",
+   "image": "thumbs/0c3e6a394a91e7a6.webp",
+   "extra": true
+  },
+  {
+   "id": "cea8364d59a3",
+   "topic": "pipeline",
+   "source": "iteachfx",
+   "title": "Fractal Forge is a free fractal tool for Blender, Maya and Houdini",
+   "url": "https://www.youtube.com/watch?v=6IWKkGJ8qOU",
+   "summary": "A video presents a free tool for generating fractals across several DCCs, which follows the kind of procedural fractal work you've enjoyed in Houdini.",
+   "date": "2026-12-21",
+   "image": "thumbs/cf1c16a4981b2107.webp",
+   "kind": "video"
+  },
+  {
+   "id": "2cce171b8413",
+   "topic": "pipeline",
+   "source": "CGI Nerd",
+   "title": "Free mannequin model released for Blender, Houdini and Cascadeur",
+   "url": "https://www.youtube.com/watch?v=U9BUrTV97Cg",
+   "summary": "CGI Nerd offers a free mannequin character that works across three packages, which can serve as a handy test or blocking asset.",
+   "date": "2026-12-22",
+   "image": "thumbs/8556bbf6ac881eb5.webp",
+   "kind": "video"
+  }
+ ]
+}
