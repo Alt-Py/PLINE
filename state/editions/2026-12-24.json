@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T10:17:36+13:00",
+ "headline": "Obsidian ships desktop 1.16.2 with a date picker and a native mobile interface, while Digital Domain breaks down Supergirl's long take and Project Hail Mary shows its VFX reel.",
+ "writer": "claude-sonnet-5-5",
+ "sources_ok": 30,
+ "sources_total": 40,
+ "source_errors": {
+  "r/ObsidianMD": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/fountainpens": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/stationery": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/Hobonichi": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/midori": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/journaling": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/bulletjournal": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/vfx": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/Houdini": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/GraphicsProgramming": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}"
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "d88d8983e0bd",
+   "topic": "obsidian",
+   "source": "Obsidian changelog",
+   "title": "Obsidian 1.16.2 adds date picker, default note template and tag renaming",
+   "url": "https://obsidian.md/changelog/2026-12-22-desktop-v1.16.2/",
+   "summary": "The desktop update brings a date and time picker with format settings, a default template for new notes, tag renaming and reorganised file and link menus. The matching changelog also describes a native mobile interface, a big change for phone and tablet users.",
+   "date": "2026-12-22",
+   "image": "thumbs/f9b48989cd33cf58.webp",
+   "also": [
+    {
+     "source": "Obsidian changelog",
+     "url": "https://obsidian.md/changelog/2026-12-22-mobile-v1.16.2/"
+    }
+   ]
+  },
+  {
+   "id": "a8e9e5782bf0",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "Digital Domain podcast unpacks the long single-take sequence in 'Supergirl'",
+   "url": "https://beforesandafters.com/2026/12/23/making-that-crazy-evely-oner-in-supergirl/",
+   "summary": "Digital Domain talks through how the Evely one-shot was made. Useful for seeing how a studio plans, stitches and finishes a continuous shot.",
+   "date": "2026-12-23",
+   "image": "thumbs/f37c772a22317ffa.webp"
+  },
+  {
+   "id": "9a6d26e9923c",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "VFX reel for 'Project Hail Mary' shows the film's effects work",
+   "url": "https://beforesandafters.com/2026/12/23/watch-this-vfx-reel-for-project-hail-mary/",
+   "summary": "befores & afters shares a behind-the-scenes reel covering the effects in the space adventure. It is a quick look at the finished shots and how they were put together.",
+   "date": "2026-12-22",
+   "image": "thumbs/8909933097d388c1.webp"
+  },
+  {
+   "id": "71ed2a2305be",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Niki Lindroth von Bahr on her favourite shot in stop-motion 'The End'",
+   "url": "https://www.cartoonbrew.com/awards/niki-lindroth-von-bahr-favorite-shot-the-end-270951.html",
+   "summary": "The Oscar-shortlisted director discusses an airport interrogation scene, covering its personal roots, philosophical questions and restrained puppet performances. It is a craft-focused look at how performance is built in stop-motion.",
+   "date": "2026-12-23",
+   "image": "thumbs/d91965ea21389b38.webp"
+  },
+  {
+   "id": "f5c17a85bb36",
+   "topic": "pipeline",
+   "source": "Mesrop Hovhannisyan",
+   "title": "Houdini tutorial walks through a full commercial workflow, project files included",
+   "url": "https://www.youtube.com/watch?v=IR1K6Fucz8g",
+   "summary": "A start-to-finish Houdini commercial breakdown that comes with downloadable project files. Good for seeing how procedural FX are organised for client work.",
+   "date": "2026-12-23",
+   "image": "thumbs/47c2b34c8b9c9a3f.webp",
+   "kind": "video"
+  },
+  {
+   "id": "069138a17c3d",
+   "topic": "stationery",
+   "source": "だふぃお / Dafio stationery",
+   "title": "New uni-ball One F colours get a hands-on review",
+   "url": "https://www.youtube.com/watch?v=O-Z6BrPqx_k",
+   "summary": "A reviewer tests the new colours of the gel pen with its fine tip and calls it an ideal everyday pen. Draws a lot of attention from Japanese stationery fans.",
+   "date": "2026-12-18",
+   "title_ja": "I've Found My Ideal Pen! Introducing the New uni-ball One F Colors",
+   "image": "thumbs/81052c8028efab54.webp",
+   "kind": "video"
+  },
+  {
+   "id": "88260c3d5e24",
+   "topic": "stationery",
+   "source": "ヤキツの小物箱",
+   "title": "Jetstream pen gets a Karimoku furniture collaboration model",
+   "url": "https://www.youtube.com/watch?v=4YoqsJZZSeM",
+   "summary": "Mitsubishi Pencil's Jetstream joins forces with Japanese furniture maker Karimoku for a new limited-style release. It is the headline item in this week's stationery news round-up.",
+   "date": "2026-12-20",
+   "title_ja": "ジェットストリームにカリモク家具コラボモデルが登場【第175回 今週の文房具新情報】",
+   "image": "thumbs/3ab15692f3e118b5.webp",
+   "kind": "video"
+  },
+  {
+   "id": "271afd781fd8",
+   "topic": "stationery",
+   "source": "ケコroom",
+   "title": "Flip-through of nearly a full year of Hobonichi Techo pages",
+   "url": "https://www.youtube.com/watch?v=7U5zuiabmR8",
+   "summary": "A journaler pages through almost twelve months of her Hobonichi, showing how layouts, stickers and daily habits evolved. Real pages and plenty of ideas for your own spreads.",
+   "date": "2026-12-23",
+   "title_ja": "[Hobonichi Techo] A Flip-Through of Almost One Year of Journaling",
+   "image": "thumbs/c0e718e14b14bcd0.webp",
+   "kind": "video"
+  },
+  {
+   "id": "e3404b586267",
+   "topic": "stationery",
+   "source": "集まれ文具ラバーズ【文具店勤務13年目】",
+   "title": "All 12 Pilot Juice Ash and Crystal colours compared",
+   "url": "https://www.youtube.com/watch?v=ft4tfRGe8dg",
+   "summary": "A stationery-shop worker of 13 years swatches the whole new Juice Ash and Crystal range side by side, with a look at limited editions. A handy colour guide before you buy.",
+   "date": "2026-12-23",
+   "title_ja": "[Comparing all 12 colors] Trying out the new Juice Ash & Crystal colors! Also featuring the limit...",
+   "image": "thumbs/2ebf776819904bbd.webp",
+   "kind": "video"
+  },
+  {
+   "id": "cacb54a17067",
+   "topic": "stationery",
+   "source": "The Well-Appointed Desk",
+   "title": "Swatches of five Teranishi inks, finally tested",
+   "url": "https://www.wellappointeddesk.com/2026/12/inkmas-day-11-teranishi-ink-swatches/",
+   "summary": "After a long hunt for these constantly sold-out Japanese inks, The Well-Appointed Desk swatches Gentle Green, Innocent Mauve, Lady Emerald and two more. Useful for colour and shading comparisons.",
+   "date": "2026-12-23",
+   "image": "thumbs/a69acacca9e8a1ee.webp"
+  },
+  {
+   "id": "bedbbce69cf9",
+   "topic": "stationery",
+   "source": "ほぼ日手帳 公式チャンネル",
+   "title": "Hobonichi's official channel looks back on the year with its Techo time session",
+   "url": "https://www.youtube.com/watch?v=ukRWkNvA3No",
+   "summary": "The year-end episode of the Hobonichi video series invites viewers to reflect on the year alongside the pages. Shows how the makers themselves approach a yearly review.",
+   "date": "2026-12-23",
+   "title_ja": "年末スペシャル！１年をいっしょに振り返ろう｜となりでほぼ日手帳タイム Vol.10",
+   "image": "thumbs/6e11d9d13b8e7c34.webp",
+   "kind": "video"
+  },
+  {
+   "id": "148b2641f635",
+   "topic": "stationery",
+   "source": "Little Coco Studio",
+   "title": "Turning a Midori Hibino into an A6 Hobonichi Cousin setup",
+   "url": "https://www.youtube.com/watch?v=681k4IC93QU",
+   "summary": "A step-by-step look at fitting a Hobonichi Cousin into a Paper Republic L'Atelier cover with a Midori Hibino. A practical cover and format hack for planner users.",
+   "date": "2026-12-23",
+   "image": "thumbs/1c06c2166032ee6e.webp",
+   "kind": "video"
+  },
+  {
+   "id": "d89fc31d4963",
+   "topic": "stationery",
+   "source": "Bullet Journal",
+   "title": "Bullet Journal makes the case for a tiny notebook in 2027",
+   "url": "https://www.youtube.com/watch?v=r5Vb26e9MkM",
+   "summary": "The Bullet Journal channel argues that a pocket-sized notebook keeps capture habits simple and consistent. A short, practical take on journaling routines.",
+   "date": "2026-12-18",
+   "image": "thumbs/33049dcc86cae3c2.webp",
+   "kind": "video"
+  },
+  {
+   "id": "477823038693",
+   "topic": "stationery",
+   "source": "海と文房具@ゆうたん",
+   "title": "Limited uni-ball one Signature model in blue-black released",
+   "url": "https://www.youtube.com/watch?v=B-Ho2ESNNHI",
+   "summary": "A video look at the new limited Signature edition of the uni-ball one in a blue-black ink colour.",
+   "date": "2026-12-18",
+   "title_ja": "New Release / Limited uni-ball one Signature Model / Blue Black",
+   "image": "thumbs/9adfbfc9db039ecc.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "c738fa7c792e",
+   "topic": "stationery",
+   "source": "手帳のひよりあり。｜藤堂",
+   "title": "December Traveler's Notebook setup and other notebook layouts",
+   "url": "https://www.youtube.com/watch?v=FaDkwFWqtHA",
+   "summary": "A monthly walkthrough of Traveler's Notebook and other notebook arrangements for December. Shows how inserts and spreads are organised in practice.",
+   "date": "2026-12-23",
+   "title_ja": "【トラベラーズノート他】2026年12月手帳セットアップ",
+   "image": "thumbs/9f60b1305cb076cf.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "835f880e15c2",
+   "topic": "stationery",
+   "source": "yui log  ┊︎  手帳のある暮らし",
+   "title": "Setting up a 2027 planner, with a look at the pages",
+   "url": "https://www.youtube.com/watch?v=Y17Itd3VG7Q",
+   "summary": "A calm walkthrough of preparing next year's planner, showing the first layouts and the supplies used.",
+   "date": "2026-12-23",
+   "title_ja": "手帳時間✍🏻🌿┊︎2027年の手帳setupしました",
+   "image": "thumbs/f21901cea6e29a36.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "7fe175e0e46f",
+   "topic": "stationery",
+   "source": "うたたね。",
+   "title": "Neon labeler stickers and a relaxed journaling session in a Hobonichi Cousin",
+   "url": "https://www.youtube.com/watch?v=Gvpt_ze5_UQ",
+   "summary": "The creator tries neon labeler stickers, then journals on camera in a Hobonichi Techo Cousin. Gives a sense of how stickers work with the layout.",
+   "date": "2026-12-23",
+   "title_ja": "[Hobonichi Techo Cousin] I bought neon labeler stickers! Plus, let's have a relaxing journaling s...",
+   "image": "thumbs/283a6879764af24e.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "9a5ed84d76ed",
+   "topic": "stationery",
+   "source": "Suzu ┊ Golden Nuko Lab",
+   "title": "Starting over with a Hobonichi setup and Puppet SunSun",
+   "url": "https://www.youtube.com/watch?v=yZXeaMaZ5Fs",
+   "summary": "A planner restart featuring a Hobonichi setup alongside Puppet SunSun accessories, with ideas for a fresh-start layout.",
+   "date": "2026-12-20",
+   "image": "thumbs/aeee41977fd671f7.webp",
+   "kind": "video",
+   "extra": true
+  }
+ ]
+}
