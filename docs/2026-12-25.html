@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Pline</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Cpath d='M22 50V14h12a11 11 0 0 1 0 22h-6' fill='none' stroke='%23f5f5f7' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Noto+Sans+JP:wght@400;600&display=swap">
+<style>
+/* Apple-style full-bleed tiles in one dark palette: true-black and near-black bands alternate,
+   cards sit one step lighter, a single blue carries every action. */
+:root {
+  color-scheme: dark;
+  --bg: #000000;
+  --band: #0e0e0f;          /* alternate tile */
+  --band-2: #161617;        /* third tile tone */
+  --card: #1c1c1e;
+  --card-2: #232325;
+  --ink: #f5f5f7;
+  --body: #c7c7cc;          /* summaries: softer than headlines for long reads */
+  --muted: #8e8e93;
+  --hairline: #2c2c2e;
+  --accent: #2997ff;
+  --accent-focus: #4aa8ff;
+  --like: #2997ff;
+  --less: #ff9f0a;
+  --chip: rgba(255, 255, 255, 0.10);
+  --frost: rgba(16, 16, 18, 0.78);
+  --img-bg: #2a2a2c;
+  --font-display: "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, "Inter", "Hiragino Sans", "Noto Sans JP", sans-serif;
+  --font-text: "SF Pro Text", system-ui, -apple-system, BlinkMacSystemFont, "Inter", "Hiragino Sans", "Noto Sans JP", sans-serif;
+  --font-jp: "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--bg); }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: var(--font-text); font-size: 17px; line-height: 1.47; letter-spacing: -0.374px;
+  -webkit-font-smoothing: antialiased; padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+a { color: var(--accent); text-decoration: none; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--accent-focus); outline-offset: 2px; border-radius: 8px; }
+img { max-width: 100%; display: block; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+.gnav { background: var(--bg); padding-top: env(safe-area-inset-top, 0px); border-bottom: 1px solid var(--hairline); }
+.gnav .wrap { height: 44px; display: flex; align-items: center; gap: 24px; }
+.brand { font-family: var(--font-display); font-weight: 600; font-size: 17px; letter-spacing: -0.2px; color: var(--ink); }
+.gnav nav { display: flex; gap: 20px; overflow-x: auto; scrollbar-width: none; margin-left: auto; }
+.gnav nav::-webkit-scrollbar { display: none; }
+.gnav nav a { color: var(--ink); opacity: .75; font-size: 12px; letter-spacing: -0.12px; white-space: nowrap; }
+.gnav nav a:hover { opacity: 1; }
+
+.subnav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--frost); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); border-bottom: 1px solid var(--hairline); }
+.subnav .wrap { min-height: 52px; display: flex; align-items: center; gap: 12px; padding-block: 8px; }
+.subnav h2 { margin: 0; font-family: var(--font-display); font-size: 21px; font-weight: 600; letter-spacing: 0.231px; line-height: 1.19; white-space: nowrap; }
+.days { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; flex: 1; min-width: 0; }
+.days::-webkit-scrollbar { display: none; }
+.pill { font: inherit; font-size: 14px; letter-spacing: -0.224px; line-height: 1; border: 0; border-radius: 9999px; padding: 10px 14px; cursor: pointer; background: var(--chip); color: var(--ink); white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; min-height: 34px; transition: transform .12s ease; }
+.pill:active { transform: scale(0.95); }
+.pill[aria-current="page"], .pill[aria-pressed="true"], .pill.primary { background: var(--accent); color: #fff; }
+.pill .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--less); }
+.pill .dot[hidden] { display: none; }
+
+.hero { background: var(--bg); text-align: center; }
+.hero .wrap { padding-block: 64px 48px; display: grid; gap: 12px; justify-items: center; }
+.eyebrow { font-size: 14px; letter-spacing: -0.224px; color: var(--muted); font-weight: 600; }
+.hero h1 { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 56px; line-height: 1.07; letter-spacing: -0.28px; text-wrap: balance; }
+.hero .lead { margin: 0; font-size: 21px; line-height: 1.38; color: var(--body); max-width: 42ch; text-wrap: balance; }
+.stats { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 12px; }
+.stat { display: inline-flex; align-items: baseline; gap: 6px; background: var(--card); border-radius: 9999px; padding: 8px 16px; font-size: 14px; color: var(--body); font-variant-numeric: tabular-nums; }
+.stat b { font-weight: 600; color: var(--ink); }
+
+.tile { --t-bg: var(--bg); --c-bg: var(--card); background: var(--t-bg); scroll-margin-top: 60px; }
+.tile.parchment { --t-bg: var(--band); --c-bg: var(--card); }
+.tile.dark { --t-bg: var(--band-2); --c-bg: var(--card-2); }
+.tile > .wrap { padding-block: 72px; display: grid; gap: 32px; }
+.tile-head { display: grid; gap: 6px; text-align: center; justify-items: center; }
+.tile-head h2 { margin: 0; font-family: var(--font-display); font-size: 40px; line-height: 1.1; font-weight: 600; text-wrap: balance; }
+.tile-head .jp { font-family: var(--font-jp); font-size: 14px; color: var(--muted); letter-spacing: 0.2em; }
+.tile-head p { margin: 0; font-size: 21px; line-height: 1.38; color: var(--body); }
+.tile-head .count { font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 20px; }
+.card { background: var(--c-bg); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; transition: opacity .2s ease; }
+.card .media { display: block; position: relative; aspect-ratio: 16 / 10; background: var(--img-bg); overflow: hidden; }
+.card .media img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+.card .media:hover img { transform: scale(1.03); }
+.card .media .play { position: absolute; left: 14px; bottom: 14px; width: 44px; height: 44px; border-radius: 50%; background: rgba(0,0,0,.6); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); display: grid; place-items: center; }
+.body { padding: 20px 24px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; min-width: 0; }
+.card.lead { grid-column: 1 / -1; }
+.card.lead .body { padding: 28px 32px 24px; justify-content: center; }
+.card.lead h3 { font-family: var(--font-display); font-size: 28px; line-height: 1.14; letter-spacing: -0.2px; }
+.card.lead .sum { font-size: 17px; line-height: 1.47; max-width: 62ch; }
+@media (min-width: 834px) {
+  .card.lead.has-img { flex-direction: row; }
+  .card.lead.has-img .media { flex: 0 0 56%; aspect-ratio: auto; min-height: 340px; }
+}
+.tile.stationery .card .media { aspect-ratio: 4 / 3; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: 12px; letter-spacing: -0.12px; color: var(--muted); }
+.meta .src { font-weight: 600; color: var(--ink); }
+.badge { background: var(--accent); color: #fff; border-radius: 9999px; padding: 3px 8px; font-weight: 600; font-size: 11px; letter-spacing: 0; }
+.kind { border: 1px solid var(--hairline); color: var(--body); border-radius: 9999px; padding: 2px 8px; font-size: 11px; letter-spacing: 0; }
+.card h3 { margin: 0; font-size: 17px; line-height: 1.29; font-weight: 600; letter-spacing: -0.374px; text-wrap: pretty; }
+.card h3 a { color: var(--ink); }
+.card h3 a:hover { color: var(--accent); }
+.jp-title { font-family: var(--font-jp); font-size: 13px; color: var(--muted); letter-spacing: 0; line-height: 1.5; }
+.sum { margin: 0; font-size: 15px; line-height: 1.5; letter-spacing: -0.24px; color: var(--body); overflow-wrap: anywhere; }
+.foot { margin-top: auto; padding-top: 6px; display: flex; align-items: center; gap: 12px; }
+.links { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 14px; letter-spacing: -0.224px; flex: 1; min-width: 0; }
+.links .also { color: var(--muted); }
+.votes { display: flex; gap: 6px; flex: none; }
+.vote { width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--chip); color: var(--body); display: grid; place-items: center; cursor: pointer; transition: transform .12s ease, background .15s ease, color .15s ease; }
+.vote:active { transform: scale(0.92); }
+.vote svg { width: 18px; height: 18px; }
+.vote.up[aria-pressed="true"] { background: var(--like); color: #fff; }
+.vote.down[aria-pressed="true"] { background: var(--less); color: #000; }
+.card.read { opacity: .5; }
+.card.read:hover, .card.read:focus-within { opacity: .9; }
+.hide-read .card.read { display: none; }
+[hidden] { display: none !important; }
+.more-row { display: flex; justify-content: center; }
+.pill.more { padding: 12px 22px; min-height: 44px; font-size: 15px; }
+.card.extra.revealed { animation: rise .35s ease both; }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.allread { display: none; text-align: center; color: var(--muted); font-size: 14px; margin: 0; }
+.hide-read .grid.all-read + .allread { display: block; }
+
+.pager { background: var(--bg); }
+.pager .wrap { padding-block: 32px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.empty { background: var(--bg); text-align: center; }
+.empty .wrap { padding-block: 80px; display: grid; gap: 10px; justify-items: center; }
+.empty h2 { margin: 0; font-family: var(--font-display); font-size: 34px; font-weight: 600; }
+.empty p { margin: 0; color: var(--body); max-width: 46ch; }
+footer { background: var(--bg); color: var(--muted); font-size: 12px; letter-spacing: -0.12px; }
+footer .wrap { padding-block: 32px 56px; display: grid; gap: 8px; border-top: 1px solid var(--hairline); }
+footer p { margin: 0; line-height: 1.6; max-width: 90ch; }
+footer a { color: var(--muted); text-decoration: underline; }
+
+/* Likes panel */
+dialog { border: 0; padding: 0; border-radius: 18px; background: var(--card); color: var(--ink); width: min(520px, calc(100vw - 32px)); max-height: calc(100dvh - 48px); overflow: auto; }
+dialog::backdrop { background: rgba(0, 0, 0, 0.6); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.sheet { padding: 28px; display: grid; gap: 14px; }
+.sheet h2 { margin: 0; font-family: var(--font-display); font-size: 24px; font-weight: 600; }
+.sheet p, .sheet li { margin: 0; font-size: 15px; line-height: 1.5; color: var(--body); }
+.sheet ol { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.sheet b { color: var(--ink); font-weight: 600; }
+.sheet .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.sheet input { flex: 1; min-width: 0; font: inherit; font-size: 15px; color: var(--ink); background: var(--bg); border: 1px solid var(--hairline); border-radius: 9999px; padding: 10px 16px; min-height: 44px; }
+.status { font-size: 14px; color: var(--muted); min-height: 1.4em; }
+.status.ok { color: #30d158; }
+.status.err { color: #ff6961; }
+
+@media (max-width: 734px) {
+  .hero h1 { font-size: 34px; }
+  .hero .lead, .tile-head p { font-size: 17px; }
+  .tile-head h2 { font-size: 28px; }
+  .tile > .wrap { padding-block: 48px; gap: 24px; }
+  .hero .wrap { padding-block: 40px 32px; }
+  .card.lead .body { padding: 20px 24px 20px; }
+  .card.lead h3 { font-size: 21px; }
+  .subnav h2 { display: none; }
+  .likes-label { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* Save + Saved page */
+.vote.save[aria-pressed="true"] { background: var(--ink); color: #000; }
+.vote.save[aria-pressed="true"] .ic-off, .vote.save[aria-pressed="false"] .ic-on { display: none; }
+.pill .num { font-variant-numeric: tabular-nums; color: var(--muted); }
+.pill[aria-current="page"] .num { color: #fff; }
+.filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.filters .pill[aria-pressed="true"] { background: var(--ink); color: #000; }
+.saved-at { color: var(--muted); }
+.card.unsaved { opacity: .45; }
+.empty-saved { text-align: center; color: var(--body); display: grid; gap: 8px; justify-items: center; padding-block: 24px 8px; }
+.empty-saved svg { width: 28px; height: 28px; color: var(--muted); }
+</style>
+</head>
+<body data-repo="Alt-Py/PLINE" data-issue="1" data-page="edition">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 10v11H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h3Zm0 0 4-7a2.5 2.5 0 0 1 2.5 2.5V9h5.2a2 2 0 0 1 2 2.3l-1.2 8A2 2 0 0 1 17.5 21H7"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M17 14V3h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-3Zm0 0-4 7a2.5 2.5 0 0 1-2.5-2.5V15H5.3a2 2 0 0 1-2-2.3l1.2-8A2 2 0 0 1 6.5 3H17"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="#fff" d="M8 5.5v13a1 1 0 0 0 1.5.9l10.4-6.5a1 1 0 0 0 0-1.8L9.5 4.6A1 1 0 0 0 8 5.5Z"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.2-6.5 4.2v-16a1 1 0 0 1 1-1Z"/></symbol>
+  <symbol id="i-saved" viewBox="0 0 24 24"><path fill="currentColor" d="M6.5 3h11A1.5 1.5 0 0 1 19 4.5V21l-7-4.5L5 21V4.5A1.5 1.5 0 0 1 6.5 3Z"/></symbol>
+</svg>
+
+<header class="gnav">
+  <div class="wrap">
+    <a class="brand" href="./">Pline</a>
+    <nav aria-label="Topics">
+<a href="#vfx">VFX industry</a><a href="#pipeline">Houdini · USD</a><a href="#obsidian">Obsidian</a><a href="#stationery">Japanese stationery</a>    </nav>
+  </div>
+</header>
+
+<div class="subnav">
+  <div class="wrap">
+    <h2>Today</h2>
+    <nav class="days" aria-label="Editions">
+      <a class="pill" href="./" aria-current="page">Today</a>
+      <a class="pill" href="2026-12-24.html">Thu 24</a>
+      <a class="pill" href="2026-12-23.html">Wed 23</a>
+      <a class="pill" href="2026-12-22.html">Tue 22</a>
+      <a class="pill" href="2026-12-21.html">Mon 21</a>
+      <a class="pill" href="2026-12-20.html">Sun 20</a>
+      <a class="pill" href="2026-12-19.html">Sat 19</a>
+    </nav>
+    <a class="pill" href="saved.html" id="savedLink" aria-label="Saved stories"><svg width="16" height="16" aria-hidden="true"><use href="#i-saved"/></svg><span class="likes-label">Saved</span><span class="num" id="savedCount"></span></a>
+    <button class="pill" id="likesBtn" type="button" aria-haspopup="dialog" aria-label="Likes and sync"><svg width="16" height="16" aria-hidden="true"><use href="#i-up"/></svg><span class="likes-label">Likes</span><span class="dot" id="pendingDot" hidden></span></button>
+<button class="pill" id="hideRead" type="button" aria-pressed="false">Hide read</button>  </div>
+</div>
+
+<main>
+  <section class="hero"><div class="wrap">
+    <div class="eyebrow">Good morning, Thomas</div>
+    <h1>Friday 25 December</h1>
+<p class="lead">Rumba 3.0 adds procedural character rigging and an Unreal live link, VFX studios show Mosquito Bowl crowds and Kung Fu simulations, and uni&#39;s ZENTO Signature gets reviewed.</p>    <div class="stats">
+      <a class="stat" href="#vfx"><b>4</b>VFX industry</a>
+      <a class="stat" href="#pipeline"><b>4</b>Houdini, RenderMan &amp; USD</a>
+      <a class="stat" href="#obsidian"><b>4</b>Obsidian</a>
+      <a class="stat" href="#stationery"><b>8</b>Japanese stationery</a>
+    </div>
+  </div></section>
+
+  <section class="tile light vfx" id="vfx"><div class="wrap">
+    <div class="tile-head">
+      <h2>VFX industry</h2>
+      <p>Studios, shows and the business.</p>
+      <div class="count">4 stories</div>
+    </div>
+    <div class="grid">
+      <article class="card lead" data-id="10125ceff893" data-topic="vfx" data-source="CG Channel" data-title="Fin VFX breaks down crowd simulations for Netflix&#39;s The Mosquito Bowl">
+        <div class="body">
+          <div class="meta">
+            <span class="src">CG Channel</span><span>2 days ago</span>
+          </div>
+          <h3><a href="https://www.cgchannel.com/2026/12/see-how-fin-vfx-created-the-cg-crowds-for-the-mosquito-bowl/" target="_blank" rel="noopener">Fin VFX breaks down crowd simulations for Netflix&#39;s The Mosquito Bowl</a></h3>
+<p class="sum">The studio shows how it built CG crowds, environments and invisible effects for the WWII drama. It is a useful look at crowd work used in service of the story.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.cgchannel.com/2026/12/see-how-fin-vfx-created-the-cg-crowds-for-the-mosquito-bowl/" target="_blank" rel="noopener">Read on CG Channel ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="bcd8a67f08a7" data-topic="vfx" data-source="CG Channel" data-title="Wwwind Studio shows CG environments and combat sims in Kung Fu breakdown">
+        <div class="body">
+          <div class="meta">
+            <span class="src">CG Channel</span><span>Yesterday</span>
+<span class="badge">New</span>          </div>
+          <h3><a href="https://www.cgchannel.com/2026/12/watch-wwwind-studios-amazing-vfx-breakdown-for-kung-fu/" target="_blank" rel="noopener">Wwwind Studio shows CG environments and combat sims in Kung Fu breakdown</a></h3>
+<p class="sum">A making-of video covers the large CG environments and heavy effects simulations for the Taiwanese martial arts comedy.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.cgchannel.com/2026/12/watch-wwwind-studios-amazing-vfx-breakdown-for-kung-fu/" target="_blank" rel="noopener">Read on CG Channel ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="4a8434db610d" data-topic="vfx" data-source="CG Channel" data-title="Distillery VFX breaks down the destruction in Amazon&#39;s Carrie series">
+        <div class="body">
+          <div class="meta">
+            <span class="src">CG Channel</span><span>18 Dec</span>
+          </div>
+          <h3><a href="https://www.cgchannel.com/2026/12/check-out-distillery-vfxs-breakdown-for-horror-series-carrie/" target="_blank" rel="noopener">Distillery VFX breaks down the destruction in Amazon&#39;s Carrie series</a></h3>
+<p class="sum">A breakdown video shows how the studio built the town-wrecking destruction sequences for Prime Video&#39;s adaptation of the Stephen King novel.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.cgchannel.com/2026/12/check-out-distillery-vfxs-breakdown-for-horror-series-carrie/" target="_blank" rel="noopener">Read on CG Channel ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="4b7d4dfcc846" data-topic="vfx" data-source="EVERYTHING IS CGI" data-title="Video walks through making a Hollywood-style VFX breakdown reel for free">
+        <a class="media" href="https://www.youtube.com/watch?v=xR2WmkjpvvA" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/38397d3fa352382e.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">EVERYTHING IS CGI</span><span>5 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=xR2WmkjpvvA" target="_blank" rel="noopener">Video walks through making a Hollywood-style VFX breakdown reel for free</a></h3>
+<p class="sum">A short tutorial on assembling a polished VFX breakdown with free tools. It is a modest but practical guide to presenting shot work.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=xR2WmkjpvvA" target="_blank" rel="noopener">Watch on EVERYTHING IS CGI ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="allread">You're all caught up here.</p>
+  </div></section>
+  <section class="tile dark pipeline" id="pipeline"><div class="wrap">
+    <div class="tile-head">
+      <h2>Houdini, RenderMan &amp; USD</h2>
+      <p>The tools in the pipeline.</p>
+      <div class="count">4 stories</div>
+    </div>
+    <div class="grid">
+      <article class="card lead" data-id="8cb9a77cfbdd" data-topic="pipeline" data-source="CG Channel" data-title="Rumba 3.0 adds modular procedural rigging and Unreal Engine live link">
+        <div class="body">
+          <div class="meta">
+            <span class="src">CG Channel</span><span>Yesterday</span>
+<span class="badge">New</span>          </div>
+          <h3><a href="https://www.cgchannel.com/2026/12/mercenaries-engineering-adds-character-rigging-to-rumba-3-0/" target="_blank" rel="noopener">Rumba 3.0 adds modular procedural rigging and Unreal Engine live link</a></h3>
+<p class="sum">Mercenaries Engineering&#39;s Maya-compatible animation tool gains a procedural rigging framework, so character setup can now happen inside Rumba. The live link to Unreal Engine could ease handoffs between animation and real-time review.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.cgchannel.com/2026/12/mercenaries-engineering-adds-character-rigging-to-rumba-3-0/" target="_blank" rel="noopener">Read on CG Channel ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="ebd585a0b878" data-topic="pipeline" data-source="CG Channel" data-title="Gnomon Workshop masterclass teaches grooming and feathers in Houdini">
+        <div class="body">
+          <div class="meta">
+            <span class="src">CG Channel</span><span>6 days ago</span>
+          </div>
+          <h3><a href="https://www.cgchannel.com/2026/12/tutorial-grooming-feathers-in-houdini/" target="_blank" rel="noopener">Gnomon Workshop masterclass teaches grooming and feathers in Houdini</a></h3>
+<p class="sum">A Houdini tutorial on creature-effects techniques, covering grooming and feather setups. Useful for anyone building procedural fur or feather systems that have to hold up in production rendering.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.cgchannel.com/2026/12/tutorial-grooming-feathers-in-houdini/" target="_blank" rel="noopener">Read on CG Channel ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="2f0e299eaa50" data-topic="pipeline" data-source="CG Channel" data-title="tyFlow 2.5 introduces GPU-accelerated Impact rigid body destruction engine">
+        <div class="body">
+          <div class="meta">
+            <span class="src">CG Channel</span><span>4 days ago</span>
+          </div>
+          <h3><a href="https://www.cgchannel.com/2026/12/tyflow-2-5-gives-the-multiphysics-plugin-a-new-destruction-engine/" target="_blank" rel="noopener">tyFlow 2.5 introduces GPU-accelerated Impact rigid body destruction engine</a></h3>
+<p class="sum">The 3ds Max multiphysics plugin replaces its PhysX-based rigid body solver with a GPU engine claimed to run up to 100x faster. That could change how large destruction sims are iterated.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.cgchannel.com/2026/12/tyflow-2-5-gives-the-multiphysics-plugin-a-new-destruction-engine/" target="_blank" rel="noopener">Read on CG Channel ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-id="7864028e7c2c" data-topic="pipeline" data-source="CG Channel" data-title="Uniform 2.0 iPad sculpting and texturing app goes completely free">
+        <div class="body">
+          <div class="meta">
+            <span class="src">CG Channel</span><span>Yesterday</span>
+<span class="badge">New</span>          </div>
+          <h3><a href="https://www.cgchannel.com/2026/12/get-ipad-modeling-sculpting-and-texturing-app-uniform-2-0-for-free/" target="_blank" rel="noopener">Uniform 2.0 iPad sculpting and texturing app goes completely free</a></h3>
+<p class="sum">The all-in-one modeling, sculpting and texturing app for iPad and iPhone is now free, including for commercial use. Handy for quick asset and concept work away from the desktop.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.cgchannel.com/2026/12/get-ipad-modeling-sculpting-and-texturing-app-uniform-2-0-for-free/" target="_blank" rel="noopener">Read on CG Channel ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="allread">You're all caught up here.</p>
+  </div></section>
+  <section class="tile parchment obsidian" id="obsidian"><div class="wrap">
+    <div class="tile-head">
+      <h2>Obsidian</h2>
+      <p>Releases, plugins and the community.</p>
+      <div class="count">4 stories</div>
+    </div>
+    <div class="grid">
+      <article class="card lead has-img" data-id="2c29feb12d5f" data-topic="obsidian" data-source="Chris Aing" data-title="Video builds a shared Obsidian vault with manual setup and AI handoffs">
+        <a class="media" href="https://www.youtube.com/watch?v=Ejli8TfyMtg" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/21e56342350203c4.webp" alt="" loading="eager" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">Chris Aing</span><span>6 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=Ejli8TfyMtg" target="_blank" rel="noopener">Video builds a shared Obsidian vault with manual setup and AI handoffs</a></h3>
+<p class="sum">Shows a hands-on method for structuring a vault so notes can be passed between you and AI assistants. It may suit anyone mixing LLM workflows into their knowledge base.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=Ejli8TfyMtg" target="_blank" rel="noopener">Watch on Chris Aing ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="d614145b1308" data-topic="obsidian" data-source="数码方便面 | Tech Ramen" data-title="Guide connects Obsidian to AI agents through MCP for personal context">
+        <a class="media" href="https://www.youtube.com/watch?v=POal2VVU7EI" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/d1df4a0dae53d664.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">数码方便面 | Tech Ramen</span><span>Yesterday</span>
+<span class="kind">Video</span><span class="badge">New</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=POal2VVU7EI" target="_blank" rel="noopener">Guide connects Obsidian to AI agents through MCP for personal context</a></h3>
+<p class="sum">A walkthrough of using an Obsidian MCP setup to give AI agents access to your notes. It is a niche but current workflow for vault owners.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=POal2VVU7EI" target="_blank" rel="noopener">Watch on 数码方便面 | Tech Ramen ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="5b333107fad0" data-topic="obsidian" data-source="Noah Explains" data-title="Tutorial shows how to sync an Obsidian vault with GitHub">
+        <a class="media" href="https://www.youtube.com/watch?v=O9AHotP6zz4" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/85363e6a03928e0e.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">Noah Explains</span><span>3 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=O9AHotP6zz4" target="_blank" rel="noopener">Tutorial shows how to sync an Obsidian vault with GitHub</a></h3>
+<p class="sum">A step-by-step video for version-controlling and syncing a vault through Git. Practical for backups and history, though aimed at beginners.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=O9AHotP6zz4" target="_blank" rel="noopener">Watch on Noah Explains ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="a78746346dc9" data-topic="obsidian" data-source="10-Minute IT Roadmap" data-title="Beginner tutorial covers Obsidian notes, links, graph, Canvas and Bases">
+        <a class="media" href="https://www.youtube.com/watch?v=IWbOj8JF0H8" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/36b164678a6bdde2.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">10-Minute IT Roadmap</span><span>2 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=IWbOj8JF0H8" target="_blank" rel="noopener">Beginner tutorial covers Obsidian notes, links, graph, Canvas and Bases</a></h3>
+<p class="sum">An introductory walkthrough of core features, including the newer Bases database view. It is mostly basics, but a fair tour for newcomers.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=IWbOj8JF0H8" target="_blank" rel="noopener">Watch on 10-Minute IT Roadmap ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="allread">You're all caught up here.</p>
+  </div></section>
+  <section class="tile dark stationery" id="stationery"><div class="wrap">
+    <div class="tile-head">
+<div class="jp" lang="ja">文房具</div>      <h2>Japanese stationery</h2>
+      <p>Pens, inks, paper and journaling.</p>
+      <div class="count">8 stories · 7 more in reserve</div>
+    </div>
+    <div class="grid">
+      <article class="card lead has-img" data-id="0822b755e563" data-topic="stationery" data-source="ばたこのVLOG" data-title="Hands-on review of the limited uni-ball ZENTO Signature and Standard models">
+        <a class="media" href="https://www.youtube.com/watch?v=0a9QfUx8UGk" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/709096da923eb81d.webp" alt="" loading="eager" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">ばたこのVLOG</span><span>2 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=0a9QfUx8UGk" target="_blank" rel="noopener">Hands-on review of the limited uni-ball ZENTO Signature and Standard models</a></h3>
+<p class="sum">A reviewer tries the new limited-edition ZENTO Signature and Standard pens from Mitsubishi Pencil, covering how they write and how the two versions differ.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=0a9QfUx8UGk" target="_blank" rel="noopener">Watch on ばたこのVLOG ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="a361e25418e5" data-topic="stationery" data-source="万年筆 ぺんぎん堂 -Fountain Pen lover-" data-title="Penguindo Awards name the best fountain pens bought in 2026">
+        <a class="media" href="https://www.youtube.com/watch?v=K94DWhZe8xs" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/a72869ac53d71437.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">万年筆 ぺんぎん堂 -Fountain Pen lover-</span><span>5 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=K94DWhZe8xs" target="_blank" rel="noopener">Penguindo Awards name the best fountain pens bought in 2026</a></h3>
+<div class="jp-title" lang="ja">【ぺんぎん堂アワード決定】2026年に買って良かった・お迎えして良かった万年筆</div><p class="sum">A Japanese fountain-pen channel counts down its favourite purchases of the year. It is a good overview of what Japanese enthusiasts rated highly.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=K94DWhZe8xs" target="_blank" rel="noopener">Watch on 万年筆 ぺんぎん堂 -Fountain Pen lover- ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="1ed14b72bc49" data-topic="stationery" data-source="Hobonichi Techo Global" data-title="Hobonichi team shares ideas for filling the &#34;My 100&#34; pages">
+        <a class="media" href="https://www.youtube.com/watch?v=LsBnLGFEJ28" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/bc9238f29f371ef2.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">Hobonichi Techo Global</span><span>6 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=LsBnLGFEJ28" target="_blank" rel="noopener">Hobonichi team shares ideas for filling the &#34;My 100&#34; pages</a></h3>
+<p class="sum">Official Hobonichi staff show how they use the My 100 list pages in the Techo, with prompts and examples you can borrow for your own journal.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=LsBnLGFEJ28" target="_blank" rel="noopener">Watch on Hobonichi Techo Global ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="24b1a26abbad" data-topic="stationery" data-source="My Nomad Planner" data-title="Flip through the best Hobonichi spreads of 2026">
+        <a class="media" href="https://www.youtube.com/watch?v=OiiPe47q7-E" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/fbdaca496c5c0eff.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">My Nomad Planner</span><span>5 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=OiiPe47q7-E" target="_blank" rel="noopener">Flip through the best Hobonichi spreads of 2026</a></h3>
+<p class="sum">A year-in-review of favourite Hobonichi layouts, showing real pages with composition and decoration ideas.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=OiiPe47q7-E" target="_blank" rel="noopener">Watch on My Nomad Planner ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="3b5287091684" data-topic="stationery" data-source="しおりの手帳time" data-title="Unboxing Pilot&#39;s limited Lightive colour &#34;Hibana&#34; fountain pen">
+        <a class="media" href="https://www.youtube.com/watch?v=Bt38WmdCX3M" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/0b3c0e1d5de6a4bc.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">しおりの手帳time</span><span>18 Dec</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=Bt38WmdCX3M" target="_blank" rel="noopener">Unboxing Pilot&#39;s limited Lightive colour &#34;Hibana&#34; fountain pen</a></h3>
+<div class="jp-title" lang="ja">【忘年筆】 PILOT ライティブ限定色「火花」を購入しました｜万年筆開封</div><p class="sum">A Japanese enthusiast opens the limited-edition spark-coloured Pilot Lightive and shows first impressions of the pen.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=Bt38WmdCX3M" target="_blank" rel="noopener">Watch on しおりの手帳time ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="fd3be5263050" data-topic="stationery" data-source="James Burke" data-title="Halfway through a five-year Hobonichi: flip-through and chat">
+        <a class="media" href="https://www.youtube.com/watch?v=V4gk0PJaUWA" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/3b3a733c41b2d6ef.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">James Burke</span><span>6 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=V4gk0PJaUWA" target="_blank" rel="noopener">Halfway through a five-year Hobonichi: flip-through and chat</a></h3>
+<p class="sum">A look at a five-year Techo mid-way through, showing how the same dates evolve across years and how the journaling habit has held up.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=V4gk0PJaUWA" target="_blank" rel="noopener">Watch on James Burke ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="51adecb7c5cc" data-topic="stationery" data-source="まいぺーすjournal. | -手帳と文具の話-" data-title="Using a regular-size Traveler&#39;s Notebook for reflection">
+        <a class="media" href="https://www.youtube.com/watch?v=CGo3K9EiykQ" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/3f55dc3d5be086f1.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">まいぺーすjournal. | -手帳と文具の話-</span><span>2 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=CGo3K9EiykQ" target="_blank" rel="noopener">Using a regular-size Traveler&#39;s Notebook for reflection</a></h3>
+<div class="jp-title" lang="ja">【トラベラーズノート】振り返りの使い方 | レギュラーサイズ #26</div><p class="sum">A Japanese creator explains how they use a Traveler&#39;s Notebook for regular self-reflection, with page examples and a setup you could copy.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=CGo3K9EiykQ" target="_blank" rel="noopener">Watch on まいぺーすjournal. | -手帳と文具の話- ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img" data-id="9c129593af75" data-topic="stationery" data-source="Charlotte Niamh" data-title="Cosy journaling session in a Hobonichi Weeks and Day-Free">
+        <a class="media" href="https://www.youtube.com/watch?v=wVH_HMOqhMs" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/712e89ea2e84459c.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">Charlotte Niamh</span><span>5 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=wVH_HMOqhMs" target="_blank" rel="noopener">Cosy journaling session in a Hobonichi Weeks and Day-Free</a></h3>
+<p class="sum">A relaxed, real-time session showing how a Weeks and a Day-Free planner are filled in together, with layout and decoration ideas.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=wVH_HMOqhMs" target="_blank" rel="noopener">Watch on Charlotte Niamh ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img extra" hidden data-id="8dcdaaeb06ea" data-topic="stationery" data-source="The Well-Appointed Desk" data-title="Well-Appointed Desk wraps up favourites from the 2026 Diamine Inkvent calendar">
+        <a class="media" href="https://www.wellappointeddesk.com/2026/12/inkmas-day-12-my-favorite-inks-from-the-diamine-inkvent-2026-burgundy-edition/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/5d620c13048ef649.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">The Well-Appointed Desk</span><span>Yesterday</span>
+<span class="badge">New</span>          </div>
+          <h3><a href="https://www.wellappointeddesk.com/2026/12/inkmas-day-12-my-favorite-inks-from-the-diamine-inkvent-2026-burgundy-edition/" target="_blank" rel="noopener">Well-Appointed Desk wraps up favourites from the 2026 Diamine Inkvent calendar</a></h3>
+<p class="sum">A look back at the 25 inks in this year&#39;s Diamine advent calendar and which ones stood out. It is a non-Japanese product, but a useful overview for ink fans.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.wellappointeddesk.com/2026/12/inkmas-day-12-my-favorite-inks-from-the-diamine-inkvent-2026-burgundy-edition/" target="_blank" rel="noopener">Read on The Well-Appointed Desk ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img extra" hidden data-id="b96025530edb" data-topic="stationery" data-source="菅未里の文具部屋 " data-title="Japanese-brand luxury writing instruments showcased in a stationery roundup">
+        <a class="media" href="https://www.youtube.com/watch?v=eG_TYHc0sbw" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/36bd20ff026020eb.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">菅未里の文具部屋 </span><span>6 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=eG_TYHc0sbw" target="_blank" rel="noopener">Japanese-brand luxury writing instruments showcased in a stationery roundup</a></h3>
+<p class="sum">A stationery enthusiast presents high-end writing instruments from Japanese makers, aimed at gift ideas and premium picks.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=eG_TYHc0sbw" target="_blank" rel="noopener">Watch on 菅未里の文具部屋  ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img extra" hidden data-id="8908e11d7c3f" data-topic="stationery" data-source="かんぬと生活と手帳" data-title="Setting up Hobonichi Weeks and a Rollbahn for 2027">
+        <a class="media" href="https://www.youtube.com/watch?v=QxF1PYyUAAk" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/b19e5efa64c885aa.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">かんぬと生活と手帳</span><span>6 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=QxF1PYyUAAk" target="_blank" rel="noopener">Setting up Hobonichi Weeks and a Rollbahn for 2027</a></h3>
+<div class="jp-title" lang="ja">【手帳タイム】ほぼ日weeks、ロルバーンの2027年のセットアップをする日〜前編〜</div><p class="sum">A Japanese planner session preparing the new year&#39;s Hobonichi Weeks and Rollbahn notebook, with setup ideas for pages.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=QxF1PYyUAAk" target="_blank" rel="noopener">Watch on かんぬと生活と手帳 ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img extra" hidden data-id="70992b02929b" data-topic="stationery" data-source="Saki" data-title="Hobonichi Cousin planner time, plus planners given up on in 2026">
+        <a class="media" href="https://www.youtube.com/watch?v=8lFlLbWTafA" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/145a585aa53b5f42.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">Saki</span><span>Yesterday</span>
+<span class="kind">Video</span><span class="badge">New</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=8lFlLbWTafA" target="_blank" rel="noopener">Hobonichi Cousin planner time, plus planners given up on in 2026</a></h3>
+<div class="jp-title" lang="ja">【ほぼ日カズン】手帳タイムと2026年に挫折した手帳たちを紹介</div><p class="sum">A Japanese journaler shows her Cousin setup and reflects on which planners didn&#39;t stick this year, a candid look at what works.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=8lFlLbWTafA" target="_blank" rel="noopener">Watch on Saki ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img extra" hidden data-id="0efa7d87f499" data-topic="stationery" data-source="Platinum" data-title="Platinum announces the fourth episode of its letter-writing documentary">
+        <a class="media" href="https://www.platinum-pen.co.jp/news/13670/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/7199c231389d6942.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">Platinum</span><span>Recent</span>
+          </div>
+          <h3><a href="https://www.platinum-pen.co.jp/news/13670/" target="_blank" rel="noopener">Platinum announces the fourth episode of its letter-writing documentary</a></h3>
+<div class="jp-title" lang="ja">TSKさんいん中央テレビ制作のドキュメンタリー番組「越境エコレター」第4回目放送日をお知らせします。</div><p class="sum">A TV documentary series about handwritten letters between a hometown benefactor and a former resident airs its fourth episode on 27 December.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.platinum-pen.co.jp/news/13670/" target="_blank" rel="noopener">Read on Platinum ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img extra" hidden data-id="46aed2a1252d" data-topic="stationery" data-source="Weylie Hoang" data-title="Popular video encourages starting a journaling habit for 2027">
+        <a class="media" href="https://www.youtube.com/watch?v=WApQFz41XLw" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/87a3658de140c40c.webp" alt="" loading="lazy" decoding="async">
+<span class="play"><svg width="20" height="20"><use href="#i-play"/></svg></span>        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">Weylie Hoang</span><span>4 days ago</span>
+<span class="kind">Video</span>          </div>
+          <h3><a href="https://www.youtube.com/watch?v=WApQFz41XLw" target="_blank" rel="noopener">Popular video encourages starting a journaling habit for 2027</a></h3>
+<p class="sum">A widely watched video pitching the case for beginning a journal in the new year, with general starter advice.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.youtube.com/watch?v=WApQFz41XLw" target="_blank" rel="noopener">Watch on Weylie Hoang ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card has-img extra" hidden data-id="2053ea2e2a92" data-topic="stationery" data-source="The Well-Appointed Desk" data-title="Tono &amp; Lims x INKfinity Moonlight &amp; Jellyfish ink review">
+        <a class="media" href="https://www.wellappointeddesk.com/2026/12/inkmas-day-7-tono-lims-x-inkfinity-moonlight-jellyfish/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <img src="thumbs/7d3e8eb930885f9e.webp" alt="" loading="lazy" decoding="async">
+        </a>
+        <div class="body">
+          <div class="meta">
+            <span class="src">The Well-Appointed Desk</span><span>17 Dec</span>
+          </div>
+          <h3><a href="https://www.wellappointeddesk.com/2026/12/inkmas-day-7-tono-lims-x-inkfinity-moonlight-jellyfish/" target="_blank" rel="noopener">Tono &amp; Lims x INKfinity Moonlight &amp; Jellyfish ink review</a></h3>
+<p class="sum">A swatch and review of a moody indigo-violet ink with a pink sheen. It is not a Japanese ink, but it is a well-photographed review.</p>          <div class="foot">
+            <div class="links">
+              <a href="https://www.wellappointeddesk.com/2026/12/inkmas-day-7-tono-lims-x-inkfinity-moonlight-jellyfish/" target="_blank" rel="noopener">Read on The Well-Appointed Desk ›</a>
+            </div>
+            <div class="votes">
+              <button class="vote up" type="button" aria-pressed="false" aria-label="More like this" title="More like this"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+              <button class="vote down" type="button" aria-pressed="false" aria-label="Less like this" title="Less like this"><svg aria-hidden="true"><use href="#i-down"/></svg></button>
+              <button class="vote save" type="button" aria-pressed="false" aria-label="Save for later" title="Save for later"><svg class="ic-off" aria-hidden="true"><use href="#i-save"/></svg><svg class="ic-on" aria-hidden="true"><use href="#i-saved"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="more-row"><button class="pill more" type="button" aria-expanded="false">Show 7 more stories</button></div>
+    <p class="allread">You're all caught up here.</p>
+  </div></section>
+
+  <nav class="pager" aria-label="Other editions"><div class="wrap">
+<a class="pill" href="2026-12-24.html">‹ Thursday 24 December</a>  </div></nav>
+<script type="application/json" id="pline-stories">[{"date": "2026-12-24", "id": "8cb9a77cfbdd", "source": "CG Channel", "summary": "Mercenaries Engineering\u0027s Maya-compatible animation tool gains a procedural rigging framework, so character setup can now happen inside Rumba. The live link to Unreal Engine could ease handoffs between animation and real-time review.", "title": "Rumba 3.0 adds modular procedural rigging and Unreal Engine live link", "topic": "pipeline", "url": "https://www.cgchannel.com/2026/12/mercenaries-engineering-adds-character-rigging-to-rumba-3-0/"}, {"date": "2026-12-19", "id": "ebd585a0b878", "source": "CG Channel", "summary": "A Houdini tutorial on creature-effects techniques, covering grooming and feather setups. Useful for anyone building procedural fur or feather systems that have to hold up in production rendering.", "title": "Gnomon Workshop masterclass teaches grooming and feathers in Houdini", "topic": "pipeline", "url": "https://www.cgchannel.com/2026/12/tutorial-grooming-feathers-in-houdini/"}, {"date": "2026-12-21", "id": "2f0e299eaa50", "source": "CG Channel", "summary": "The 3ds Max multiphysics plugin replaces its PhysX-based rigid body solver with a GPU engine claimed to run up to 100x faster. That could change how large destruction sims are iterated.", "title": "tyFlow 2.5 introduces GPU-accelerated Impact rigid body destruction engine", "topic": "pipeline", "url": "https://www.cgchannel.com/2026/12/tyflow-2-5-gives-the-multiphysics-plugin-a-new-destruction-engine/"}, {"date": "2026-12-24", "id": "7864028e7c2c", "source": "CG Channel", "summary": "The all-in-one modeling, sculpting and texturing app for iPad and iPhone is now free, including for commercial use. Handy for quick asset and concept work away from the desktop.", "title": "Uniform 2.0 iPad sculpting and texturing app goes completely free", "topic": "pipeline", "url": "https://www.cgchannel.com/2026/12/get-ipad-modeling-sculpting-and-texturing-app-uniform-2-0-for-free/"}, {"date": "2026-12-23", "id": "10125ceff893", "source": "CG Channel", "summary": "The studio shows how it built CG crowds, environments and invisible effects for the WWII drama. It is a useful look at crowd work used in service of the story.", "title": "Fin VFX breaks down crowd simulations for Netflix\u0027s The Mosquito Bowl", "topic": "vfx", "url": "https://www.cgchannel.com/2026/12/see-how-fin-vfx-created-the-cg-crowds-for-the-mosquito-bowl/"}, {"date": "2026-12-24", "id": "bcd8a67f08a7", "source": "CG Channel", "summary": "A making-of video covers the large CG environments and heavy effects simulations for the Taiwanese martial arts comedy.", "title": "Wwwind Studio shows CG environments and combat sims in Kung Fu breakdown", "topic": "vfx", "url": "https://www.cgchannel.com/2026/12/watch-wwwind-studios-amazing-vfx-breakdown-for-kung-fu/"}, {"date": "2026-12-18", "id": "4a8434db610d", "source": "CG Channel", "summary": "A breakdown video shows how the studio built the town-wrecking destruction sequences for Prime Video\u0027s adaptation of the Stephen King novel.", "title": "Distillery VFX breaks down the destruction in Amazon\u0027s Carrie series", "topic": "vfx", "url": "https://www.cgchannel.com/2026/12/check-out-distillery-vfxs-breakdown-for-horror-series-carrie/"}, {"date": "2026-12-20", "id": "4b7d4dfcc846", "image": "thumbs/38397d3fa352382e.webp", "kind": "video", "source": "EVERYTHING IS CGI", "summary": "A short tutorial on assembling a polished VFX breakdown with free tools. It is a modest but practical guide to presenting shot work.", "title": "Video walks through making a Hollywood-style VFX breakdown reel for free", "topic": "vfx", "url": "https://www.youtube.com/watch?v=xR2WmkjpvvA"}, {"date": "2026-12-19", "id": "2c29feb12d5f", "image": "thumbs/21e56342350203c4.webp", "kind": "video", "source": "Chris Aing", "summary": "Shows a hands-on method for structuring a vault so notes can be passed between you and AI assistants. It may suit anyone mixing LLM workflows into their knowledge base.", "title": "Video builds a shared Obsidian vault with manual setup and AI handoffs", "topic": "obsidian", "url": "https://www.youtube.com/watch?v=Ejli8TfyMtg"}, {"date": "2026-12-24", "id": "d614145b1308", "image": "thumbs/d1df4a0dae53d664.webp", "kind": "video", "source": "\u6570\u7801\u65b9\u4fbf\u9762 | Tech Ramen", "summary": "A walkthrough of using an Obsidian MCP setup to give AI agents access to your notes. It is a niche but current workflow for vault owners.", "title": "Guide connects Obsidian to AI agents through MCP for personal context", "topic": "obsidian", "url": "https://www.youtube.com/watch?v=POal2VVU7EI"}, {"date": "2026-12-22", "id": "5b333107fad0", "image": "thumbs/85363e6a03928e0e.webp", "kind": "video", "source": "Noah Explains", "summary": "A step-by-step video for version-controlling and syncing a vault through Git. Practical for backups and history, though aimed at beginners.", "title": "Tutorial shows how to sync an Obsidian vault with GitHub", "topic": "obsidian", "url": "https://www.youtube.com/watch?v=O9AHotP6zz4"}, {"date": "2026-12-23", "id": "a78746346dc9", "image": "thumbs/36b164678a6bdde2.webp", "kind": "video", "source": "10-Minute IT Roadmap", "summary": "An introductory walkthrough of core features, including the newer Bases database view. It is mostly basics, but a fair tour for newcomers.", "title": "Beginner tutorial covers Obsidian notes, links, graph, Canvas and Bases", "topic": "obsidian", "url": "https://www.youtube.com/watch?v=IWbOj8JF0H8"}, {"date": "2026-12-23", "id": "0822b755e563", "image": "thumbs/709096da923eb81d.webp", "kind": "video", "source": "\u3070\u305f\u3053\u306eVLOG", "summary": "A reviewer tries the new limited-edition ZENTO Signature and Standard pens from Mitsubishi Pencil, covering how they write and how the two versions differ.", "title": "Hands-on review of the limited uni-ball ZENTO Signature and Standard models", "topic": "stationery", "url": "https://www.youtube.com/watch?v=0a9QfUx8UGk"}, {"date": "2026-12-20", "id": "a361e25418e5", "image": "thumbs/a72869ac53d71437.webp", "kind": "video", "source": "\u4e07\u5e74\u7b46 \u307a\u3093\u304e\u3093\u5802 -Fountain Pen lover-", "summary": "A Japanese fountain-pen channel counts down its favourite purchases of the year. It is a good overview of what Japanese enthusiasts rated highly.", "title": "Penguindo Awards name the best fountain pens bought in 2026", "title_ja": "\u3010\u307a\u3093\u304e\u3093\u5802\u30a2\u30ef\u30fc\u30c9\u6c7a\u5b9a\u30112026\u5e74\u306b\u8cb7\u3063\u3066\u826f\u304b\u3063\u305f\u30fb\u304a\u8fce\u3048\u3057\u3066\u826f\u304b\u3063\u305f\u4e07\u5e74\u7b46", "topic": "stationery", "url": "https://www.youtube.com/watch?v=K94DWhZe8xs"}, {"date": "2026-12-19", "id": "1ed14b72bc49", "image": "thumbs/bc9238f29f371ef2.webp", "kind": "video", "source": "Hobonichi Techo Global", "summary": "Official Hobonichi staff show how they use the My 100 list pages in the Techo, with prompts and examples you can borrow for your own journal.", "title": "Hobonichi team shares ideas for filling the \"My 100\" pages", "topic": "stationery", "url": "https://www.youtube.com/watch?v=LsBnLGFEJ28"}, {"date": "2026-12-20", "id": "24b1a26abbad", "image": "thumbs/fbdaca496c5c0eff.webp", "kind": "video", "source": "My Nomad Planner", "summary": "A year-in-review of favourite Hobonichi layouts, showing real pages with composition and decoration ideas.", "title": "Flip through the best Hobonichi spreads of 2026", "topic": "stationery", "url": "https://www.youtube.com/watch?v=OiiPe47q7-E"}, {"date": "2026-12-18", "id": "3b5287091684", "image": "thumbs/0b3c0e1d5de6a4bc.webp", "kind": "video", "source": "\u3057\u304a\u308a\u306e\u624b\u5e33time", "summary": "A Japanese enthusiast opens the limited-edition spark-coloured Pilot Lightive and shows first impressions of the pen.", "title": "Unboxing Pilot\u0027s limited Lightive colour \"Hibana\" fountain pen", "title_ja": "\u3010\u5fd8\u5e74\u7b46\u3011 PILOT \u30e9\u30a4\u30c6\u30a3\u30d6\u9650\u5b9a\u8272\u300c\u706b\u82b1\u300d\u3092\u8cfc\u5165\u3057\u307e\u3057\u305f\uff5c\u4e07\u5e74\u7b46\u958b\u5c01", "topic": "stationery", "url": "https://www.youtube.com/watch?v=Bt38WmdCX3M"}, {"date": "2026-12-19", "id": "fd3be5263050", "image": "thumbs/3b3a733c41b2d6ef.webp", "kind": "video", "source": "James Burke", "summary": "A look at a five-year Techo mid-way through, showing how the same dates evolve across years and how the journaling habit has held up.", "title": "Halfway through a five-year Hobonichi: flip-through and chat", "topic": "stationery", "url": "https://www.youtube.com/watch?v=V4gk0PJaUWA"}, {"date": "2026-12-23", "id": "51adecb7c5cc", "image": "thumbs/3f55dc3d5be086f1.webp", "kind": "video", "source": "\u307e\u3044\u307a\u30fc\u3059journal. | -\u624b\u5e33\u3068\u6587\u5177\u306e\u8a71-", "summary": "A Japanese creator explains how they use a Traveler\u0027s Notebook for regular self-reflection, with page examples and a setup you could copy.", "title": "Using a regular-size Traveler\u0027s Notebook for reflection", "title_ja": "\u3010\u30c8\u30e9\u30d9\u30e9\u30fc\u30ba\u30ce\u30fc\u30c8\u3011\u632f\u308a\u8fd4\u308a\u306e\u4f7f\u3044\u65b9 | \u30ec\u30ae\u30e5\u30e9\u30fc\u30b5\u30a4\u30ba #26", "topic": "stationery", "url": "https://www.youtube.com/watch?v=CGo3K9EiykQ"}, {"date": "2026-12-20", "id": "9c129593af75", "image": "thumbs/712e89ea2e84459c.webp", "kind": "video", "source": "Charlotte Niamh", "summary": "A relaxed, real-time session showing how a Weeks and a Day-Free planner are filled in together, with layout and decoration ideas.", "title": "Cosy journaling session in a Hobonichi Weeks and Day-Free", "topic": "stationery", "url": "https://www.youtube.com/watch?v=wVH_HMOqhMs"}, {"date": "2026-12-24", "id": "8dcdaaeb06ea", "image": "thumbs/5d620c13048ef649.webp", "source": "The Well-Appointed Desk", "summary": "A look back at the 25 inks in this year\u0027s Diamine advent calendar and which ones stood out. It is a non-Japanese product, but a useful overview for ink fans.", "title": "Well-Appointed Desk wraps up favourites from the 2026 Diamine Inkvent calendar", "topic": "stationery", "url": "https://www.wellappointeddesk.com/2026/12/inkmas-day-12-my-favorite-inks-from-the-diamine-inkvent-2026-burgundy-edition/"}, {"date": "2026-12-19", "id": "b96025530edb", "image": "thumbs/36bd20ff026020eb.webp", "kind": "video", "source": "\u83c5\u672a\u91cc\u306e\u6587\u5177\u90e8\u5c4b ", "summary": "A stationery enthusiast presents high-end writing instruments from Japanese makers, aimed at gift ideas and premium picks.", "title": "Japanese-brand luxury writing instruments showcased in a stationery roundup", "topic": "stationery", "url": "https://www.youtube.com/watch?v=eG_TYHc0sbw"}, {"date": "2026-12-19", "id": "8908e11d7c3f", "image": "thumbs/b19e5efa64c885aa.webp", "kind": "video", "source": "\u304b\u3093\u306c\u3068\u751f\u6d3b\u3068\u624b\u5e33", "summary": "A Japanese planner session preparing the new year\u0027s Hobonichi Weeks and Rollbahn notebook, with setup ideas for pages.", "title": "Setting up Hobonichi Weeks and a Rollbahn for 2027", "title_ja": "\u3010\u624b\u5e33\u30bf\u30a4\u30e0\u3011\u307b\u307c\u65e5weeks\u3001\u30ed\u30eb\u30d0\u30fc\u30f3\u306e2027\u5e74\u306e\u30bb\u30c3\u30c8\u30a2\u30c3\u30d7\u3092\u3059\u308b\u65e5\u301c\u524d\u7de8\u301c", "topic": "stationery", "url": "https://www.youtube.com/watch?v=QxF1PYyUAAk"}, {"date": "2026-12-24", "id": "70992b02929b", "image": "thumbs/145a585aa53b5f42.webp", "kind": "video", "source": "Saki", "summary": "A Japanese journaler shows her Cousin setup and reflects on which planners didn\u0027t stick this year, a candid look at what works.", "title": "Hobonichi Cousin planner time, plus planners given up on in 2026", "title_ja": "\u3010\u307b\u307c\u65e5\u30ab\u30ba\u30f3\u3011\u624b\u5e33\u30bf\u30a4\u30e0\u30682026\u5e74\u306b\u632b\u6298\u3057\u305f\u624b\u5e33\u305f\u3061\u3092\u7d39\u4ecb", "topic": "stationery", "url": "https://www.youtube.com/watch?v=8lFlLbWTafA"}, {"id": "0efa7d87f499", "image": "thumbs/7199c231389d6942.webp", "source": "Platinum", "summary": "A TV documentary series about handwritten letters between a hometown benefactor and a former resident airs its fourth episode on 27 December.", "title": "Platinum announces the fourth episode of its letter-writing documentary", "title_ja": "TSK\u3055\u3093\u3044\u3093\u4e2d\u592e\u30c6\u30ec\u30d3\u5236\u4f5c\u306e\u30c9\u30ad\u30e5\u30e1\u30f3\u30bf\u30ea\u30fc\u756a\u7d44\u300c\u8d8a\u5883\u30a8\u30b3\u30ec\u30bf\u30fc\u300d\u7b2c4\u56de\u76ee\u653e\u9001\u65e5\u3092\u304a\u77e5\u3089\u305b\u3057\u307e\u3059\u3002", "topic": "stationery", "url": "https://www.platinum-pen.co.jp/news/13670/"}, {"date": "2026-12-21", "id": "46aed2a1252d", "image": "thumbs/87a3658de140c40c.webp", "kind": "video", "source": "Weylie Hoang", "summary": "A widely watched video pitching the case for beginning a journal in the new year, with general starter advice.", "title": "Popular video encourages starting a journaling habit for 2027", "topic": "stationery", "url": "https://www.youtube.com/watch?v=WApQFz41XLw"}, {"date": "2026-12-17", "id": "2053ea2e2a92", "image": "thumbs/7d3e8eb930885f9e.webp", "source": "The Well-Appointed Desk", "summary": "A swatch and review of a moody indigo-violet ink with a pink sheen. It is not a Japanese ink, but it is a well-photographed review.", "title": "Tono \u0026 Lims x INKfinity Moonlight \u0026 Jellyfish ink review", "topic": "stationery", "url": "https://www.wellappointeddesk.com/2026/12/inkmas-day-7-tono-lims-x-inkfinity-moonlight-jellyfish/"}]</script>
+</main>
+
+<footer><div class="wrap">
+<p>Edition compiled 2026-12-25 at 10:15 (Pacific/Auckland) from 30 of 40 sources, summaries written by claude-sonnet-5-5, tuned by 11 likes and 0 “less like this”. Summaries are paraphrased; tap a headline for the original. Pictures are thumbnails of each article's own preview image.</p>  <p>Read stories, votes and saves are remembered on this device, and synced through GitHub once a device is connected under Likes. <a href="https://github.com/Alt-Py/PLINE">How Pline works</a></p>
+</div></footer>
+
+<dialog id="likesDialog" aria-labelledby="likesTitle">
+  <form method="dialog" class="sheet" id="likesForm">
+    <h2 id="likesTitle">Likes, saves and sync</h2>
+    <p>Tap <b>More like this</b> or <b>Less like this</b> on any story and Pline learns your taste, by source and by subject. Tap the <b>bookmark</b> to keep a story on your <a href="saved.html">Saved</a> page.</p>
+    <p id="likesCount">No votes or saves yet.</p>
+    <p>Everything is kept on this device. To share it with your other devices and with tomorrow's edition, connect a GitHub token once on each device:</p>
+    <ol>
+      <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub › Fine-grained tokens › Generate new token</a>.</li>
+      <li>Repository access: <b>Only select repositories › PLINE</b>.</li>
+      <li>Permissions: <b>Issues › Read and write</b>. Nothing else.</li>
+      <li>Paste the token below. It stays in this browser only.</li>
+    </ol>
+    <div class="row">
+      <input id="tokenInput" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" aria-label="GitHub token">
+      <button class="pill primary" id="saveToken" type="button">Connect</button>
+    </div>
+    <div class="status" id="likesStatus" role="status"></div>
+    <div class="row">
+      <button class="pill" id="sendNow" type="button">Send now</button>
+      <button class="pill" id="forgetToken" type="button">Disconnect this device</button>
+      <button class="pill" value="close" style="margin-left:auto">Done</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>

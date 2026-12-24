@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T10:15:32+13:00",
+ "headline": "Rumba 3.0 adds procedural character rigging and an Unreal live link, VFX studios show Mosquito Bowl crowds and Kung Fu simulations, and uni's ZENTO Signature gets reviewed.",
+ "writer": "claude-sonnet-5-5",
+ "sources_ok": 30,
+ "sources_total": 40,
+ "source_errors": {
+  "r/ObsidianMD": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/fountainpens": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/stationery": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/Hobonichi": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/midori": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/journaling": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/bulletjournal": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/vfx": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/Houdini": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/GraphicsProgramming": "TooManyRedirects: Exceeded 30 redirects."
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "8cb9a77cfbdd",
+   "topic": "pipeline",
+   "source": "CG Channel",
+   "title": "Rumba 3.0 adds modular procedural rigging and Unreal Engine live link",
+   "url": "https://www.cgchannel.com/2026/12/mercenaries-engineering-adds-character-rigging-to-rumba-3-0/",
+   "summary": "Mercenaries Engineering's Maya-compatible animation tool gains a procedural rigging framework, so character setup can now happen inside Rumba. The live link to Unreal Engine could ease handoffs between animation and real-time review.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "ebd585a0b878",
+   "topic": "pipeline",
+   "source": "CG Channel",
+   "title": "Gnomon Workshop masterclass teaches grooming and feathers in Houdini",
+   "url": "https://www.cgchannel.com/2026/12/tutorial-grooming-feathers-in-houdini/",
+   "summary": "A Houdini tutorial on creature-effects techniques, covering grooming and feather setups. Useful for anyone building procedural fur or feather systems that have to hold up in production rendering.",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "2f0e299eaa50",
+   "topic": "pipeline",
+   "source": "CG Channel",
+   "title": "tyFlow 2.5 introduces GPU-accelerated Impact rigid body destruction engine",
+   "url": "https://www.cgchannel.com/2026/12/tyflow-2-5-gives-the-multiphysics-plugin-a-new-destruction-engine/",
+   "summary": "The 3ds Max multiphysics plugin replaces its PhysX-based rigid body solver with a GPU engine claimed to run up to 100x faster. That could change how large destruction sims are iterated.",
+   "date": "2026-12-21"
+  },
+  {
+   "id": "7864028e7c2c",
+   "topic": "pipeline",
+   "source": "CG Channel",
+   "title": "Uniform 2.0 iPad sculpting and texturing app goes completely free",
+   "url": "https://www.cgchannel.com/2026/12/get-ipad-modeling-sculpting-and-texturing-app-uniform-2-0-for-free/",
+   "summary": "The all-in-one modeling, sculpting and texturing app for iPad and iPhone is now free, including for commercial use. Handy for quick asset and concept work away from the desktop.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "10125ceff893",
+   "topic": "vfx",
+   "source": "CG Channel",
+   "title": "Fin VFX breaks down crowd simulations for Netflix's The Mosquito Bowl",
+   "url": "https://www.cgchannel.com/2026/12/see-how-fin-vfx-created-the-cg-crowds-for-the-mosquito-bowl/",
+   "summary": "The studio shows how it built CG crowds, environments and invisible effects for the WWII drama. It is a useful look at crowd work used in service of the story.",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "bcd8a67f08a7",
+   "topic": "vfx",
+   "source": "CG Channel",
+   "title": "Wwwind Studio shows CG environments and combat sims in Kung Fu breakdown",
+   "url": "https://www.cgchannel.com/2026/12/watch-wwwind-studios-amazing-vfx-breakdown-for-kung-fu/",
+   "summary": "A making-of video covers the large CG environments and heavy effects simulations for the Taiwanese martial arts comedy.",
+   "date": "2026-12-24"
+  },
+  {
+   "id": "4a8434db610d",
+   "topic": "vfx",
+   "source": "CG Channel",
+   "title": "Distillery VFX breaks down the destruction in Amazon's Carrie series",
+   "url": "https://www.cgchannel.com/2026/12/check-out-distillery-vfxs-breakdown-for-horror-series-carrie/",
+   "summary": "A breakdown video shows how the studio built the town-wrecking destruction sequences for Prime Video's adaptation of the Stephen King novel.",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "4b7d4dfcc846",
+   "topic": "vfx",
+   "source": "EVERYTHING IS CGI",
+   "title": "Video walks through making a Hollywood-style VFX breakdown reel for free",
+   "url": "https://www.youtube.com/watch?v=xR2WmkjpvvA",
+   "summary": "A short tutorial on assembling a polished VFX breakdown with free tools. It is a modest but practical guide to presenting shot work.",
+   "date": "2026-12-20",
+   "image": "thumbs/38397d3fa352382e.webp",
+   "kind": "video"
+  },
+  {
+   "id": "2c29feb12d5f",
+   "topic": "obsidian",
+   "source": "Chris Aing",
+   "title": "Video builds a shared Obsidian vault with manual setup and AI handoffs",
+   "url": "https://www.youtube.com/watch?v=Ejli8TfyMtg",
+   "summary": "Shows a hands-on method for structuring a vault so notes can be passed between you and AI assistants. It may suit anyone mixing LLM workflows into their knowledge base.",
+   "date": "2026-12-19",
+   "image": "thumbs/21e56342350203c4.webp",
+   "kind": "video"
+  },
+  {
+   "id": "d614145b1308",
+   "topic": "obsidian",
+   "source": "数码方便面 | Tech Ramen",
+   "title": "Guide connects Obsidian to AI agents through MCP for personal context",
+   "url": "https://www.youtube.com/watch?v=POal2VVU7EI",
+   "summary": "A walkthrough of using an Obsidian MCP setup to give AI agents access to your notes. It is a niche but current workflow for vault owners.",
+   "date": "2026-12-24",
+   "image": "thumbs/d1df4a0dae53d664.webp",
+   "kind": "video"
+  },
+  {
+   "id": "5b333107fad0",
+   "topic": "obsidian",
+   "source": "Noah Explains",
+   "title": "Tutorial shows how to sync an Obsidian vault with GitHub",
+   "url": "https://www.youtube.com/watch?v=O9AHotP6zz4",
+   "summary": "A step-by-step video for version-controlling and syncing a vault through Git. Practical for backups and history, though aimed at beginners.",
+   "date": "2026-12-22",
+   "image": "thumbs/85363e6a03928e0e.webp",
+   "kind": "video"
+  },
+  {
+   "id": "a78746346dc9",
+   "topic": "obsidian",
+   "source": "10-Minute IT Roadmap",
+   "title": "Beginner tutorial covers Obsidian notes, links, graph, Canvas and Bases",
+   "url": "https://www.youtube.com/watch?v=IWbOj8JF0H8",
+   "summary": "An introductory walkthrough of core features, including the newer Bases database view. It is mostly basics, but a fair tour for newcomers.",
+   "date": "2026-12-23",
+   "image": "thumbs/36b164678a6bdde2.webp",
+   "kind": "video"
+  },
+  {
+   "id": "0822b755e563",
+   "topic": "stationery",
+   "source": "ばたこのVLOG",
+   "title": "Hands-on review of the limited uni-ball ZENTO Signature and Standard models",
+   "url": "https://www.youtube.com/watch?v=0a9QfUx8UGk",
+   "summary": "A reviewer tries the new limited-edition ZENTO Signature and Standard pens from Mitsubishi Pencil, covering how they write and how the two versions differ.",
+   "date": "2026-12-23",
+   "image": "thumbs/709096da923eb81d.webp",
+   "kind": "video"
+  },
+  {
+   "id": "a361e25418e5",
+   "topic": "stationery",
+   "source": "万年筆 ぺんぎん堂 -Fountain Pen lover-",
+   "title": "Penguindo Awards name the best fountain pens bought in 2026",
+   "url": "https://www.youtube.com/watch?v=K94DWhZe8xs",
+   "summary": "A Japanese fountain-pen channel counts down its favourite purchases of the year. It is a good overview of what Japanese enthusiasts rated highly.",
+   "date": "2026-12-20",
+   "title_ja": "【ぺんぎん堂アワード決定】2026年に買って良かった・お迎えして良かった万年筆",
+   "image": "thumbs/a72869ac53d71437.webp",
+   "kind": "video"
+  },
+  {
+   "id": "1ed14b72bc49",
+   "topic": "stationery",
+   "source": "Hobonichi Techo Global",
+   "title": "Hobonichi team shares ideas for filling the \"My 100\" pages",
+   "url": "https://www.youtube.com/watch?v=LsBnLGFEJ28",
+   "summary": "Official Hobonichi staff show how they use the My 100 list pages in the Techo, with prompts and examples you can borrow for your own journal.",
+   "date": "2026-12-19",
+   "image": "thumbs/bc9238f29f371ef2.webp",
+   "kind": "video"
+  },
+  {
+   "id": "24b1a26abbad",
+   "topic": "stationery",
+   "source": "My Nomad Planner",
+   "title": "Flip through the best Hobonichi spreads of 2026",
+   "url": "https://www.youtube.com/watch?v=OiiPe47q7-E",
+   "summary": "A year-in-review of favourite Hobonichi layouts, showing real pages with composition and decoration ideas.",
+   "date": "2026-12-20",
+   "image": "thumbs/fbdaca496c5c0eff.webp",
+   "kind": "video"
+  },
+  {
+   "id": "3b5287091684",
+   "topic": "stationery",
+   "source": "しおりの手帳time",
+   "title": "Unboxing Pilot's limited Lightive colour \"Hibana\" fountain pen",
+   "url": "https://www.youtube.com/watch?v=Bt38WmdCX3M",
+   "summary": "A Japanese enthusiast opens the limited-edition spark-coloured Pilot Lightive and shows first impressions of the pen.",
+   "date": "2026-12-18",
+   "title_ja": "【忘年筆】 PILOT ライティブ限定色「火花」を購入しました｜万年筆開封",
+   "image": "thumbs/0b3c0e1d5de6a4bc.webp",
+   "kind": "video"
+  },
+  {
+   "id": "fd3be5263050",
+   "topic": "stationery",
+   "source": "James Burke",
+   "title": "Halfway through a five-year Hobonichi: flip-through and chat",
+   "url": "https://www.youtube.com/watch?v=V4gk0PJaUWA",
+   "summary": "A look at a five-year Techo mid-way through, showing how the same dates evolve across years and how the journaling habit has held up.",
+   "date": "2026-12-19",
+   "image": "thumbs/3b3a733c41b2d6ef.webp",
+   "kind": "video"
+  },
+  {
+   "id": "51adecb7c5cc",
+   "topic": "stationery",
+   "source": "まいぺーすjournal. | -手帳と文具の話-",
+   "title": "Using a regular-size Traveler's Notebook for reflection",
+   "url": "https://www.youtube.com/watch?v=CGo3K9EiykQ",
+   "summary": "A Japanese creator explains how they use a Traveler's Notebook for regular self-reflection, with page examples and a setup you could copy.",
+   "date": "2026-12-23",
+   "title_ja": "【トラベラーズノート】振り返りの使い方 | レギュラーサイズ #26",
+   "image": "thumbs/3f55dc3d5be086f1.webp",
+   "kind": "video"
+  },
+  {
+   "id": "9c129593af75",
+   "topic": "stationery",
+   "source": "Charlotte Niamh",
+   "title": "Cosy journaling session in a Hobonichi Weeks and Day-Free",
+   "url": "https://www.youtube.com/watch?v=wVH_HMOqhMs",
+   "summary": "A relaxed, real-time session showing how a Weeks and a Day-Free planner are filled in together, with layout and decoration ideas.",
+   "date": "2026-12-20",
+   "image": "thumbs/712e89ea2e84459c.webp",
+   "kind": "video"
+  },
+  {
+   "id": "8dcdaaeb06ea",
+   "topic": "stationery",
+   "source": "The Well-Appointed Desk",
+   "title": "Well-Appointed Desk wraps up favourites from the 2026 Diamine Inkvent calendar",
+   "url": "https://www.wellappointeddesk.com/2026/12/inkmas-day-12-my-favorite-inks-from-the-diamine-inkvent-2026-burgundy-edition/",
+   "summary": "A look back at the 25 inks in this year's Diamine advent calendar and which ones stood out. It is a non-Japanese product, but a useful overview for ink fans.",
+   "date": "2026-12-24",
+   "image": "thumbs/5d620c13048ef649.webp",
+   "extra": true
+  },
+  {
+   "id": "b96025530edb",
+   "topic": "stationery",
+   "source": "菅未里の文具部屋 ",
+   "title": "Japanese-brand luxury writing instruments showcased in a stationery roundup",
+   "url": "https://www.youtube.com/watch?v=eG_TYHc0sbw",
+   "summary": "A stationery enthusiast presents high-end writing instruments from Japanese makers, aimed at gift ideas and premium picks.",
+   "date": "2026-12-19",
+   "image": "thumbs/36bd20ff026020eb.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "8908e11d7c3f",
+   "topic": "stationery",
+   "source": "かんぬと生活と手帳",
+   "title": "Setting up Hobonichi Weeks and a Rollbahn for 2027",
+   "url": "https://www.youtube.com/watch?v=QxF1PYyUAAk",
+   "summary": "A Japanese planner session preparing the new year's Hobonichi Weeks and Rollbahn notebook, with setup ideas for pages.",
+   "date": "2026-12-19",
+   "title_ja": "【手帳タイム】ほぼ日weeks、ロルバーンの2027年のセットアップをする日〜前編〜",
+   "image": "thumbs/b19e5efa64c885aa.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "70992b02929b",
+   "topic": "stationery",
+   "source": "Saki",
+   "title": "Hobonichi Cousin planner time, plus planners given up on in 2026",
+   "url": "https://www.youtube.com/watch?v=8lFlLbWTafA",
+   "summary": "A Japanese journaler shows her Cousin setup and reflects on which planners didn't stick this year, a candid look at what works.",
+   "date": "2026-12-24",
+   "title_ja": "【ほぼ日カズン】手帳タイムと2026年に挫折した手帳たちを紹介",
+   "image": "thumbs/145a585aa53b5f42.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "0efa7d87f499",
+   "topic": "stationery",
+   "source": "Platinum",
+   "title": "Platinum announces the fourth episode of its letter-writing documentary",
+   "url": "https://www.platinum-pen.co.jp/news/13670/",
+   "summary": "A TV documentary series about handwritten letters between a hometown benefactor and a former resident airs its fourth episode on 27 December.",
+   "title_ja": "TSKさんいん中央テレビ制作のドキュメンタリー番組「越境エコレター」第4回目放送日をお知らせします。",
+   "image": "thumbs/7199c231389d6942.webp",
+   "extra": true
+  },
+  {
+   "id": "46aed2a1252d",
+   "topic": "stationery",
+   "source": "Weylie Hoang",
+   "title": "Popular video encourages starting a journaling habit for 2027",
+   "url": "https://www.youtube.com/watch?v=WApQFz41XLw",
+   "summary": "A widely watched video pitching the case for beginning a journal in the new year, with general starter advice.",
+   "date": "2026-12-21",
+   "image": "thumbs/87a3658de140c40c.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "2053ea2e2a92",
+   "topic": "stationery",
+   "source": "The Well-Appointed Desk",
+   "title": "Tono & Lims x INKfinity Moonlight & Jellyfish ink review",
+   "url": "https://www.wellappointeddesk.com/2026/12/inkmas-day-7-tono-lims-x-inkfinity-moonlight-jellyfish/",
+   "summary": "A swatch and review of a moody indigo-violet ink with a pink sheen. It is not a Japanese ink, but it is a well-photographed review.",
+   "date": "2026-12-17",
+   "image": "thumbs/7d3e8eb930885f9e.webp",
+   "extra": true
+  }
+ ]
+}
