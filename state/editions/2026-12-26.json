@@ -1,0 +1,181 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T10:17:12+13:00",
+ "headline": "Dune: Part Three's LED-wall battle leads VFX, uni's new ZENTO inks headline stationery, and a Houdini Copernicus primer tops pipeline.",
+ "writer": "claude-sonnet-5-5",
+ "sources_ok": 30,
+ "sources_total": 40,
+ "source_errors": {
+  "r/ObsidianMD": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/fountainpens": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/stationery": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/Hobonichi": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/midori": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/journaling": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/bulletjournal": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/vfx": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/Houdini": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/GraphicsProgramming": "TooManyRedirects: Exceeded 30 redirects."
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "1e10e830c723",
+   "topic": "obsidian",
+   "source": "Mike Schmitz",
+   "title": "Mike Schmitz sorts Obsidian users into seven note-taker types in 'Wrapped' video",
+   "url": "https://www.youtube.com/watch?v=1iuR1mt0HtY",
+   "summary": "A year-end, Spotify-Wrapped-style video from a well-known Obsidian educator. It's a light way to see which workflows and habits you share with other vault users.",
+   "date": "2026-12-25",
+   "image": "thumbs/6077fccd501c7665.webp",
+   "kind": "video"
+  },
+  {
+   "id": "599e0e2d4732",
+   "topic": "obsidian",
+   "source": "Rayan Tech",
+   "title": "Two ways to connect Claude to your Obsidian vault",
+   "url": "https://www.youtube.com/watch?v=cKh2hE4X33U",
+   "summary": "A short walkthrough of two methods for linking Claude to a vault. It's useful if you want AI search or drafting over your notes, though it's a small channel and a basic overview.",
+   "date": "2026-12-25",
+   "image": "thumbs/b0ee68e108c761e3.webp",
+   "kind": "video"
+  },
+  {
+   "id": "ae904a32b5de",
+   "topic": "stationery",
+   "source": "コミュニケーションカフェ〜自分と仲良くなる手帳時間〜",
+   "title": "uni ZENTO gets new Brown-Black and Blue-Black inks, compared side by side",
+   "url": "https://www.youtube.com/watch?v=i_JEpc-yGx0",
+   "summary": "A video compares the two new ink colours for Mitsubishi Pencil's uniball ZENTO gel pen. It's a good look at how the new shades differ in everyday writing.",
+   "date": "2026-12-20",
+   "image": "thumbs/f11402a2e46ea797.webp",
+   "kind": "video"
+  },
+  {
+   "id": "9da9140df4a5",
+   "topic": "stationery",
+   "source": "mamichi / まみち",
+   "title": "A full year of Hobonichi Weeks pages, flipped through",
+   "url": "https://www.youtube.com/watch?v=FxUpBHcu3cg",
+   "summary": "A user shows every page of her Hobonichi Weeks, mixing child-care logs, journaling and reading notes. Real spreads give layout ideas for splitting one planner across several purposes.",
+   "date": "2026-12-25",
+   "title_ja": "私が使ったほぼ日weeks全部見せます📗｜育児記録・ジャーナリング・読書ノート｜手帳の中身",
+   "image": "thumbs/3499819e64632037.webp",
+   "kind": "video"
+  },
+  {
+   "id": "b8d014e2563d",
+   "topic": "stationery",
+   "source": "Orisa Channel",
+   "title": "Making the most of a Traveler's Notebook Passport size with refill combinations",
+   "url": "https://www.youtube.com/watch?v=yM1A3TwMPIw",
+   "summary": "A walkthrough of which refills work together in the small Passport-size Traveler's Notebook and how the owner uses it. Practical setup ideas for a compact journal.",
+   "date": "2026-12-25",
+   "image": "thumbs/744e65b11371639d.webp",
+   "kind": "video"
+  },
+  {
+   "id": "59983678386f",
+   "topic": "stationery",
+   "source": "My Little Journal",
+   "title": "One journaler's 2027 notebook ecosystem for memory keeping",
+   "url": "https://www.youtube.com/watch?v=-JuFTe--qgs",
+   "summary": "She explains how each notebook in her 2027 lineup has a distinct job, from memory keeping to daily journaling. It's a useful model for dividing roles between notebooks.",
+   "date": "2026-12-20",
+   "image": "thumbs/97820871785c79ae.webp",
+   "kind": "video"
+  },
+  {
+   "id": "e9baf867027a",
+   "topic": "stationery",
+   "source": "Linny Taylor",
+   "title": "How many planners are enough? A 2027 Hobonichi ecosystem breakdown",
+   "url": "https://www.youtube.com/watch?v=4OiskKG8rNE",
+   "summary": "Linny Taylor shows how she combines Hobonichi products and gives each one its own purpose. It's a setup-focused look at keeping a multi-planner system manageable.",
+   "date": "2026-12-19",
+   "image": "thumbs/7e445cf44aefed1b.webp",
+   "kind": "video"
+  },
+  {
+   "id": "0520f51cd9a0",
+   "topic": "stationery",
+   "source": "montaと手帳",
+   "title": "Store manager picks this year's 'reward' fountain pen",
+   "url": "https://www.youtube.com/watch?v=SNDtBgQ2rB4",
+   "summary": "A Japanese stationery-store channel names its manager's choice of fountain pen to treat yourself with this year. A quick look at what a Japanese pen specialist recommends.",
+   "date": "2026-12-18",
+   "image": "thumbs/16feb98b85543322.webp",
+   "kind": "video"
+  },
+  {
+   "id": "6a454cabb8af",
+   "topic": "vfx",
+   "source": "Variety",
+   "title": "Dune: Part Three's cinematographer shot a battle scene against huge LED screens",
+   "url": "https://www.youtube.com/watch?v=Z4taUYjKjbs",
+   "summary": "Linus Sandgren explains how LED walls were used for a battle sequence. It shows how virtual-production lighting and on-set imagery affect the VFX pipeline's starting point.",
+   "date": "2026-12-21",
+   "image": "thumbs/4420890ad46e0447.webp",
+   "kind": "video"
+  },
+  {
+   "id": "94573fb9b48c",
+   "topic": "vfx",
+   "source": "Framestore",
+   "title": "Framestore releases its 2026 VFX showreel",
+   "url": "https://www.youtube.com/watch?v=9XoK_UcCxO4",
+   "summary": "The studio's yearly reel collects its latest film and series work. It's a quick survey of what a major facility delivered this year.",
+   "date": "2026-12-18",
+   "image": "thumbs/d7cb1ec5a4793345.webp",
+   "kind": "video"
+  },
+  {
+   "id": "6a951a005e26",
+   "topic": "vfx",
+   "source": "Movie VFX",
+   "title": "Future Associate shows the VFX behind 'The Mongoose'",
+   "url": "https://www.youtube.com/watch?v=XC8-kkINGx4",
+   "summary": "A shot breakdown from a smaller studio, showing how the film's effects were built up layer by layer. It's a modest but useful look at a lean production's methods.",
+   "date": "2026-12-25",
+   "image": "thumbs/f64a7684e4ee5d89.webp",
+   "kind": "video"
+  },
+  {
+   "id": "1fe31ea0f45d",
+   "topic": "vfx",
+   "source": "ImPenguin",
+   "title": "Indie artist breaks down how he builds backrooms-style VFX",
+   "url": "https://www.youtube.com/watch?v=00Gz0KqwIiM",
+   "summary": "A solo creator walks through the steps behind his backrooms footage. It's a small-scale example of how much one person can do with compositing and 3D.",
+   "date": "2026-12-20",
+   "image": "thumbs/14401fb7e459a829.webp",
+   "kind": "video"
+  },
+  {
+   "id": "50f468e8f8a0",
+   "topic": "pipeline",
+   "source": "IndyZone チャンネル",
+   "title": "Houdini Copernicus primer: from image processing to texture creation",
+   "url": "https://www.youtube.com/watch?v=rjI94cueZl4",
+   "summary": "A beginner-friendly tutorial on Houdini's Copernicus image-processing network, taking it from basic operations through to finished textures. A good way to see how Houdini now handles 2D and texture work.",
+   "date": "2026-12-19",
+   "image": "thumbs/0c7ed444d9b48816.webp",
+   "kind": "video"
+  },
+  {
+   "id": "5cd570e86f65",
+   "topic": "pipeline",
+   "source": "Alexander Korotkin",
+   "title": "Part 1 of a series on optimizing Houdini performance",
+   "url": "https://www.youtube.com/watch?v=e-Wji8vJp-U",
+   "summary": "The first video in a series about making Houdini scenes run faster. Performance tuning matters for heavy production setups, though this is an early instalment from a small channel.",
+   "date": "2026-12-25",
+   "image": "thumbs/e13b7b33dff87716.webp",
+   "kind": "video"
+  }
+ ]
+}
