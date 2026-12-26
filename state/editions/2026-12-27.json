@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T09:05:34+13:00",
+ "headline": "Obsidian publishes its first State of Obsidian survey, Mitsubishi Pencil's record sales get explained, and John Knoll joins Corridor Crew to discuss ILM's work.",
+ "writer": "claude-sonnet-5-5",
+ "sources_ok": 30,
+ "sources_total": 40,
+ "source_errors": {
+  "r/ObsidianMD": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/fountainpens": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/stationery": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/Hobonichi": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/midori": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/journaling": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/bulletjournal": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/vfx": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/Houdini": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/GraphicsProgramming": "TooManyRedirects: Exceeded 30 redirects."
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "29a1d8b9b378",
+   "topic": "obsidian",
+   "source": "Obsidian blog",
+   "title": "Obsidian publishes first State of Obsidian survey with 3,785 respondents",
+   "url": "https://obsidian.md/blog/state-of-obsidian-2026/",
+   "summary": "The company shares results from its first community survey, covering over 272,000 data points on how people use Obsidian in 2026. It's a useful look at which features, plugins and workflows are most common.",
+   "image": "thumbs/04a8667de7a893e6.webp"
+  },
+  {
+   "id": "9a9f18e854f2",
+   "topic": "obsidian",
+   "source": "Mike Schmitz",
+   "title": "Mike Schmitz walks through a year-end review in Obsidian with a free plugin",
+   "url": "https://www.youtube.com/watch?v=cYL9HUiAglc",
+   "summary": "A tutorial on running a yearly review inside your vault using a free plugin. It's a practical template for turning a year of notes into a reflection.",
+   "date": "2026-12-26",
+   "image": "thumbs/232288a08107008d.webp",
+   "kind": "video"
+  },
+  {
+   "id": "f2286bacd59b",
+   "topic": "obsidian",
+   "source": "Linking Your Thinking",
+   "title": "Nick Milo's 20-minute method for planning the year 2027",
+   "url": "https://www.youtube.com/watch?v=e3DavWHqM5Q",
+   "summary": "Linking Your Thinking outlines a quick yearly planning session built around a linear calendar. It's partly promotional but has ideas for a planning setup that works in any notes app.",
+   "date": "2026-12-26",
+   "image": "thumbs/63d091fde42e4a17.webp",
+   "kind": "video"
+  },
+  {
+   "id": "6f4b7b3fb161",
+   "topic": "stationery",
+   "source": "大人になってからの文具たいむ",
+   "title": "Uni-ball ZENTO blue-black ink compared with Signo and fountain pen inks",
+   "url": "https://www.youtube.com/watch?v=zSpXqo_0_cQ",
+   "summary": "A detailed side-by-side of the ZENTO's blue-black against Signo gel ink and several fountain pen inks. It shows how the colour and shading differ across these Japanese options.",
+   "date": "2026-12-21",
+   "title_ja": "ユニボールZENTOのブルーブラックインクを徹底比較 シグノや万年筆インクなどと比べてみた",
+   "image": "thumbs/b8ecbe6e864aece9.webp",
+   "kind": "video"
+  },
+  {
+   "id": "8847393184c0",
+   "topic": "stationery",
+   "source": "まるっと世界情勢",
+   "title": "Why Mitsubishi Pencil is posting record sales while barely selling pencils",
+   "url": "https://www.youtube.com/watch?v=55OXC74JdOE",
+   "summary": "An analysis of how the maker of uni products reached record revenue even though pencils are no longer its core business. It's a look at how a Japanese stationery giant adapted.",
+   "date": "2026-12-20",
+   "image": "thumbs/e4f14ea716a50d29.webp",
+   "kind": "video"
+  },
+  {
+   "id": "7c210bf2d157",
+   "topic": "stationery",
+   "source": "julia here.",
+   "title": "A fountain pen ink set that follows the colour wheel exactly, ROYGBIV style",
+   "url": "https://www.youtube.com/watch?v=cQNO-5AzYnI",
+   "summary": "A video showing a set of fountain pen inks that match the rainbow order closely, with swatches and writing samples. It's useful for colour-minded writers choosing inks.",
+   "date": "2026-12-20",
+   "title_ja": "まさに「色相環」通りの万年筆インク · ROYGBIV",
+   "image": "thumbs/b56eef789f4bcd57.webp",
+   "kind": "video"
+  },
+  {
+   "id": "3f5aacde3d10",
+   "topic": "stationery",
+   "source": "たろこの手帳部屋",
+   "title": "Setting up a Hobonichi Techo for 2027, page by page",
+   "url": "https://www.youtube.com/watch?v=X-pSwIf-U8Q",
+   "summary": "A walkthrough of how one user has prepared their 2027 Hobonichi, showing the real pages and layout choices. It's good for ideas on organising the year before it begins.",
+   "date": "2026-12-26",
+   "title_ja": "【ほぼ日手帳】2027年の使い方！セットアップした中身をご紹介します♡",
+   "image": "thumbs/c9e5c625e6fa9b29.webp",
+   "kind": "video"
+  },
+  {
+   "id": "57d54515cb0b",
+   "topic": "stationery",
+   "source": "einaの趣味ログ",
+   "title": "Decorating a 2027 Hobonichi Techo Original with stickers and extras",
+   "url": "https://www.youtube.com/watch?v=asYgyqKvfvk",
+   "summary": "A creator decorates next year's Hobonichi Original and shows each step. It's a practical example of how to make a diary your own.",
+   "date": "2026-12-25",
+   "image": "thumbs/d7dce6a503f7779f.webp",
+   "kind": "video"
+  },
+  {
+   "id": "41bede272612",
+   "topic": "stationery",
+   "source": "みーたん",
+   "title": "A December monthly spread in Hobonichi Weeks, decorated with holiday stickers",
+   "url": "https://www.youtube.com/watch?v=2d3tOmPawL4",
+   "summary": "A flip-through of a festive monthly layout in the Weeks format, with sticker placement ideas. It shows how to keep a seasonal page tidy in a slim planner.",
+   "date": "2026-12-25",
+   "image": "thumbs/9f5197449155131a.webp",
+   "kind": "video"
+  },
+  {
+   "id": "415321215566",
+   "topic": "vfx",
+   "source": "Corridor Crew",
+   "title": "ILM's John Knoll reviews good and bad CG with Corridor Crew",
+   "url": "https://www.youtube.com/watch?v=VoIVp4BVZuI",
+   "summary": "ILM's chief creative officer joins the crew to react to VFX clips and discuss his career on major films. It's a chance to hear a veteran supervisor explain what makes CG work.",
+   "date": "2026-12-26",
+   "image": "thumbs/72e1289df8c8ab7c.webp",
+   "kind": "video"
+  },
+  {
+   "id": "cf95ea63d804",
+   "topic": "vfx",
+   "source": "ROMTHIRTY VFX and The Warp Zone",
+   "title": "Warframe VFX breakdown follows motion capture through to final composite",
+   "url": "https://www.youtube.com/watch?v=jcL75z8nevo",
+   "summary": "A breakdown showing how a Warframe sequence goes from mocap to its finished composite. It shows how a game-cinematic pipeline handles the same stages as film work.",
+   "date": "2026-12-25",
+   "image": "thumbs/aaf04ea785cc1100.webp",
+   "kind": "video"
+  }
+ ]
+}
