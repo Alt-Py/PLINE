@@ -1,0 +1,170 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T09:36:43+13:00",
+ "headline": "Quiet holiday edition: Hobonichi's million-copy milestone gets a TV feature, Mike Schmitz ships an Obsidian theme, and Fx Guru shares a Houdini fire setup.",
+ "writer": "claude-sonnet-5-5",
+ "sources_ok": 30,
+ "sources_total": 40,
+ "source_errors": {
+  "r/ObsidianMD": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/fountainpens": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/stationery": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/Hobonichi": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/midori": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/journaling": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/bulletjournal": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/vfx": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/Houdini": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/GraphicsProgramming": "TooManyRedirects: Exceeded 30 redirects."
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "eff97854f1c6",
+   "topic": "obsidian",
+   "source": "Mike Schmitz",
+   "title": "Mike Schmitz introduces his new Obsidian theme and explains why he built it",
+   "url": "https://www.youtube.com/watch?v=rI8xIaBMLFo",
+   "summary": "Schmitz walks through a fresh theme he designed for his own vault and the reasoning behind its choices. It is useful for anyone tuning Obsidian's look for long reading and writing sessions.",
+   "date": "2026-12-27",
+   "image": "thumbs/89921d1c4aaba913.webp",
+   "kind": "video"
+  },
+  {
+   "id": "76a32cfaefe4",
+   "topic": "obsidian",
+   "source": "Playbook",
+   "title": "Task management in Obsidian, from a simple setup to an advanced one",
+   "url": "https://www.youtube.com/watch?v=7t0bS3wVG8g",
+   "summary": "A walkthrough of two task-tracking setups in Obsidian, a minimal one and a more elaborate one. Handy if you want to run project to-dos inside your notes vault.",
+   "date": "2026-12-23",
+   "image": "thumbs/cdef0893c243cc43.webp",
+   "kind": "video"
+  },
+  {
+   "id": "d0ec1df723ca",
+   "topic": "pipeline",
+   "source": "Fx Guru",
+   "title": "Fx Guru builds a cinematic burning pile in Houdini, project files included",
+   "url": "https://www.youtube.com/watch?v=mfYRaWgJQas",
+   "summary": "A Houdini tutorial on creating a large fire effect, with downloadable scenes. The project files let you inspect the pyro setup and adapt it for your own shots.",
+   "date": "2026-12-27",
+   "image": "thumbs/2cc4cf49c6444322.webp",
+   "kind": "video"
+  },
+  {
+   "id": "8e0794766243",
+   "topic": "vfx",
+   "source": "Le Lu",
+   "title": "Poison Vines VFX breakdown shows how the creeping plant effect was made",
+   "url": "https://www.youtube.com/watch?v=jXHFr44_UNA",
+   "summary": "A short artist breakdown of a vine-growth shot, showing how the effect was built up layer by layer. A good reference for procedural growth work.",
+   "date": "2026-12-27",
+   "image": "thumbs/ca07c681316047a5.webp",
+   "kind": "video"
+  },
+  {
+   "id": "a9dac2e0f1c2",
+   "topic": "stationery",
+   "source": "テレ東BIZ ダイジェスト",
+   "title": "Japanese TV profiles the Hobonichi Techo after it passes one million copies",
+   "url": "https://www.youtube.com/watch?v=MWHilPLWcyQ",
+   "summary": "A Cambrian Palace segment looks at why a paper planner keeps growing in the smartphone era. It covers the business and the culture around one of Japan's best-known stationery products.",
+   "date": "2026-12-25",
+   "title_ja": "スマホ時代に「ほぼ日手帳」が100万部突破！なぜ紙の手帳が愛されるのか？【カンブリア宮殿】",
+   "image": "thumbs/63eae448ecf3952a.webp",
+   "kind": "video"
+  },
+  {
+   "id": "788d6b6b89c7",
+   "topic": "stationery",
+   "source": "千秋ちゃんねる",
+   "title": "Full tour of a Hobonichi setup alongside ten Rollbahn notebooks",
+   "url": "https://www.youtube.com/watch?v=QMVf9hq4Quk",
+   "summary": "Chiaki shows how she sets up her Hobonichi and assigns a different job to each of her Rollbahn notebooks. It is a good look at a real multi-notebook system.",
+   "date": "2026-12-25",
+   "title_ja": "【手帳】ほぼ日手帳セットアップとロルバーン10冊使い全容。みんな引かない？独自のこだわり。家族も誰も知らない千秋の一人時間。千秋文具女子31",
+   "image": "thumbs/cd44d05636bff17d.webp",
+   "kind": "video"
+  },
+  {
+   "id": "45a4368b010b",
+   "topic": "stationery",
+   "source": "Martina Calvi",
+   "title": "A travel journal method designed to keep you writing consistently",
+   "url": "https://www.youtube.com/watch?v=HOg0uaFbhO8",
+   "summary": "Martina Calvi shares the routine and page habits she uses to keep a travel journal going. The tips apply to any notebook, including a Traveler's Notebook.",
+   "date": "2026-12-22",
+   "image": "thumbs/b2bc5d1c68e6c2c1.webp",
+   "kind": "video"
+  },
+  {
+   "id": "fd273ce95b93",
+   "topic": "stationery",
+   "source": "和雑貨屋つらら庵",
+   "title": "Pen and watercolour journaling: drawing memories like a scrapbook",
+   "url": "https://www.youtube.com/watch?v=HKM6F278I2o",
+   "summary": "A Japanese creator shows pen-and-watercolour spreads that read like scrapbook pages. It offers layout and mood ideas for illustrated journals.",
+   "date": "2026-12-22",
+   "image": "thumbs/af1e419b495bfa1c.webp",
+   "kind": "video"
+  },
+  {
+   "id": "a52723c139ed",
+   "topic": "stationery",
+   "source": "troy-nicole",
+   "title": "A late-night daily journaling walkthrough, page by page",
+   "url": "https://www.youtube.com/watch?v=G3iNStNWt1A",
+   "summary": "A real-time look at one person's nightly journaling routine and how the pages come together. It is useful for building a sustainable daily habit.",
+   "date": "2026-12-20",
+   "image": "thumbs/dad731189010bf08.webp",
+   "kind": "video"
+  },
+  {
+   "id": "5551d65fa2d8",
+   "topic": "stationery",
+   "source": "NISUFILM",
+   "title": "Setting up new journals and a sketchbook for the new year",
+   "url": "https://www.youtube.com/watch?v=QY3MSWjvd6s",
+   "summary": "A creator prepares fresh notebooks and a sketchbook for 2027, showing the first-page setups and layouts. Handy for starting-a-new-book inspiration.",
+   "date": "2026-12-20",
+   "image": "thumbs/21e439570aeb23ad.webp",
+   "kind": "video"
+  },
+  {
+   "id": "3744a6065a91",
+   "topic": "stationery",
+   "source": "Toronto Journal Club",
+   "title": "A newcomer plans a 2027 journaling system around the Hobonichi",
+   "url": "https://www.youtube.com/watch?v=W9989Kf8fEE",
+   "summary": "A first-time Hobonichi user works out how to set up the planner for the coming year. It shows the thinking behind choosing layouts and sections.",
+   "date": "2026-12-27",
+   "image": "thumbs/7fbd544d5146e670.webp",
+   "kind": "video"
+  },
+  {
+   "id": "1054a48d5398",
+   "topic": "stationery",
+   "source": "AOI note",
+   "title": "Planner time with a Hobonichi Mini, back to the small format",
+   "url": "https://www.youtube.com/watch?v=Io7HO1f6p4c",
+   "summary": "A Japanese vlogger returns to her Hobonichi Mini and shows how she writes in it during a planner session.",
+   "date": "2026-12-26",
+   "image": "thumbs/d32217f9ae8d01ad.webp",
+   "kind": "video"
+  },
+  {
+   "id": "ef72dab96a8f",
+   "topic": "stationery",
+   "source": "The Well-Appointed Desk",
+   "title": "Year-end stationery round-up includes an interview with Kakimori's founder",
+   "url": "https://www.wellappointeddesk.com/2026/12/link-love-rounding-it-up/",
+   "summary": "The Well-Appointed Desk's weekly links feature an interview with Kakimori's founder and several 2026 best-of lists. It is a decent way to catch up on the year in Japanese-leaning stationery.",
+   "date": "2026-12-23",
+   "extra": true
+  }
+ ]
+}
