@@ -1,0 +1,303 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T11:11:43+13:00",
+ "headline": "27 stories from 10 sources.",
+ "writer": null,
+ "sources_ok": 29,
+ "sources_total": 40,
+ "source_errors": {
+  "r/ObsidianMD": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/fountainpens": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/stationery": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/Hobonichi": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/midori": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/journaling": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/bulletjournal": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/vfx": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/Houdini": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/GraphicsProgramming": "TooManyRedirects: Exceeded 30 redirects.",
+  "YouTube · 万年筆": "no stories found"
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "fa35dc9923b2",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "A graphic opening (in VHS)",
+   "url": "https://beforesandafters.com/2026/12/29/a-graphic-opening-in-vhs/",
+   "summary": "How Backrooms’ opening sequence was made in CG, the virtual production side, and how it was given the VCR treatment. The post A graphic opening (in VHS) appeared first on befores & afters .",
+   "date": "2026-12-29",
+   "image": "thumbs/dd4ee4cc825daf96.webp"
+  },
+  {
+   "id": "67e13ca4c962",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "On The Set Pic: ‘Ahsoka’, season 2.",
+   "url": "https://beforesandafters.com/2026/12/27/on-the-set-pic-ahsoka-season-2/",
+   "summary": "Hayden Christensen (Anakin Skywalker), Dave Filoni (filmmaker), and Rosario Dawson (Ahsoka Tano) in Star Wars: Ahsoka, season 2. The post On The Set Pic: ‘Ahsoka’, season 2. appeared first on befores & afters .",
+   "date": "2026-12-26",
+   "image": "thumbs/7886fcc4e861060b.webp"
+  },
+  {
+   "id": "34833c88a5d4",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Sony’s AI-nime Takedown; 2027 Series Preview; Christmas Box Office Blues",
+   "url": "https://www.cartoonbrew.com/newsletter/sonys-ai-nime-takedown-2027-series-preview-christmas-box-office-blues-271271.html",
+   "summary": "Welcome to our last newsletter of 2026, which starts with the kind of story that probably best sums up the year that was. Sony had to take down an unauthorized, … Continued",
+   "date": "2026-12-29",
+   "image": "thumbs/f91a219e17c139e5.webp"
+  },
+  {
+   "id": "6c04f32c9a9d",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Oscar Shortlist Interviews: Director Hisko Hulsing’s Favorite Shot From ‘Danse Macabre’ (EXCLUSIVE)",
+   "url": "https://www.cartoonbrew.com/awards/hisko-hulsing-favorite-shot-danse-macabre-271217.html",
+   "summary": "The Dutch filmmaker breaks down a haunting shot that combines oil painting, CG animation, and machine-learning-assisted texturing to capture the horrors of war.",
+   "date": "2026-12-29",
+   "image": "thumbs/7080be69deffad16.webp"
+  },
+  {
+   "id": "f401b008d7e2",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Cartoon Brew’s 10 Most Anticipated Animated Series Of (Hopefully) 2027",
+   "url": "https://www.cartoonbrew.com/series/most-anticipated-animated-series-2027-271212.html",
+   "summary": "From returning favorites to new projects from Aardman, Genndy Tartakovsky, and J.G. Quintel, here are 10 animated series we can't wait to see in 2027.",
+   "date": "2026-12-29",
+   "image": "thumbs/56eb98a5b28c2c5d.webp"
+  },
+  {
+   "id": "1be03a2621fb",
+   "topic": "vfx",
+   "source": "CG Channel",
+   "title": "Terragen 4.9 and Terragen Sky 2026.12 are out",
+   "url": "https://www.cgchannel.com/2026/12/planetside-software-releases-terragen-4-9-and-terragen-sky-2026-12/",
+   "summary": "Check out the new features in Planetside Software's landscape-generation tool for games and VFX, and its companion tool for CG skies.",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "6e924da6f5a6",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "A new VFX t-shirt is now available!",
+   "url": "https://beforesandafters.com/2026/12/24/a-new-vfx-t-shirt-is-now-available/",
+   "summary": "Get 'Gap in the freeway' now. The post A new VFX t-shirt is now available! appeared first on befores & afters .",
+   "date": "2026-12-24",
+   "image": "thumbs/b38d897a6fdeca87.webp"
+  },
+  {
+   "id": "705fdebdfb2d",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "The Lord of the Rings: The Rings of Power Season 3 – From the Balrog to the Forging of the One Ring",
+   "url": "https://www.artofvfx.com/the-lord-of-the-rings-the-rings-of-power-season-3-from-the-balrog-to-the-forging-of-the-one-ring/",
+   "summary": "Legendary creatures, rivers of molten lava and the forging of the One Ring take center stage in this spectacular VFX reel showcasing the work of ILM and DNEG on the third season of The Lord of the Rings: The Rings of Power. Through a series of impressive VFX…",
+   "date": "2026-12-29",
+   "image": "thumbs/90dad98dac3daa3c.webp"
+  },
+  {
+   "id": "d43cc10715d0",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "With ‘Fans’ Like These, Who Needs Enemies? Sony Takes Down ‘Demon Slayer’ AI Slop Knockoff",
+   "url": "https://www.cartoonbrew.com/artificial-intelligence/sony-demon-slayer-ai-fan-film-copyright-takedown-271222.html",
+   "summary": "Sony has had an AI-generated adaptation of the manga’s final arc removed from social media and YouTube, highlighting a troubling trend in anime \"fandom.\"",
+   "date": "2026-12-29",
+   "image": "thumbs/32161e9320c0402d.webp",
+   "extra": true
+  },
+  {
+   "id": "892f06fed23b",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "Ahsoka – Season 2",
+   "url": "https://www.artofvfx.com/ahsoka-season-2/",
+   "summary": "As Star Wars prepares to celebrate its 50th anniversary in 2027, this festive video takes us on a journey through a galaxy far, far away, offering a sneak peek at the highly anticipated return of Ahsoka. The new season continues the journey of Ahsoka Tano and…",
+   "date": "2026-12-28",
+   "image": "thumbs/0f33d5e4690248d3.webp",
+   "extra": true
+  },
+  {
+   "id": "a246c2762c9c",
+   "topic": "vfx",
+   "source": "CG Channel",
+   "title": "Watch Untold Studios’ making-of for ‘Christmas Done Just Right’",
+   "url": "https://www.cgchannel.com/2026/12/see-untold-studios-vfx-breakdown-for-christmas-made-just-right/",
+   "summary": "See a charming VFX breakdown of the Three Bears from the fairytale-themed Christmas ad for UK supermarket chain Morrisons.",
+   "date": "2026-12-25",
+   "extra": true
+  },
+  {
+   "id": "f4883172a460",
+   "topic": "vfx",
+   "source": "CG Channel",
+   "title": "Happy holidays to all CG Channel readers!",
+   "url": "https://www.cgchannel.com/2026/12/happy-holidays-to-all-cg-channel-readers-5/",
+   "summary": "Site updates may be less frequent than usual over the next week, but normal service will resume on Monday 4 January.",
+   "date": "2026-12-25",
+   "extra": true
+  },
+  {
+   "id": "3acff47d7522",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "Wishing You a Magical Holiday Season!",
+   "url": "https://www.artofvfx.com/wishing-you-a-magical-holiday-season/",
+   "summary": "What a year it has been! Once again, I have had the pleasure of sharing the stories behind some incredible visual effects work. A huge thank you to everyone who generously shared their time, knowledge and passion through my interviews, and to all of you who…",
+   "date": "2026-12-24",
+   "image": "thumbs/436c5f42fc72f9a6.webp",
+   "extra": true
+  },
+  {
+   "id": "ce279c09a028",
+   "topic": "vfx",
+   "source": "Art of VFX",
+   "title": "The Exorcist: Martyrs",
+   "url": "https://www.artofvfx.com/the-exorcist-martyrs/",
+   "summary": "A brutal murder, a haunting past, and a sinister connection between generations of serial killers. The first trailer for The Exorcist: Martyrs introduces Mike Flanagan’s new supernatural horror film. Evil resurfaces in the chilling new trailer for The…",
+   "date": "2026-12-23",
+   "image": "thumbs/c96b4ec2d42ffa51.webp",
+   "extra": true
+  },
+  {
+   "id": "8cdf36218df0",
+   "topic": "stationery",
+   "source": "Platinum",
+   "title": "年末年始休業のお知らせ | プラチナ万年筆",
+   "url": "https://www.platinum-pen.co.jp/news/13661/",
+   "summary": "当社は下記の期間、年末年始休業とさせていただきます。期間中は大変ご不便をおかけ致しますが、何卒ご了承くださいますようお願い申し上げます。＜休業期間＞12月29日 (火)～1月4日 (月)1月5日（火）より通常どおり営業い・・・",
+   "image": "thumbs/cc624308a7204cbc.webp"
+  },
+  {
+   "id": "4a5892a1c53c",
+   "topic": "stationery",
+   "source": "JetPens blog",
+   "title": "2026 JetPens Stationery Awards",
+   "url": "https://www.jetpens.com/blog/2026-JetPens-Stationery-Awards/pt/1050",
+   "summary": "Every year, we go through the thousands of products released at JetPens and think of superlatives that we can hand out to our favorites. Some of these awards are on the silly side, but we want to shine a spotlight on stationery everyone loved—and stationery…",
+   "date": "2026-12-29",
+   "image": "thumbs/6223379787f50ed5.webp"
+  },
+  {
+   "id": "7ee9ae81fe96",
+   "topic": "stationery",
+   "source": "The Pen Addict",
+   "title": "December Sponsor Spotlight",
+   "url": "https://www.penaddict.com/blog/2026/12/29/december-sponsor-spotlight",
+   "summary": "The Superior Labor Canvas Mission Case, via Dromgoole’s. Sponsor support is very important to me here at The Pen Addict. My sidebar advertisers put their faith in me to deliver good value for them month in and month out, and I want to shine the light on the…",
+   "date": "2026-12-29",
+   "image": "thumbs/2ad0c7fd36334138.webp"
+  },
+  {
+   "id": "5acd17a6b448",
+   "topic": "stationery",
+   "source": "The Pen Addict",
+   "title": "Midori 2027 MD Product Notebook Diary 1 Day 1 Page A6 Size Giveaway",
+   "url": "https://www.penaddict.com/blog/2026/12/29/midori-2027-md-product-notebook-diary-1-day-1-page-a6-size-giveaway",
+   "summary": "2027 is right around the corner, do you know where your planner is? If not, this Midori 2027 MD Product Notebook Diary might be the one. It features a one-page-per-day layout, with an hourly breakdown on the left side of each page, and open space for notes on…",
+   "date": "2026-12-29",
+   "image": "thumbs/140bc4127bf229d0.webp"
+  },
+  {
+   "id": "9419106586b0",
+   "topic": "stationery",
+   "source": "The Pen Addict",
+   "title": "Putting a bow on 2026 .. and getting ready for 2027!",
+   "url": "https://www.penaddict.com/blog/2026/12/28/putting-a-bow-on-2026-and-getting-ready-for-2027",
+   "summary": "Is storage on my mind for 2027? Another year is almost in the books, and with a very chill December almost behind me, I am anxious to get things cranked up again. I am back at it fully this week, and in preparation, I am getting my desk sorted out. I had to…",
+   "date": "2026-12-28",
+   "image": "thumbs/76c4b6903f3f00c9.webp"
+  },
+  {
+   "id": "f1d15a216b6c",
+   "topic": "stationery",
+   "source": "The Well-Appointed Desk",
+   "title": "Laura’s Top 10 Media of 2026",
+   "url": "https://www.wellappointeddesk.com/2026/12/lauras-top-10-media-of-2026/",
+   "summary": "I hope you’re all enjoying a quiet week between Christmas and New Year’s. I’m thinking back to the things my eyes and ears loved the most this year so I’ve gathered them together here. In no particular order: This Kingdom Will not Kill Me by Ilona Andrews:…",
+   "date": "2026-12-29",
+   "image": "thumbs/e3c25a5f22c00096.webp"
+  },
+  {
+   "id": "eb68445c5357",
+   "topic": "stationery",
+   "source": "The Well-Appointed Desk",
+   "title": "My Top 10 Books for 2026",
+   "url": "https://www.wellappointeddesk.com/2026/12/my-top-10-books-for-2026/",
+   "summary": "I read a lot of books this year. At the time I’m writing this, I have read (with my eyeballs and with my ears) about 150 books. I also DNFed another 16 or so which I won’t count in my final total of books read even though some I read more than half but there…",
+   "date": "2026-12-28",
+   "image": "thumbs/a43a45a97a33780f.webp"
+  },
+  {
+   "id": "a71f17305fb2",
+   "topic": "stationery",
+   "source": "The Well-Appointed Desk",
+   "title": "Happy Holidays End-of-Year Sale!",
+   "url": "https://www.wellappointeddesk.com/2026/12/happy-holidays-end-of-year-sale/",
+   "summary": "I want to thank you all for being a part of community. The pen and stationery community are the best people in the world. So let’s celebrate the holidays and the end of 2026 with an End-of-Year Sale. From now until Dec. 31, 2026 lots of great items are…",
+   "date": "2026-12-25",
+   "image": "thumbs/c2178d6cac22c0ff.webp"
+  },
+  {
+   "id": "7e3cc2ee43d3",
+   "topic": "stationery",
+   "source": "The Pen Addict",
+   "title": "Misfill, Xenomorph Cannoli Edition",
+   "url": "https://www.penaddict.com/blog/2026/12/27/misfill-xenomorph-cannoli-edition",
+   "summary": "Each week in Refill, the Pen Addict Members newsletter , I publish Ink Links as part of the additional content you receive for being a member. And each week, after 10 to 15 links, plus my added commentary on each, I'm left with many great items I want to…",
+   "date": "2026-12-27",
+   "image": "thumbs/c4cef539e1096315.webp",
+   "extra": true
+  },
+  {
+   "id": "18255817ab58",
+   "topic": "stationery",
+   "source": "kerry ♡ journaling gal",
+   "title": "my 2027 journal ecosystem ✿ hobonichi, traveler's company and midori",
+   "url": "https://www.youtube.com/watch?v=DBHliMlxc6c",
+   "summary": "hi friends! welcome to my 2027 journaling ecosystem video! let's start the new year with clear intentions and resolutions that help ... (3,354 views)",
+   "date": "2026-12-29",
+   "image": "thumbs/a2cec905ae573bf0.webp",
+   "kind": "video",
+   "extra": true
+  },
+  {
+   "id": "ac6876e4159d",
+   "topic": "stationery",
+   "source": "The Pen Addict",
+   "title": "Misfill, Stationery Season Edition",
+   "url": "https://www.penaddict.com/blog/2026/12/20/misfill-stationery-season-edition",
+   "summary": "Each week in Refill, the Pen Addict Members newsletter , I publish Ink Links as part of the additional content you receive for being a member. And each week, after 10 to 15 links, plus my added commentary on each, I'm left with many great items I want to…",
+   "date": "2026-12-20",
+   "image": "thumbs/46192d60edbd4d86.webp",
+   "extra": true
+  },
+  {
+   "id": "a26f07809803",
+   "topic": "pipeline",
+   "source": "CG Channel",
+   "title": "Alexey Vanzhula releases Modeler 27 for Houdini",
+   "url": "https://www.cgchannel.com/2026/12/alexey-vanzhula-releases-modeler-27-for-houdini/",
+   "summary": "Major update to the popular Houdini 3D modeling toolkit revamps the PolyPen and Brush tools, and 'evolves' the Soft Boolean system.",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "32367a9cf9ba",
+   "topic": "obsidian",
+   "source": "ICOR with Tom | AI Productivity",
+   "title": "How I Use Obsidian in 2027 With One Free Plugin",
+   "url": "https://www.youtube.com/watch?v=8UOfZBAfUvA",
+   "summary": "We built 14 Obsidian plugins and a theme. Now I switch on one plugin. Get the free ICOR for Life vault in myICOR ... (1,858 views)",
+   "date": "2026-12-29",
+   "image": "thumbs/ddb0d75d0ff31042.webp",
+   "kind": "video"
+  }
+ ]
+}
