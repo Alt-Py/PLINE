@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T13:36:34+13:00",
+ "headline": "Rings of Power's official VFX breakdown leads the day, with a 18 Months Oscar-shortlist shot breakdown and a weak Christmas box office for animation.",
+ "writer": "claude-sonnet-5-5",
+ "sources_ok": 30,
+ "sources_total": 40,
+ "source_errors": {
+  "r/ObsidianMD": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/fountainpens": "RuntimeError: Arctic Shift: HTTP 500: {\"data\": null, \"error\": \"Technical difficulties\"}",
+  "r/stationery": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/Hobonichi": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/midori": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/journaling": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/bulletjournal": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/vfx": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/Houdini": "TooManyRedirects: Exceeded 30 redirects.",
+  "r/GraphicsProgramming": "TooManyRedirects: Exceeded 30 redirects."
+ },
+ "taste": {
+  "likes": 11,
+  "dislikes": 0
+ },
+ "stories": [
+  {
+   "id": "a4bde766118d",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "Rings of Power releases its official VFX breakdown, Balrog and ring forging included",
+   "url": "https://beforesandafters.com/2026/12/29/official-rings-of-power-vfx-breakdown-is-here/",
+   "summary": "The official reel covers the Balrog and the ring-forging sequences. It is a useful look at how large fantasy creature and elemental effects are put together for a streaming series.",
+   "date": "2026-12-29",
+   "image": "thumbs/15e8f40a19f6d254.webp"
+  },
+  {
+   "id": "a59c6e0deb1a",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "18 Months directors explain their favourite shot, a courtroom scene mixing several animation techniques",
+   "url": "https://www.cartoonbrew.com/awards/paulo-garcia-natalia-gouvea-favorite-shot-18-months-271202.html",
+   "summary": "In an Oscar-shortlist interview, the filmmakers walk through an ambitious courtroom shot. It layers multiple animation techniques to convey the weight of a verdict, a good example of blended-technique craft.",
+   "date": "2026-12-28",
+   "image": "thumbs/6b0a3936e93c87ff.webp"
+  },
+  {
+   "id": "f013c240810d",
+   "topic": "vfx",
+   "source": "befores & afters",
+   "title": "Disclosure Day's crop circles, car chases and train crash, from befores & afters magazine",
+   "url": "https://beforesandafters.com/2026/12/28/on-the-run/",
+   "summary": "An excerpt from issue #74 looks at the effects behind the film's crop circles, vehicle chases and a tense train crash sequence.",
+   "date": "2026-12-28",
+   "image": "thumbs/467978ec08de4d52.webp"
+  },
+  {
+   "id": "3398d7a53f76",
+   "topic": "vfx",
+   "source": "Cartoon Brew",
+   "title": "Animation takes just 3.9% of the decade-low Christmas box office",
+   "url": "https://www.cartoonbrew.com/box-office-report/animation-christmas-box-office-market-share-decade-low-271195.html",
+   "summary": "Angry Birds Movie 3 and Hexed together made a small share of the $275 million domestic Christmas haul. It is the weakest holiday showing for animation in ten years, a worrying signal for studio output.",
+   "date": "2026-12-28",
+   "image": "thumbs/4ca1bb1bed4c3d94.webp"
+  },
+  {
+   "id": "0d601a83b65d",
+   "topic": "vfx",
+   "source": "Geetha Arts ",
+   "title": "VFX breakdown for the Telugu film Aakasamlo Oka Tara",
+   "url": "https://www.youtube.com/watch?v=ci43zUwoZmA",
+   "summary": "A shot-by-shot reel showing the effects work on the Dulquer Salmaan film, with before-and-after looks at how the final images were built.",
+   "date": "2026-12-28",
+   "image": "thumbs/9de8e6f9ed96c254.webp",
+   "kind": "video"
+  },
+  {
+   "id": "ad0e96c2d780",
+   "topic": "vfx",
+   "source": "Carlos Sales",
+   "title": "Artist shows how he made VFX for a shoe commercial",
+   "url": "https://www.youtube.com/watch?v=Y0gP8Nf8piY",
+   "summary": "A solo creator walks through the process behind a product-ad effects shot. It is a small but practical example of commercial-scale compositing and CG.",
+   "date": "2026-12-28",
+   "image": "thumbs/0bd4de900442c5bc.webp",
+   "kind": "video"
+  },
+  {
+   "id": "a29faacfdf27",
+   "topic": "pipeline",
+   "source": "NFX",
+   "title": "Houdini fireworks tutorial part 2 covers Mantra rendering and compositing",
+   "url": "https://www.youtube.com/watch?v=V0w7APUaAV4",
+   "summary": "The second part of the series takes the fireworks simulation through Mantra rendering and compositing. It completes the workflow from sim to final image.",
+   "date": "2026-12-28",
+   "image": "thumbs/a1f77b469f0ba6f7.webp",
+   "kind": "video"
+  },
+  {
+   "id": "f9eee1745e1b",
+   "topic": "pipeline",
+   "source": "txjxs",
+   "title": "Quick Solaris demo on USD proxy versus render purpose",
+   "url": "https://www.youtube.com/watch?v=kCKfLXlzAso",
+   "summary": "A short video explains how the proxy and render purposes behave in Solaris. Understanding USD purposes helps keep heavy scenes responsive in the viewport while still rendering at full quality.",
+   "date": "2026-12-29",
+   "image": "thumbs/a061a183810b16e6.webp",
+   "kind": "video"
+  },
+  {
+   "id": "92664808bd99",
+   "topic": "obsidian",
+   "source": "Mike Schmitz",
+   "title": "Mike Schmitz releases a free virtual bookshelf for Obsidian",
+   "url": "https://www.youtube.com/watch?v=tDmR73WlX2A",
+   "summary": "Mike Schmitz shows a free setup that turns your reading notes into a browsable virtual bookshelf inside the vault.",
+   "date": "2026-12-28",
+   "image": "thumbs/8c800f54a85cc990.webp",
+   "kind": "video"
+  },
+  {
+   "id": "a46044b9053d",
+   "topic": "obsidian",
+   "source": "iampauljames",
+   "title": "Video explores a new Gemini and Obsidian workflow",
+   "url": "https://www.youtube.com/watch?v=SuSdF6_muyU",
+   "summary": "A creator demonstrates pairing Google's Gemini with an Obsidian vault for note work. Treat it as a taster, as the claims are bold.",
+   "date": "2026-12-28",
+   "image": "thumbs/07aafbc3d0377880.webp",
+   "kind": "video"
+  },
+  {
+   "id": "30e388195238",
+   "topic": "stationery",
+   "source": "DiaNote / ディアノート",
+   "title": "DiaNote reviews the new limited-colour S20 notebook and what changed",
+   "url": "https://www.youtube.com/watch?v=JJub47HHqzA",
+   "summary": "A detailed review of the limited-colour DiaNote S20 covers what differs from the standard edition. It is useful if you care about paper and notebook specifics.",
+   "date": "2026-12-24",
+   "title_ja": "【何が変わった？】限定色S20が登場したので徹底レビュー！【文房具好き】",
+   "image": "thumbs/24bb2125b16d3ce6.webp",
+   "kind": "video"
+  },
+  {
+   "id": "34e70f00664a",
+   "topic": "stationery",
+   "source": "Happy Journal -- ⦚ 40代の体と心を手帳で整える",
+   "title": "Three things to prepare before starting your 2027 Hobonichi Techo",
+   "url": "https://www.youtube.com/watch?v=bmKtPiA1Jfs",
+   "summary": "A January setup guide with practical steps for getting a new Hobonichi ready, aimed at making the planner a lasting habit.",
+   "date": "2026-12-28",
+   "image": "thumbs/5f85f392372b6c7b.webp",
+   "kind": "video"
+  },
+  {
+   "id": "902457ea7025",
+   "topic": "stationery",
+   "source": "ほいっぷ♡♡",
+   "title": "Hobonichi Techo setup built around writing down things that will come true",
+   "url": "https://www.youtube.com/watch?v=dkYxzu0UsKc",
+   "summary": "A popular setup video shows page layouts and decoration, along with a goal-setting approach for the year ahead.",
+   "date": "2026-12-28",
+   "image": "thumbs/dd15b2ce58731240.webp",
+   "kind": "video"
+  },
+  {
+   "id": "f1eb9fb5ec37",
+   "topic": "stationery",
+   "source": "einaの趣味ログ",
+   "title": "Decorating a Hobonichi Original for the new year",
+   "url": "https://www.youtube.com/watch?v=rw8NUUDYvmY",
+   "summary": "A hands-on look at dressing up a Hobonichi Original, with real pages and decoration ideas you can borrow.",
+   "date": "2026-12-28",
+   "image": "thumbs/e043384e275b05e0.webp",
+   "kind": "video"
+  },
+  {
+   "id": "29b6f7564d68",
+   "topic": "stationery",
+   "source": "HEROTV Stationery【文房具レビューチャンネル】",
+   "title": "Ranking of the best ballpoint pens of 2026, judged on writing feel",
+   "url": "https://www.youtube.com/watch?v=ehNd652ZMGA",
+   "summary": "A Japanese stationery reviewer ranks ten ballpoint pens, giving an overview of what the market offers this year.",
+   "date": "2026-12-24",
+   "title_ja": "【2026年版】買ってよかったボールペンランキング BEST10 書き心地重視の総合評価",
+   "image": "thumbs/3899ca0d39c5ffd2.webp",
+   "kind": "video"
+  },
+  {
+   "id": "3a3654f12e2f",
+   "topic": "stationery",
+   "source": "Unprinted by Jackie",
+   "title": "Stationery favourites and fails of 2026 in a year-end review",
+   "url": "https://www.youtube.com/watch?v=jDVe050VjL0",
+   "summary": "A creator looks back on the products that worked and the ones that didn't over the year.",
+   "date": "2026-12-28",
+   "image": "thumbs/ebf01fcff60345fb.webp",
+   "kind": "video"
+  },
+  {
+   "id": "415032d35ce7",
+   "topic": "stationery",
+   "source": "Amy Sun",
+   "title": "Planner trial month: what is sticking and what isn't",
+   "url": "https://www.youtube.com/watch?v=O-FF4xd4hUU",
+   "summary": "A journal-with-me session reviews a month of testing several planners and which setups have held up in practice.",
+   "date": "2026-12-28",
+   "image": "thumbs/c89d74b31d9d6ac4.webp",
+   "kind": "video"
+  },
+  {
+   "id": "9574b4c197a2",
+   "topic": "stationery",
+   "source": "Rebecca's Literary Wanderings",
+   "title": "How a reader plans her year with a reading journal and planner system",
+   "url": "https://www.youtube.com/watch?v=An7czx9rfiE",
+   "summary": "A walkthrough of a 2027 planning setup combining a reading journal and planner, with layout ideas for tracking books.",
+   "date": "2026-12-28",
+   "image": "thumbs/084158c0348f10a0.webp",
+   "kind": "video"
+  }
+ ]
+}
